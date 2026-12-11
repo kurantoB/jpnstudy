@@ -1,0 +1,22 @@
+python -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+
+Ctrl + Shift + P -> Python: Select Interpreter -> Select interpreter inside .venv
+
+python -m pip install -U discord.py python-dotenv
+
+Create bot.py, .env, .gitignore, requirements.txt, .venv (folder)
+
+.env
+    DISCORD_TOKEN=...
+
+.gitignore
+    .venv/
+    __pycache__/
+    *.py[cod]
+    .env
+
+requirements.txt
+    discord.py
+    python-dotenv
