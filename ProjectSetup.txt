@@ -1,0 +1,149 @@
+python -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+
+Ctrl + Shift + P -> Python: Select Interpreter -> Select interpreter inside .venv
+
+python -m pip install -U discord.py python-dotenv
+
+Create bot.py, .env, .gitignore, requirements.txt, .venv (folder)
+
+.env
+    DISCORD_TOKEN=...
+
+.gitignore
+    .venv/
+    __pycache__/
+    *.py[cod]
+    .env
+
+requirements.txt
+    discord.py
+    python-dotenv
+
+DigitalOcean Droplet SSH Key Handling
+==
+
+Enter this command:
+ssh-keygen
+
+Your identification has been saved in C:\Users\denni/.ssh/id_ed25519
+Your public key has been saved in C:\Users\denni/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:42zvjCv6m7ZknY1RNdtLSsdhZMYvgylAMglemsTltuE denni@DennisComp
+The key's randomart image is:
++--[ED25519 256]--+
+|   .oo=o.   oo*  |
+|   o.=.o.  . O.. |
+|    + +  .. oo=. |
+|     o o ...o+o..|
+|      E S  .. .o |
+|       + *       |
+|      o B .      |
+|     ooo +       |
+|    .+=+oo+      |
++----[SHA256]-----+
+
+Execute this command to copy the public key:
+Get-Content ~/.ssh/id_ed25519.pub | Set-Clipboard
+
+DigitalOcean Droplet Public IPv4:
+165.227.117.89
+
+To log in via terminal:
+ssh root@165.227.117.89
+
+Configure server security by updating Ubuntu:
+apt update && apt upgrade -y
+
+Create a non-root user:
+adduser botadmin
+usermod -aG sudo botadmin
+rsync --archive --chown=botadmin:botadmin /root/.ssh /home/botadmin
+
+To log in as botadmin:
+ssh botadmin@165.227.117.89
+
+Configure firewall to only allow inbound SSH access:
+sudo ufw allow OpenSSH
+sudo ufw enable
+sudo ufw status
+
+Install Python and Git:
+sudo apt install -y python3 python3-pip python3-venv git
+python3 --version
+git --version
+
+Clone the Git repo into the droplet:
+ssh-keygen -t ed25519 -C "digitalocean-discordbot"
+cat ~/.ssh/id_ed25519.pub
+Add the deploy key as "DigitalOcean Discord Bot" into Github via settings, leave Allow write access unchecked.
+ssh -T git@github.com
+sudo mkdir -p /opt/discordbot
+sudo chown botadmin:botadmin /opt/discordbot
+git clone git@github.com:kurantoB/jpnstudy.git /opt/discordbot
+
+Create and activate a Python virtual environment:
+cd /opt/discordbot
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+Configure Discord bot token:
+deactivate
+sudo nano /etc/discordbot.env
+    DISCORD_TOKEN=..
+Ctrl + O to save, Ctrl + X to exit
+sudo chown root:botadmin /etc/discordbot.env
+sudo chmod 640 /etc/discordbot.env
+
+Bot manual test:
+source .venv/bin/activate
+set -a
+source /etc/discordbot.env
+set +a
+python bot.py
+Ctrl + C to stop the bot
+
+Configure systemd to keep your bot running 24/7:
+sudo nano /etc/systemd/system/discordbot.service
+    [Unit]
+    Description=Python Discord Bot
+    After=network-online.target
+    Wants=network-online.target
+
+    [Service]
+    Type=simple
+    User=botadmin
+    Group=botadmin
+
+    WorkingDirectory=/opt/discordbot
+
+    EnvironmentFile=/etc/discordbot.env
+    Environment=PYTHONUNBUFFERED=1
+
+    ExecStart=/opt/discordbot/.venv/bin/python /opt/discordbot/bot.py
+
+    Restart=on-failure
+    RestartSec=5
+
+    [Install]
+    WantedBy=multi-user.target
+sudo systemctl daemon-reload
+sudo systemctl enable discordbot
+sudo systemctl start discordbot
+sudo systemctl status discordbot
+    Also able to: stop, restart, disable
+To view logs:
+    sudo journalctl -u discordbot -f
+
+Updating the service from Github:
+git pull
+source .venv/bin/activate
+pip install -r requirements.txt
+sudo systemctl restart discordbot
+
+Hosting multiple Discord bots:
+/opt to be the folder containing individual bot repositories
+Each bot would have its own bot token and systemd service
