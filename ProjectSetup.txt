@@ -1,3 +1,6 @@
+Python Setup
+=====================================
+
 python -m venv .venv
 
 .\.venv\Scripts\Activate.ps1
@@ -21,8 +24,10 @@ requirements.txt
     discord.py
     python-dotenv
 
+
+
 DigitalOcean Droplet SSH Key Handling
-==
+=====================================
 
 Enter this command:
 ssh-keygen
@@ -46,6 +51,11 @@ The key's randomart image is:
 
 Execute this command to copy the public key:
 Get-Content ~/.ssh/id_ed25519.pub | Set-Clipboard
+
+
+
+DigitalOcean Droplet Setup
+=====================================
 
 DigitalOcean Droplet Public IPv4:
 165.227.117.89
@@ -138,6 +148,11 @@ sudo systemctl status discordbot
 To view logs:
     sudo journalctl -u discordbot -f
 
+
+
+Development
+=====================================
+
 Updating the service from Github:
 git pull
 source .venv/bin/activate
@@ -146,4 +161,4 @@ sudo systemctl restart discordbot
 
 Hosting multiple Discord bots:
 /opt to be the folder containing individual bot repositories
-Each bot would have its own bot token and systemd service
+Each bot would have its own bot token and systemd service 

@@ -1,5 +1,5 @@
 import discord
-from discord.ext import commands
+from discord.ext import commands, tasks
 import logging
 from dotenv import load_dotenv
 import os
@@ -77,5 +77,10 @@ async def on_ready():
 #     poll_message = await ctx.send(embed=embed)
 #     await poll_message.add_reaction('👍')
 #     await poll_message.add_reaction('👎')
+
+@tasks.loop(seconds=10)
+async def my_task():
+    channel = bot.get_channel(1580474479107375237)  # Replace with your channel ID
+    await channel.send('This is a scheduled message!')
 
 bot.run(TOKEN, log_handler=handler, log_level=logging.DEBUG)
