@@ -161,4 +161,4 @@ sudo systemctl restart discordbot
 
 Hosting multiple Discord bots:
 /opt to be the folder containing individual bot repositories
-Each bot would have its own bot token and systemd service 
+Each bot would have its own bot token and systemd service

@@ -3,6 +3,10 @@ from discord.ext import commands, tasks
 import logging
 from dotenv import load_dotenv
 import os
+import json
+import random
+from datetime import time, timedelta, timezone
+from pathlib import Path
 
 load_dotenv()
 TOKEN = os.getenv('DISCORD_TOKEN')
@@ -14,11 +18,31 @@ intents = discord.Intents.default()
 
 bot = commands.Bot(command_prefix='!', intents=intents)
 
+jpn_data_collection = []
+eastern_standard_time = timezone(timedelta(hours=-5), name='EST')
+
 @bot.event
 async def on_ready():
     print(f'{bot.user.name} ready.')
     if not my_task.is_running():
         my_task.start()
+    jpn_data = read_jpn_json()
+    for jpn_data_item in jpn_data:
+        category = jpn_data_item.get('category')
+        for category_bank_item in jpn_data_item.get('bank'):
+            for subbank_item in category_bank_item.get('bank'):
+                jpn_data_collection.append({
+                    'category': category,
+                    'section': category_bank_item.get('section'),
+                    'sentence': subbank_item.get('sentence'),
+                    'romaji': subbank_item.get('romaji')
+                })
+
+
+def read_jpn_json(filename='jpn.json'):
+    json_path = Path(__file__).resolve().parent / filename
+    with json_path.open('r', encoding='utf-8') as json_file:
+        return json.load(json_file)
 
 # @bot.event
 # async def on_member_join(member):
@@ -80,9 +104,15 @@ async def on_ready():
 #     await poll_message.add_reaction('👍')
 #     await poll_message.add_reaction('👎')
 
-@tasks.loop(seconds=10)
+@tasks.loop(time=[
+    time(hour=0, minute=0, tzinfo=eastern_standard_time),
+    time(hour=12, minute=0, tzinfo=eastern_standard_time),
+])
 async def my_task():
-    channel = bot.get_channel(1580474479107375237)  # Replace with your channel ID
-    await channel.send('This is a scheduled message!')
+    channel = bot.get_channel(1580474479107375237)
+    jpn_item = random.choice(jpn_data_collection)
+    await channel.send(f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
+                       f'\n{jpn_item["romaji"]}'
+                       f'\n{jpn_item["sentence"]}')
 
 bot.run(TOKEN, log_handler=handler, log_level=logging.DEBUG)
