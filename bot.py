@@ -13,10 +13,19 @@ TOKEN = os.getenv('DISCORD_TOKEN')
 
 handler = logging.FileHandler(filename='discord.log', encoding='utf-8', mode='w')
 intents = discord.Intents.default()
-# intents.message_content = True
+intents.message_content = True
 # intents.members = True
 
 bot = commands.Bot(command_prefix='!', intents=intents)
+
+SERVER_CONFIG = {
+    1580474477563740192: {
+        "notification_channel": 1581515891932139520
+    },
+    169986292715749376: {
+        "notification_channel": 443844557160054784
+    },
+}
 
 jpn_data_collection = []
 eastern_standard_time = timezone(timedelta(hours=-5), name='EST')
@@ -108,11 +117,41 @@ def read_jpn_json(filename='jpn.json'):
     time(hour=0, minute=0, tzinfo=eastern_standard_time),
     time(hour=12, minute=0, tzinfo=eastern_standard_time),
 ])
-async def my_task():
-    channel = bot.get_channel(1580474479107375237)
-    jpn_item = random.choice(jpn_data_collection)
-    await channel.send(f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
-                       f'\n{jpn_item["romaji"]}'
-                       f'\n{jpn_item["sentence"]}')
+async def my_task(no_ping = False):
+    for guild_id in SERVER_CONFIG:
+        
+        config = SERVER_CONFIG.get(guild_id)
+        if config is None:
+            print(f"No configuration found for server: {guild_id}")
+            continue
+
+        channel_id = config["notification_channel"]
+        channel = bot.get_channel(channel_id)
+        if channel is None:
+            print(f"Channel {channel_id} not found in server {guild_id}.")
+            continue
+
+        role = discord.utils.get(
+            channel.guild.roles,
+            name="JPNGrammarLearner"
+        )
+
+        headerString = ''
+        if not no_ping:
+            if role is None:
+                print("Role not found.")
+            else:
+                headerString = f'{role.mention}\n'
+
+        jpn_item = random.choice(jpn_data_collection)
+        await channel.send(f'{headerString}'
+                           f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
+                           f'\n{jpn_item["romaji"]}'
+                           f'\n{jpn_item["sentence"]}'
+        )
+
+@bot.command()
+async def jpngrammarnow(ctx):
+    await my_task(no_ping=True)
 
 bot.run(TOKEN, log_handler=handler, log_level=logging.DEBUG)
