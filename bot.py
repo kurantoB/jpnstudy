@@ -148,6 +148,7 @@ async def my_task(no_ping = False):
                            f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
                            f'\n{jpn_item["romaji"]}'
                            f'\n{jpn_item["sentence"]}'
+                           f'\n{jpn_item["translation"]}'
         )
 
 @bot.command()
