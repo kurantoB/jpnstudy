@@ -44,7 +44,8 @@ async def on_ready():
                     'category': category,
                     'section': category_bank_item.get('section'),
                     'sentence': subbank_item.get('sentence'),
-                    'romaji': subbank_item.get('romaji')
+                    'romaji': subbank_item.get('romaji'),
+                    'translation': subbank_item.get('translation')
                 })
 
 
