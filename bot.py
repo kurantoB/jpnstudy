@@ -1,7 +1,6 @@
 import discord
 from discord.ext import commands, tasks
 import logging
-from discord.guild import GuildChannel
 from dotenv import load_dotenv
 import os
 import json
@@ -27,39 +26,57 @@ SERVER_CONFIG = {
             "standard": 1581507109713875145
         }
     },
-    1584436637495070763: {
-        "notification_channel": 1584436638417682474,
-        "roles": {
-            "beginner": 1584442151079645275,
-            "standard": 1584442071723548704
-        }
-    }
+    # 1584436637495070763: {
+    #     "notification_channel": 1584436638417682474,
+    #     "roles": {
+    #         "beginner": 1584442151079645275,
+    #         "standard": 1584442071723548704
+    #     }
+    # }
 }
 
 BEGINNER = 0
 STANDARD = 1
 
-jpn_data_collection = []
+# Basic Grammer Sections
+beginner_jpn_data_collection = []
+
+# Other Categories
+standard_jpn_data_collection = []
+
 eastern_standard_time = timezone(timedelta(hours=-5), name='EST')
 
 @bot.event
 async def on_ready():
-    print(f'{bot.user.name} ready.')
-    if not my_task.is_running():
-        my_task.start()
     jpn_data = read_jpn_json()
     for jpn_data_item in jpn_data:
         category = jpn_data_item.get('category')
-        for category_bank_item in jpn_data_item.get('bank'):
-            for subbank_item in category_bank_item.get('bank'):
-                jpn_data_collection.append({
+        is_basic_grammar = category == "Basic Grammar"
+        standard_category_bank = None
+        if not is_basic_grammar:
+            standard_category_bank = []
+            standard_jpn_data_collection.append(standard_category_bank)
+        for section in jpn_data_item.get('bank'):
+            basic_grammar_section_bank = None
+            if is_basic_grammar:
+                basic_grammar_section_bank = []
+                beginner_jpn_data_collection.append(basic_grammar_section_bank)
+            for subbank_item in section.get('bank'):
+                grammar_point = {
                     'category': category,
-                    'section': category_bank_item.get('section'),
+                    'section': section.get('section'),
+                    'subsection': subbank_item.get('subsection'),
                     'sentence': subbank_item.get('sentence'),
                     'romaji': subbank_item.get('romaji'),
                     'translation': subbank_item.get('translation')
-                })
-
+                }
+                if is_basic_grammar:
+                    basic_grammar_section_bank.append(grammar_point)
+                else:
+                    standard_category_bank.append(grammar_point)
+    if not my_task.is_running():
+        my_task.start()
+    print(f'{bot.user.name} ready.')
 
 def read_jpn_json(filename='jpn.json'):
     json_path = Path(__file__).resolve().parent / filename
@@ -166,7 +183,7 @@ async def jpngrammarnow(ctx: commands.Context):
     if not has_learner_role:
         await channel.send(f'{ctx.author.mention} You do not have a learner role.')
 
-async def my_task_helper(do_ping: bool, channel: GuildChannel, level, role_id):
+async def my_task_helper(do_ping: bool, channel: discord.abc.GuildChannel, level, role_id):
     headerString = ''
     role = None
     if do_ping:
@@ -174,14 +191,33 @@ async def my_task_helper(do_ping: bool, channel: GuildChannel, level, role_id):
             or (role := channel.guild.get_role(role_id)) is None):
             print("Role not found.")
         else:
-            headerString = f'{role.mention}\n'
+            headerString = role.mention
 
-    jpn_item = random.choice(jpn_data_collection)
-    await channel.send(f'{headerString}'
-                        f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
-                        f'\n{jpn_item["romaji"]}'
-                        f'\n{jpn_item["sentence"]}'
-                        f'\n{jpn_item["translation"]}'
-    )    
+    if level == BEGINNER:
+        jpn_item = random.choice(random.choice(beginner_jpn_data_collection))
+    else:
+        jpn_item = random.choice(random.choice(standard_jpn_data_collection))
+
+    out_message = format_message(headerString,
+                   jpn_item["subsection"],
+                   jpn_item["category"] + " >> " + jpn_item["section"],
+                   jpn_item["romaji"],
+                   jpn_item["sentence"],
+                   jpn_item["translation"])
+
+    await channel.send(out_message)
+
+def format_message(headerString, subsection, category_section, romaji, sentence, translation):
+    message_string = ''
+    
+    if headerString is not None:
+        message_string += headerString + '\n'
+    message_string += '# ' + subsection + '\n'
+    message_string += '# ' + sentence + '\n'
+    message_string += '```' + romaji + '\n'
+    message_string += translation + '```\n'
+    message_string += "-# Found in: " + category_section
+
+    return message_string
 
 bot.run(TOKEN, log_handler=handler, log_level=logging.DEBUG)
