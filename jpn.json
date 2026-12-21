@@ -342,7 +342,7 @@
           {
             "subsection": "「ね」 sentence ending",
             "sentence": "おもしろい映画だったね。え？全然おもしろくなかった。",
-            "romaji": "oMOSHIROi Eega datta ne. E? zeNZEN oMOSHIROKUnakatta.",
+            "romaji": "oMOSHIROi Eega datta ne. E? zeNZEN oMOSHIROkuNAkatta.",
             "translation": "That was an interesting movie, wasn't it? Huh? No, it wasn't interesting at all."
           },
           {
@@ -1138,7 +1138,7 @@
           {
             "subsection": "Causative-Passive Forms",
             "sentence": "あいつに二時間も待たされた。",
-            "romaji": "aITSU NI NIJIkan mo maTASAREta.",
+            "romaji": "aITSU NI NIJIkan mo maTASAreta.",
             "translation": "I was made to wait 2 hours by that guy."
           }
         ]
