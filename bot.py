@@ -1,6 +1,7 @@
 import discord
 from discord.ext import commands, tasks
 import logging
+from discord.guild import GuildChannel
 from dotenv import load_dotenv
 import os
 import json
@@ -19,13 +20,24 @@ intents.message_content = True
 bot = commands.Bot(command_prefix='!', intents=intents)
 
 SERVER_CONFIG = {
-    # 1580474477563740192: {
-    #     "notification_channel": 1581515891932139520
-    # },
+    1580474477563740192: {
+        "notification_channel": 1581515891932139520,
+        "roles": {
+            "beginner": 1584441856303960094,
+            "standard": 1581507109713875145
+        }
+    },
     1584436637495070763: {
-        "notification_channel": 1584436638417682474
+        "notification_channel": 1584436638417682474,
+        "roles": {
+            "beginner": 1584442151079645275,
+            "standard": 1584442071723548704
+        }
     }
 }
+
+BEGINNER = 0
+STANDARD = 1
 
 jpn_data_collection = []
 eastern_standard_time = timezone(timedelta(hours=-5), name='EST')
@@ -118,42 +130,58 @@ def read_jpn_json(filename='jpn.json'):
     time(hour=0, minute=0, tzinfo=eastern_standard_time),
     time(hour=12, minute=0, tzinfo=eastern_standard_time),
 ])
-async def my_task(no_ping = False):
+async def my_task():
     for guild_id in SERVER_CONFIG:
-        
         config = SERVER_CONFIG.get(guild_id)
         if config is None:
             print(f"No configuration found for server: {guild_id}")
             continue
-
         channel_id = config["notification_channel"]
         channel = bot.get_channel(channel_id)
         if channel is None:
             print(f"Channel {channel_id} not found in server {guild_id}.")
             continue
-
-        role = discord.utils.get(
-            channel.guild.roles,
-            name="JPNGrammarLearner"
-        )
-
-        headerString = ''
-        if not no_ping:
-            if role is None:
-                print("Role not found.")
-            else:
-                headerString = f'{role.mention}\n'
-
-        jpn_item = random.choice(jpn_data_collection)
-        await channel.send(f'{headerString}'
-                           f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
-                           f'\n{jpn_item["romaji"]}'
-                           f'\n{jpn_item["sentence"]}'
-                           f'\n{jpn_item["translation"]}'
-        )
+        await my_task_helper(True, channel, BEGINNER, config["roles"]["beginner"])
+        await my_task_helper(True, channel, STANDARD, config["roles"]["standard"])
 
 @bot.command()
-async def jpngrammarnow(ctx):
-    await my_task(no_ping=True)
+async def jpngrammarnow(ctx: commands.Context):
+    guild_id = ctx.guild.id
+    config = SERVER_CONFIG.get(guild_id)
+    if config is None:
+        print(f"No configuration found for server: {guild_id}")
+        return
+    channel_id = config["notification_channel"]
+    channel = bot.get_channel(channel_id)
+    if channel is None:
+        print(f"Channel {channel_id} not found in server {guild_id}.")
+
+    has_learner_role = False
+    if ctx.author.get_role(config["roles"]["beginner"]) is not None:
+        await my_task_helper(False, channel, BEGINNER, config["roles"]["beginner"])
+        has_learner_role = True
+    if ctx.author.get_role(config["roles"]["standard"]) is not None:
+        await my_task_helper(False, channel, STANDARD, config["roles"]["standard"])
+        has_learner_role = True
+    if not has_learner_role:
+        await channel.send(f'{ctx.author.mention} You do not have a learner role.')
+
+async def my_task_helper(do_ping: bool, channel: GuildChannel, level, role_id):
+    headerString = ''
+    role = None
+    if do_ping:
+        if (role_id is None
+            or (role := channel.guild.get_role(role_id)) is None):
+            print("Role not found.")
+        else:
+            headerString = f'{role.mention}\n'
+
+    jpn_item = random.choice(jpn_data_collection)
+    await channel.send(f'{headerString}'
+                        f'*{jpn_item["category"]} >> {jpn_item["section"]}*'
+                        f'\n{jpn_item["romaji"]}'
+                        f'\n{jpn_item["sentence"]}'
+                        f'\n{jpn_item["translation"]}'
+    )    
 
 bot.run(TOKEN, log_handler=handler, log_level=logging.DEBUG)
