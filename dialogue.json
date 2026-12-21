@@ -1,0 +1,62 @@
+[
+    {
+        "characters": "十六夜咲夜ｘ博麗霊夢",
+        "dialogue": [
+            {
+                "sentence": "通さないよ。お嬢様は滅多に人に会うようなことはないわ。",
+                "romaji": "toOSAnai yo. oJOosama wa MEtta ni hiTO NI Au you na koTO wa NAi wa.",
+                "translation": "You may not pass. The mistress rarely meets with people."
+            },
+            {
+                "sentence": "軟禁されてるの？",
+                "romaji": "naNKINSARETEru no?",
+                "translation": "Is she under house arrest?"
+            },
+            {
+                "sentence": "お嬢様は暗いところが好きなのよ。",
+                "romaji": "oJOosama wa kuRAI TOKORO ga suKI nano yo.",
+                "translation": "My mistress likes dark places."
+            }
+        ]
+    },
+    {
+        "characters": "アリス・マーガトロイドｘ霧雨魔理沙",
+        "dialogue": [
+            {
+                "sentence": "田舎の春は寒くて嫌ねぇ。",
+                "romaji": "iNAKA NO HAru wa SAmukute iYA nee.",
+                "translation": "Springtime's awfully cold out in the sticks, isn't it..."
+            },
+            {
+                "sentence": "誰の所為で春なのにこんな吹雪にあってるんだよ。",
+                "romaji": "DAre no SEe de HAru nano ni koNNA FUbuki ni Atterun da yo.",
+                "translation": "And who's fault is it that we're havin' a snowstorm like this in spring, anyway?"
+            },
+            {
+                "sentence": "ちなみに、私の所為ではないわ。",
+                "romaji": "chiNAMI NI, waTASHI NO SEe dewa NAi wa.",
+                "translation": "Not mine, if that's what you're implying."
+            }
+        ]
+    },
+    {
+        "characters": "八雲紫ｘ博麗霊夢",
+        "dialogue": [
+            {
+                "sentence": "とにもかくにも、私がここにいる時点でちゃんと仕事しようとしている証拠じゃない。",
+                "romaji": "TOnimoKAkunimo, waTASHI GA koKO NI IRU JIten de chaNTO shiGOTOSHIYOo to shiteiru shoOKO JANAi?",
+                "translation": "Either way, I'm here now and I'm awake. That is proof enough that I have the will to work."
+            },
+            {
+                "sentence": "仕事をしようとしている、と仕事をしているは違う！",
+                "romaji": "shiGOTO O shiYOo to shiteiru, to shiGOTO O shiTEIRU wa chiGAu!",
+                "translation": "\"Willing to work\" and \"getting work done\" are entirely different!"
+            },
+            {
+                "sentence": "神社にまるで居ないあなたよりよっぽど仕事していると思うけど。",
+                "romaji": "JInja ni maRUDE INAI aNAta yori yoPPODO shiGOTOSHITEIRU to oMOo kedo.",
+                "translation": "Compared to a shrine maiden who's rarely in her shrine, I think I'm getting plenty of work done."
+            }
+        ]
+    }
+]
