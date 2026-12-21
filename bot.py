@@ -147,6 +147,7 @@ def read_jpn_json(filename='jpn.json'):
     time(hour=0, minute=0, tzinfo=eastern_standard_time),
     time(hour=12, minute=0, tzinfo=eastern_standard_time),
 ])
+# @tasks.loop(seconds=5)
 async def my_task():
     for guild_id in SERVER_CONFIG:
         config = SERVER_CONFIG.get(guild_id)
@@ -212,11 +213,15 @@ def format_message(headerString, subsection, category_section, romaji, sentence,
     
     if headerString is not None:
         message_string += headerString + '\n'
-    message_string += '# ' + subsection + '\n'
+    if subsection is not None:
+        message_string += '# ' + subsection + '\n'
+    else:
+        message_string += '# ' + category_section + '\n'
     message_string += '# ' + sentence + '\n'
     message_string += '```' + romaji + '\n'
     message_string += translation + '```\n'
-    message_string += "-# Found in: " + category_section
+    if subsection is not None:
+        message_string += "-# Found in: " + category_section
 
     return message_string
 

@@ -154,6 +154,7 @@ Development
 =====================================
 
 Updating the service from Github:
+ssh botadmin@165.227.117.89
 git pull
 source .venv/bin/activate
 pip install -r requirements.txt
