@@ -1,19 +1,62 @@
 [
   {
-    "category": "Basic Grammar / Advanced Topics",
+    "category": "Basic Grammar",
     "bank": [
+      {
+        "section": "Expressing State-of-Being",
+        "bank": [
+          {
+            "subsection": "Declaring something is so and so using 「だ」",
+            "sentence": "学⽣だ。",
+            "romaji": "gaKUSEE DA.",
+            "translation": "He/she is a student."
+          },
+          {
+            "subsection": "Conjugating to the negative state-of-being",
+            "sentence": "学⽣じゃない。",
+            "romaji": "gaKUSEE JA NAi.",
+            "translation": "He/she is not a student."
+          },
+          {
+            "subsection": "Conjugating to the past state-of-being",
+            "sentence": "学⽣だった。",
+            "romaji": "gaKUSEE DAtta.",
+            "translation": "He/she was student."
+          },
+          {
+            "subsection": "Conjugating to the past state-of-being",
+            "sentence": "友達じゃなかった。",
+            "romaji": "toMODACHI JA NAkatta",
+            "translation": "He/she was not a friend."
+          }
+        ]
+      },
       {
         "section": "Introduction to Particles",
         "bank": [
           {
+            "subsection": "The 「は」 topic particle",
+            "sentence": "アリスは学⽣？うん、学生。",
+            "romaji": "Arisu wa gaKUSEE? Un, gaKUSEE.",
+            "translation": "Are you (Alice) a student? Yup."
+          },
+          {
+            "subsection": "The 「は」 topic particle",
             "sentence": "今日は試験だ。ジョンは？ジョンは明日。",
-            "romaji": "KYOo wa SHIKEn da. JOn WA? JOn wa aSHITA.",
+            "romaji": "KYOo wa shiKEn da. JOn wa? JOn wa aSHITA.",
             "translation": "Today is the exam. What about John? John has it tomorrow."
           },
           {
-            "sentence": "アリスは学生？ううん、トムも学生じゃない。",
+            "subsection": "The 「も」 inclusive topic particle",
+            "sentence": "アリスは学⽣？ううん、トムも学⽣じゃない。",
             "romaji": "Arisu wa gaKUSEE? Uun, TOmu mo gaKUSEE JA NAi.",
-            "translation": "Is Alice a student? No, Tom isn't either."
+            "translation": "Are you (Alice) a student? No, and Tom isn't either."
+          },
+          {
+            "subsection": "The 「が」 identifier particle",
+            "sentence": "誰が学⽣？",
+            "romaji": "DAre ga gaKUSEE?",
+            "translation": "WHO is the student?"
           }
         ]
       },
@@ -21,14 +64,103 @@
         "section": "Adjectives",
         "bank": [
           {
-            "sentence": "魚が好きなタイプは、野菜も好きだ。",
-            "romaji": "saKANA GA suKI na TAipu wa, yaSAI MO suKI da.",
-            "translation": "The type who likes fish also likes vegetables."
+            "subsection": "The na-adjective",
+            "sentence": "魚が好きな人は、野菜も好きだ。",
+            "romaji": "saKANA GA suKI na hiTO wa, yaSAI MO suKI da.",
+            "translation": "People who like fish also like vegetables."
           },
           {
+            "subsection": "The i-adjective",
             "sentence": "値段が高いレストランはあまり好きじゃない。",
             "romaji": "neDAN GA taKAi REsutoran wa aMARI SUKI ja NAi.",
             "translation": "I don't really like restaurants that are expensive."
+          },
+          {
+            "subsection": "The 「いい」 adjective",
+            "sentence": "値段があんまりよくない。",
+            "romaji": "neDAN GA aMARI YOkunai.",
+            "translation": "The price is not very good."
+          }
+        ]
+      },
+      {
+        "section": "Verb Basics",
+        "bank": [
+          {
+            "subsection": "Classifying verbs into ru-verbs and u-verbs",
+            "sentence": "アリスは⾷べる。",
+            "romaji": "Arisu wa taBEru.",
+            "translation": "Alice eats."
+          },
+          {
+            "subsection": "Classifying verbs into ru-verbs and u-verbs",
+            "sentence": "お⾦がある。",
+            "romaji": "oKANE GA Aru.",
+            "translation": "There is money."
+          },
+          {
+            "subsection": "Classifying verbs into ru-verbs and u-verbs",
+            "sentence": "私は買う。",
+            "romaji": "waTASHI WA kaU.",
+            "translation": "I am buying."
+          }
+        ]
+      },
+      {
+        "section": "Negative Verbs",
+        "bank": [
+          {
+            "subsection": "Conjugating verbs into the negative",
+            "sentence": "アリスは⾷べない。",
+            "romaji": "Arisu wa taBENAi.",
+            "translation": "Alice does not eat."
+          },
+          {
+            "subsection": "Conjugating verbs into the negative",
+            "sentence": "お⾦がない。",
+            "romaji": "oKANE GA NAi.",
+            "translation": "There is no money."
+          },
+          {
+            "subsection": "Conjugating verbs into the negative",
+            "sentence": "私は買わない。",
+            "romaji": "waTASHI WA kaWANAI.",
+            "translation": "I won't buy."
+          }
+        ]
+      },
+      {
+        "section": "Past Tense",
+        "bank": [
+          {
+            "subsection": "Past tense for ru-verbs",
+            "sentence": "ご飯は、⾷べた。",
+            "romaji": "GOhan, TAbeta.",
+            "translation": "We ate."
+          },
+          {
+            "subsection": "Past tense for u-verbs",
+            "sentence": "今⽇は、⾛った。",
+            "romaji": "KYOo wa, haSHItta.",
+            "translation": "We ran today."
+          },
+          {
+            "subsection": "Past-negative tense for all verbs",
+            "sentence": "アリスは⾷べなかった。",
+            "romaji": "Arisu wa taBENAkatta.",
+            "translation": "Alice didn't eat."
+          },
+          {
+            "subsection": "Past-negative tense for all verbs",
+            "sentence": "お⾦がなかった。",
+            "romaji": "oKANE GA NAkatta.",
+            "translation": "There was no money."
+          },
+          {
+            "subsection": "Past-negative tense for all verbs",
+            "sentence": "私は買わなかった。",
+            "romaji": "waTASHI WA kaWANAkatta.",
+            "translation": "I didn't buy."
           }
         ]
       },
@@ -36,26 +168,31 @@
         "section": "Particles Used with Verbs",
         "bank": [
           {
+            "subsection": "The direct object 「を」 particle",
             "sentence": "メールアドレスを登録した。",
             "romaji": "meERUAdoresu o toOROku shita.",
             "translation": "I submitted the email address."
           },
           {
+            "subsection": "The target 「に」 particle",
             "sentence": "友達は、来年に日本に行く。",
             "romaji": "toMODACHI WA, raINEN NI niHOn ni iku.",
             "translation": "My friend is going to Japan next year."
           },
           {
-            "sentence": "勝ちへ向かう。",
-            "romaji": "kaCHI e muKAU.",
-            "translation": "To head toward victory."
+            "subsection": "The directional 「へ」 particle",
+            "sentence": "ボブは⽇本へ⾏った。",
+            "romaji": "BObu wa niHOn e itta.",
+            "translation": "Bob headed towards Japan."
           },
           {
+            "subsection": "The contextual 「で」 particle",
             "sentence": "何できた？バスできた。",
-            "romaji": "NAni de kita? BAsu de KIta.",
+            "romaji": "NAni de KIta? BAsu de KIta.",
             "translation": "How did you get here? By bus."
           },
           {
+            "subsection": "When location is the topic",
             "sentence": "どこで食べる？イタリアレストランではどう？",
             "romaji": "DOko de taBEru? iTARIAREsutoran de wa DOo?",
             "translation": "Where to eat? How about at an Italian restaurant?"
@@ -66,16 +203,19 @@
         "section": "Transitive and Intransitive Verbs",
         "bank": [
           {
+            "subsection": "Using the correct particle for the correct type of verb",
             "sentence": "誰が窓を開けた？",
             "romaji": "DAre ga MAdo o aKETA?",
             "translation": "Who opened the window?"
           },
           {
+            "subsection": "Using the correct particle for the correct type of verb",
             "sentence": "窓がどうして開いた？",
             "romaji": "MAdo ga DOoshite aITA?",
-            "translation": "Why did the window open?"
+            "translation": "Why has the window opened?"
           },
           {
+            "subsection": "Using the correct particle for the correct type of verb",
             "sentence": "部屋を出た。",
             "romaji": "heYA o DEta.",
             "translation": "I left the room."
@@ -83,17 +223,25 @@
         ]
       },
       {
-        "section": "Descriptive Subordinate Clauses and Sentence Order",
+        "section": "Relative Clauses and Sentence Order",
         "bank": [
           {
+            "subsection": "Using state-of-being clauses as adjectives",
             "sentence": "先週に医者だったボブは、仕事を辞めた。",
-            "romaji": "seNSHUU NI iSHA DAtta BObu wa, shiGOTO O yaMEta.",
-            "translation": "Bob, who was a doctor last week, quit his job."
+            "romaji": "seNSHUU NI iSHA DAtta BObu wa, shiGOTO O yameta.",
+            "translation": "Bob who was a doctor last week quit his job."
           },
           {
+            "subsection": "Using relative verb clauses as adjectives",
             "sentence": "赤いズボンを買う友達はボブだ。",
             "romaji": "aKAI ZUbon o kaU toMODACHI WA BObu da.",
             "translation": "The friend who is buying the red pants is Bob."
+          },
+          {
+            "subsection": "Japanese Sentence Order",
+            "sentence": "お弁当を私は公園で⾷べた。",
+            "romaji": "oBENTOO O waTASHI WA koOEN DE TAbeta.",
+            "translation": "I ate the bento at the park."
           }
         ]
       },
@@ -101,64 +249,75 @@
         "section": "Noun-related Particles",
         "bank": [
           {
-            "sentence": "本と雑誌と葉書を買った。",
-            "romaji": "HOn to zaSSHI TO haGAKI O katta.",
-            "translation": "I bought a book, a magazine, and a postcard."
+            "subsection": "The Inclusive 「と」 particle",
+            "sentence": "ナイフとフォークでステーキを⾷べた。",
+            "romaji": "NAifu to FOoku de suTEeki o TAbeta.",
+            "translation": "I ate steak with a fork and knife."
           },
           {
+            "subsection": "The Inclusive 「と」 particle",
             "sentence": "先生と会った。",
             "romaji": "seNSEe to Atta.",
-            "translation": "I met the teacher."
+            "translation": "I met with the teacher."
           },
           {
-            "sentence": "靴やシャツを買う。",
-            "romaji": "kuTSU ya SHAtsu o kau.",
-            "translation": "I am buying some shoes and shirts."
+            "subsection": "The Vague Listing 「や」 and 「とか」 particles",
+            "sentence": "飲み物やカップやナプキンは、いらない？",
+            "romaji": "noMImono ya KAppu ya NApukin wa, iRANAI?",
+            "translation": "Don't you need drinks, cups, napkins, or anything of the sort?"
           },
           {
-            "sentence": "靴とかシャツを買う。",
-            "romaji": "kuTSU toka SHAtsu o kau.",
-            "translation": "I am buying some shoes and shirts."
+            "subsection": "The Vague Listing 「や」 and 「とか」 particles",
+            "sentence": "飲み物とかカップとかナプキンは、いらない？",
+            "romaji": "noMImono toka KAppu toka NApukin wa, iRANAI?",
+            "translation": "Don't you need drinks, cups, napkins, or anything of the sort?"
           },
           {
+            "subsection": "The 「の」 particle",
             "sentence": "そのシャツは誰の？ボブのだ。",
             "romaji": "soNO SHAtsu wa DAre no? BObu no da.",
             "translation": "Whose shirt is that? It's Bob's."
           },
           {
+            "subsection": "The 「の」 particle",
             "sentence": "授業に行くのを忘れた。",
-            "romaji": "JUgyoo ni iKU NO o waSUREta.",
+            "romaji": "JUgyoo ni iKU NO O wasureta.",
             "translation": "I forgot to go to class."
           },
           {
+            "subsection": "The 「の」 particle",
             "sentence": "授業に行くことを忘れた。",
-            "romaji": "JUgyoo ni iKU KOTO o waSUREta.",
+            "romaji": "JUgyoo ni iKU KOTO o wasureta.",
             "translation": "I forgot to go to class."
           },
           {
+            "subsection": "The 「の」 particle",
             "sentence": "静かなのが、アリスの部屋だ。",
             "romaji": "SHIzuka na no ga, Arisu no heYA da.",
             "translation": "The quiet one is Alice's room."
           },
           {
-            "sentence": "今は忙しいのだ。",
-            "romaji": "Ima wa iSOGASHIi no da.",
-            "translation": "I am busy now."
+            "subsection": "The 「の」 particle as explanation",
+            "sentence": "今は忙しいの（だ）。",
+            "romaji": "Ima wa iSOGASHIi no (da).",
+            "translation": "'Cause I'm busy now."
           },
           {
+            "subsection": "The 「の」 particle as explanation",
             "sentence": "ジムなのだ。",
             "romaji": "JImu na no da.",
-            "translation": "It is Jim."
+            "translation": "'Cause it's Jim."
           },
           {
+            "subsection": "The 「の」 particle as explanation",
             "sentence": "その人が買うんじゃなかったの？ううん、先生が買うんだ。",
-            "romaji": "soNO HITO GA kaU N JANAkatta no? Uun, seNSEe ga kaU N da.",
-            "translation": "Wasn't that person going to buy it? No, the teacher is the one buying it."
+            "romaji": "soNO hiTO ga kaUN JANAkatta no? Uun, seNSEe ga kaUN da.",
+            "translation": "Wasn't THAT person going to buy it? No, the teacher is the one buying it."
           }
         ]
       },
       {
-        "section": "Adverbs and Sentence-ending Particles",
+        "section": "Adverbs",
         "bank": [
           {
             "sentence": "ボブの声は、結構大きい。",
@@ -167,123 +326,36 @@
           },
           {
             "sentence": "この町は、最近大きく変わった。",
-            "romaji": "koNO MACHI wa, saIKIN Ookiku kaWAtta.",
+            "romaji": "koNO maCHI wa, saIKIN Ookiku kawatta.",
             "translation": "This town has changed much recently."
           },
           {
             "sentence": "図書館の中では、静かにする。",
             "romaji": "toSHOkan no NAka de wa, SHIzuka ni suru.",
             "translation": "Keep quiet in the library."
+          }
+        ]
+      },
+      {
+        "section": "Sentence-Ending Particles",
+        "bank": [
+          {
+            "subsection": "「ね」 sentence ending",
+            "sentence": "おもしろい映画だったね。え？全然おもしろくなかった。",
+            "romaji": "oMOSHIROi Eega datta ne. E? zeNZEN oMOSHIROKUnakatta.",
+            "translation": "That was an interesting movie, wasn't it? Huh? No, it wasn't interesting at all."
           },
           {
-            "sentence": "おもしろい映画だったね。",
-            "romaji": "oMOSHIROi eEGA DAtta ne.",
-            "translation": "That was an interesting movie, wasn't it?"
-          },
-          {
+            "subsection": "「よ」 sentence ending",
             "sentence": "時間がないよ。",
             "romaji": "jiKAN GA NAi yo.",
             "translation": "We don't have much time."
           },
           {
+            "subsection": "Combining both to get 「よね」",
             "sentence": "ボブは、魚が好きなんだよね。",
-            "romaji": "BObu wa, saKANA GA suKI na n da yo ne.",
-            "translation": "Bob likes fish, doesn't he?"
-          }
-        ]
-      },
-      {
-        "section": "Formal Expressions",
-        "bank": [
-          {
-            "sentence": "火を付け、",
-            "romaji": "HI o TSUke,",
-            "translation": "Light the fire,"
-          },
-          {
-            "sentence": "写真が数枚入っており、",
-            "romaji": "shaSHIN GA suUMAi HAitteori,",
-            "translation": "With several photos inside,"
-          }
-        ]
-      },
-      {
-        "section": "Things that Should be a Certain Way",
-        "bank": [
-          {
-            "sentence": "彼は漫画マニアだから、これらをもう全部読んだはずだよ。",
-            "romaji": "KAre wa maNGA MAnia dakara, koREra o MOo ZEnbu YOnda haZU DA yo.",
-            "translation": "He is a manga fan, so he should have read all of these by now."
-          },
-          {
-            "sentence": "そう簡単に直せるはずがないよ。",
-            "romaji": "soO kaNTAN NI naOSEru haZU GA NAi yo.",
-            "translation": "There's no way one can fix it that easily."
-          },
-          {
-            "sentence": "何かを買う前に本当に必要かどうかをよく考えるべきだ。",
-            "romaji": "NAnika o kaU MAe ni hoNTOO NI hiTSUYOO KA DOo ka o YOku kaNGAEru BEki da.",
-            "translation": "Before buying anything, you should really think about whether it's necessary."
-          }
-        ]
-      },
-      {
-        "section": "The Minimum Expectation",
-        "bank": [
-          {
-            "sentence": "宿題が多すぎて、トイレに行く時間さえなかった。",
-            "romaji": "shuKUDAI GA oOSUgite, TOire ni iKU jiKAN SAE NAkatta.",
-            "translation": "There was so much homework that I didn't even have time to go to the bathroom."
-          },
-          {
-            "sentence": "お金さえあれば、何でも出来るよ。",
-            "romaji": "oKANE SAE Areba, NAn de mo deKIru yo.",
-            "translation": "If only I had money, I could do anything."
-          },
-          {
-            "sentence": "ビタミンを食べさえすれば、健康が保証されますよ。",
-            "romaji": "biTAmin o TAbe sae suREba, keNKOO GA hoSHOO SAREMAsu yo.",
-            "translation": "Simply eating vitamins will guarantee your health."
-          },
-          {
-            "sentence": "漢字はおろか、ひらがなさえ読めないよ！",
-            "romaji": "kaNJI WA Oroka, hiRAGAna sae yoMEnai yo!",
-            "translation": "Forget kanji, they can't even read hiragana!"
-          }
-        ]
-      },
-      {
-        "section": "Showing Signs of Something",
-        "bank": [
-          {
-            "sentence": "うちの子供はプールに入るのを理由もなく怖がる。",
-            "romaji": "uCHI NO koDOMO WA PUuru ni HAiru no o riYUU MO NAku koWAGAru.",
-            "translation": "My child is scared, for no reason at all, of going into the pool."
-          },
-          {
-            "sentence": "家に帰ったら、すぐパソコンを使いたがる。",
-            "romaji": "iE ni KAettara, SUgu paSOKON O tsuKAITAGAru.",
-            "translation": "As soon as I get home, I straight away feel like using the computer."
-          },
-          {
-            "sentence": "妻はルイヴィトンのバッグを欲しがっているんだけど、そんなもん、買えるわけないでしょう！",
-            "romaji": "TSUma wa ruIVIton no BAggu o hoSHIGAtte iRU N da kedo, sonNA mon, kaERU WAke NAi deshoo!",
-            "translation": "My wife wants a Louis Vuitton bag, but there's no way I can buy her one!"
-          },
-          {
-            "sentence": "私は寒がり屋だから、ミネソタで暮らすのは辛かった。",
-            "romaji": "waTASHI WA saMUGARIYA DAkara, miNESOTA DE kuRASU NO wa tsuRAkatta.",
-            "translation": "I am sensitive to the cold, so living in Minnesota was tough."
-          },
-          {
-            "sentence": "「あんたと関係ない」と言わんばかりに彼女は彼を無視していた。",
-            "romaji": "Anta to kaNKEE NAi to iWAN BAkari ni KAnojo wa KAre o MUshi shiteita.",
-            "translation": "She ignored him as if to say \"I have nothing to do with you.\""
-          },
-          {
-            "sentence": "紅葉が始まり、すっかり秋めいた空気になってきた。",
-            "romaji": "MOmiji ga haJIMARI, suKKAri aKIMEita KUuki ni NAtte kita.",
-            "translation": "With the onset of the fall foliage, and the air has become completely autumn-like."
+            "romaji": "BObu wa, saKANA GA suKI nan da yo ne.",
+            "translation": "You (Bob) like fish, huh?"
           }
         ]
       }
@@ -293,19 +365,28 @@
     "category": "Essential Grammar",
     "bank": [
       {
-        "section": "Polite Form and Verb Stems",
+        "section": "Polite Form and Verb Stems （〜です、〜ます）",
         "bank": [
           {
+            "subsection": "The stem of verbs",
             "sentence": "昨日、友達が遊びにきた。",
-            "romaji": "kiNOO, toMODACHI GA aSOBI NI KIta.",
-            "translation": "Yesterday, my friend came to hang out."
+            "romaji": "kiNOO, toMODACHI GA aSOBI ni KIta.",
+            "translation": "My friend came to hang out yesterday."
           },
           {
+            "subsection": "Using 「〜ます」 to make verbs polite",
+            "sentence": "明⽇、⼤学に⾏きます。",
+            "romaji": "aSHITA, daIGAKU NI iKIMAsu.",
+            "translation": "I'm going to college tomorrow."
+          },
+          {
+            "subsection": "Using 「です」",
             "sentence": "先週に見た映画は、とても面白かったです。",
-            "romaji": "seNSHUU NI MIta eEGA WA, toTEMO oMOSHIROkatta desu.",
+            "romaji": "seNSHUU NI MIta Eega wa, toTEMO oMOSHIROkatta desu.",
             "translation": "The movie I saw last week was very interesting."
           },
           {
+            "subsection": "「です」 vs 「だ」",
             "sentence": "そうだと思います。",
             "romaji": "SOo da to oMOIMAsu.",
             "translation": "I think so."
@@ -313,29 +394,45 @@
         ]
       },
       {
+        "section": "Addressing People",
+        "bank": [
+          {
+            "subsection": "Referring to yourself",
+            "sentence": "僕の名前はキムです。",
+            "romaji": "boKU NO naMAE WA KImu desu.",
+            "translation": "My name is Kim."
+          }
+        ]
+      },
+      {
         "section": "The Question Marker",
         "bank": [
           {
+            "subsection": "Questions in polite form",
             "sentence": "イタリア料理を食べに行きませんか。",
             "romaji": "iTARIARYOori o TAbe ni iKIMASEn ka.",
-            "translation": "Would you like to go eat some Italian food?"
+            "translation": "Would you like to head out for an Italian place?"
           },
           {
-            "sentence": "こんなのを本当に食べる？",
-            "romaji": "koNNA NO o hoNTOO NI taBEru?",
-            "translation": "Are you really going to eat this?"
+            "subsection": "The question marker in casual speech",
+            "sentence": "こんなのを本当に⾷べる？",
+            "romaji": "koNNA NO O hoNTOO NI taBEru?",
+            "translation": "You're actually gonna eat this?"
           },
           {
+            "subsection": "「か」 used in relative clauses",
             "sentence": "先生が学校に行ったか教えない？",
-            "romaji": "seNSEe ga gaKKOO NI iTTA ka oSHIENAI?",
-            "translation": "Won't you tell me if the teacher went to school?"
+            "romaji": "seNSEe ga gaKKOO NI iTTA ka oSHIENAi?",
+            "translation": "Wanna tell me? About whether or not the teacher went to school."
           },
           {
+            "subsection": "Using question words",
             "sentence": "この中からどれかを選ぶの。",
             "romaji": "koNO NAka kara DOre ka o eRAbu no.",
-            "translation": "You choose one from out of these several."
+            "translation": "You choose one from among these."
           },
           {
+            "subsection": "Using question words",
             "sentence": "あの人は、本当に何でも食べる。",
             "romaji": "aNO HITO wa, hoNTOO NI NAnde mo taBEru.",
             "translation": "That person really eats anything."
@@ -346,93 +443,98 @@
         "section": "Compound Sentences",
         "bank": [
           {
+            "subsection": "Expressing a sequence of states",
             "sentence": "田中さんは、お金持ちで、かっこよくて、魅力的ですね。",
-            "romaji": "taNAKASAN WA, oKANEMOchi de, kaKKOYOkute, miRYOKUTEKI DEsu ne.",
-            "translation": "Mr. Tanaka is rich, good-looking, and charming, isn't he?"
+            "romaji": "taNAKASAN WA, oKANEMOCHI de, kaKKOYOkute, miRYOKUTEKI DEsu ne.",
+            "translation": "Tanaka-san is rich, handsome, and charming, isn't he?"
           },
           {
+            "subsection": "Expressing a sequence of verbs with the te-form",
             "sentence": "時間がありまして、映画を見ました。",
-            "romaji": "jiKAN GA aRIMAshite, eEGA O miMAshita.",
+            "romaji": "jiKAN GA aRIMAshite, Eega o miMAshita.",
             "translation": "I had some time, so I watched a movie."
           },
           {
+            "subsection": "Expressing reason or causation using 「から」 and 「ので」",
             "sentence": "時間がなかったからパーティーに行きませんでした。",
             "romaji": "jiKAN GA NAkatta kara PAatii ni iKIMASEn deshita.",
             "translation": "I didn't have time, so I didn't go to the party."
           },
           {
-            "sentence": "時間がなかったのでパーティーに行かなかった。",
-            "romaji": "jiKAN GA NAkatta node PAatii ni iKANAkatta.",
-            "translation": "I didn't have time, so I didn't go to the party."
-          },
-          {
+            "subsection": "Expressing reason or causation using 「から」 and 「ので」",
             "sentence": "ここは静かなので、とても穏やかです。",
             "romaji": "koKO WA SHIzuka na node, toTEMO oDAyaka desu.",
             "translation": "This place is quiet, so it is very peaceful."
           },
           {
-            "sentence": "なんで、友達に会う時間がない。",
-            "romaji": "NAn de, toMODACHI NI Au jiKAN GA NAi.",
-            "translation": "That's why I don't have time to meet my friends."
-          },
-          {
+            "subsection": "Using 「のに」 to mean \"despite\"",
             "sentence": "学生なのに、彼女は勉強しない。",
             "romaji": "gaKUSEE NA no ni, KAnojo wa beNKYOO SHINAi.",
-            "translation": "She is a student, but she doesn't study."
+            "translation": "She's a student, but she doesn't study."
           },
           {
+            "subsection": "Expressing contradiction using 「が」 and 「けど」",
             "sentence": "今日は暇だけど、明日は忙しい。",
-            "romaji": "KYOo wa hiMA DA KEDO, aSHITA wa iSOGASHIi.",
+            "romaji": "KYOo wa hiMA DA kedo, aSHITA wa iSOGASHIi.",
             "translation": "I'm free today, but I'll be busy tomorrow."
           },
           {
+            "subsection": "Expressing contradiction using 「が」 and 「けど」",
             "sentence": "デパートに行きましたが、いい物がたくさんありました。",
-            "romaji": "dePAato ni iKIMAshita ga, Ii moNO ga taKUSAN ARIMAshita.",
-            "translation": "I went to the department store, and there were many good things available."
+            "romaji": "dePAato ni iKIMAshita ga, Ii moNO ga taKUSAN aRIMAshita.",
+            "translation": "I went to the department store, and there was a lot of good stuff."
           },
           {
+            "subsection": "Expressing multiple reasons using 「し」",
             "sentence": "どうして彼が好きなの？優しいし、かっこいいし、面白いから。",
             "romaji": "DOoshite KAre ga suKI na no? yaSASHIi shi, kaKKOIi shi, oMOSHIROi kara.",
-            "translation": "Why do you like him? Well, he's kind, good-looking, and interesting."
+            "translation": "Why do you like him? Because he's kind, attractive, and interesting."
           },
           {
+            "subsection": "Expressing multiple actions or states using 「〜たりする」",
             "sentence": "映画を見たり、本を読んだりしなかった。",
-            "romaji": "eEGA O MItari, HOn o YOndari shiNAkatta.",
+            "romaji": "Eega o MItari, HOn o YOndari shiNAkatta.",
             "translation": "I didn't do anything of the sort like watching a movie or reading a book."
           }
         ]
       },
       {
-        "section": "Other Uses of the -te Form",
+        "section": "Other uses of the te-form",
         "bank": [
           {
+            "subsection": "Using 「〜ている」 for enduring states",
             "sentence": "この歌を知っていますか？",
-            "romaji": "koNO UTA o shiTTEIMAsu ka?",
+            "romaji": "koNO uTA o shiTTEIMAsu ka?",
             "translation": "Do you know this song?"
           },
           {
+            "subsection": "Enduring state-of-being vs enduring state of action",
             "sentence": "美恵ちゃんは、もう来ているよ。",
-            "romaji": "MIechan wa,  MOu KIteiru YO.",
+            "romaji": "MIechan wa,  MOo KIteiru yo.",
             "translation": "Mie-chan is already here."
           },
           {
+            "subsection": "Using 「〜てある」 for resultant states",
             "sentence": "準備は、もうしてあるよ。",
-            "romaji": "JUnbi wa, MOo shiTEAru YO.",
+            "romaji": "JUnbi wa, MOo shiTEAru yo.",
             "translation": "The preparations are already complete."
           },
           {
+            "subsection": "Using the 「〜ておく」 form as preparation for the future",
             "sentence": "晩ご飯を作っとく。",
             "romaji": "baNGOhan o tsuKUttoku.",
             "translation": "I'm making dinner in advance."
           },
           {
+            "subsection": "Using motion verbs (⾏く、来る) with the te-form",
             "sentence": "冬に入って、コートを着ている人が増えていきます。",
             "romaji": "fuYU ni HAitte, KOoto o kiTEIRU HITO ga FUeteiKIMAsu.",
             "translation": "As winter arrives, more people can be seen wearing coats."
           },
           {
+            "subsection": "Using motion verbs (⾏く、来る) with the te-form",
             "sentence": "日本語をずっと前から勉強してきて、結局はやめた。",
-            "romaji": "niHONGO O zuTTO MAe kara beNKYOO SHITEKIte, keKKYOKU wa yaMEta.",
+            "romaji": "niHONGO O zuTTO MAe kara beNKYOO SHITEKIte, keKKYOKU wa yaMETA.",
             "translation": "I had been studying Japanese for a long time, but I eventually quit."
           }
         ]
@@ -441,26 +543,31 @@
         "section": "Potential Form",
         "bank": [
           {
+            "subsection": "The potential form",
             "sentence": "残念だが、今週末は行けない。",
-            "romaji": "zaNNEn da ga, koNSHUUmatsu wa iKENAi.",
+            "romaji": "zaNNEn da ga, koNSHUumatsu wa iKENAi.",
             "translation": "Unfortunately, I can't go this weekend."
           },
           {
+            "subsection": "The potential form",
             "sentence": "もう信じられない。",
             "romaji": "MOo shiNJIRAREnai.",
             "translation": "I can't believe it."
           },
           {
+            "subsection": "Potential forms do not have direct objects",
             "sentence": "重い荷物は持てます。",
             "romaji": "oMOI NImotsu wa moTEMAsu.",
             "translation": "I can carry heavy luggage."
           },
           {
-            "sentence": "友達のおかげで、映画はただで見られた。",
-            "romaji": "toMODACHI NO oKAGE DE eEGA WA TAda de miRAREta.",
+            "subsection": "Exceptions to potential form: 「⾒える」 and 「聞こえる」",
+            "sentence": "友達のおかげで、映画をただで⾒るのができた。",
+            "romaji": "toMODACHI NO oKAGE DE, Eega wa TAda de MIru no ga DEkita.",
             "translation": "Thanks to my friend, I was able to see the movie for free."
           },
           {
+            "subsection": "Exception to potential form: 「ある」",
             "sentence": "そんなことはありえる。",
             "romaji": "soNNA KOTO wa aRIEru.",
             "translation": "That sort of thing does happen."
@@ -468,36 +575,42 @@
         ]
       },
       {
-        "section": "Using する and なる with the に Particle",
+        "section": "Using する and なる with the に particle",
         "bank": [
           {
+            "subsection": "Using 「なる」 and 「する」 for nouns and na-adjectives",
             "sentence": "私は有名な人になる。",
-            "romaji": "waTASHI WA yuUMEI NA HITO ni NAru.",
+            "romaji": "waTASHI WA yuUMEE NA HITO ni naru.",
             "translation": "I will become famous."
           },
           {
+            "subsection": "Using 「なる」 and 「する」 for nouns and na-adjectives",
             "sentence": "私は、ハンバーガーとサラダにします。",
-            "romaji": "waTASHI WA haNBAagaa to SArada ni shiMAsu.",
+            "romaji": "waTASHI WA haNBAagaa to SArada ni shimasu.",
             "translation": "I will have a hamburger and a salad."
           },
           {
+            "subsection": "Using 「なる」 with i-adjectives",
             "sentence": "勉強をたくさんしたから、頭がよくなった。",
             "romaji": "beNKYOO O taKUSAN SHITA kara, aTAMA ga YOku natta.",
-            "translation": "I studied a lot, and became smarter."
+            "translation": "I studied a lot and became smarter."
           },
           {
+            "subsection": "Using 「なる」 and 「する」 with verbs",
             "sentence": "海外に行くことになった。",
-            "romaji": "KAigai ni iKU KOTO ni NAtta.",
+            "romaji": "KAigai ni iKU KOTO ni natta.",
             "translation": "I ended up going to overseas."
           },
           {
+            "subsection": "Using 「なる」 and 「する」 with verbs",
             "sentence": "毎日、肉を食べるようにする。",
-            "romaji": "MAinichi, niKU o taBEru you ni suru.",
+            "romaji": "MAinichi, niKU o taBEru yoo ni suru.",
             "translation": "I will aim to eat meat every day."
           },
           {
+            "subsection": "Using 「なる」 and 「する」 with verbs",
             "sentence": "一年間練習したから、ピアノが弾けるようになった。",
-            "romaji": "iCHINEnkan reNSHUU SHITA kara, piANO GA hiKEru you ni natta.",
+            "romaji": "iCHINEnkan reNSHUU SHITA kara, piANO GA hiKEru yoo ni natta.",
             "translation": "I've been practicing for a year, so now I can play the piano."
           }
         ]
@@ -506,31 +619,37 @@
         "section": "Conditionals",
         "bank": [
           {
+            "subsection": "Expressing natural consequence using 「と」",
             "sentence": "先生だと、きっと年上なんじゃないですか？",
-            "romaji": "seNSEe da to, kiTTO toSHIUE NAn jaNAi desu ka?",
+            "romaji": "seNSEe da to, kiTTO toSHIUE NAn ja NAi desu ka?",
             "translation": "They are a teacher so they have to be on the older side, right?"
           },
           {
+            "subsection": "Contextual conditionals using 「なら (ば)」",
             "sentence": "みんなが行くなら私も行く。",
             "romaji": "miNNA ga iKU NAra waTASHI MO iku.",
             "translation": "If everyone is going, I'll go too."
           },
           {
+            "subsection": "General conditionals using 「ば」",
             "sentence": "食べなければ病気になるよ。",
             "romaji": "taBENAkereba byoOKI NI NAru yo.",
             "translation": "If you don't eat, you'll get sick." 
           },
           {
+            "subsection": "Past conditional using 「たら (ば)」",
             "sentence": "学生だったら、学生割引で買えます。",
             "romaji": "gaKUSEE DAttara, gaKUSEEWAribiki de kaEMAsu.",
             "translation": "If you are a student, you can buy with a student discount."
           },
           {
+            "subsection": "Past conditional using 「たら (ば)」",
             "sentence": "家に帰ったら、誰もいなかった。",
             "romaji": "iE ni KAettara, daRE MO iNAkatta.",
             "translation": "When I got home, no one was there."
           },
           {
+            "subsection": "How 「もし」 fits into conditionals",
             "sentence": "もし時間がないなら、明日でもいいよ。",
             "romaji": "MOshi jiKAN GA NAi nara, aSHITA DEmo Ii yo.",
             "translation": "If you don't have time, tomorrow is fine too."
@@ -541,66 +660,79 @@
         "section": "Expressing \"Must\" or \"Have to\"",
         "bank": [
           {
+            "subsection": "Using 「だめ」, 「いけない」, and 「ならない」 for things that must not be done",
             "sentence": "ここに入ってはいけません。",
             "romaji": "koKO NI HAitte wa iKEMASEn.",
             "translation": "You cannot come in here."
           },
           {
+            "subsection": "Using 「だめ」, 「いけない」, and 「ならない」 for things that must not be done",
             "sentence": "それを食べてはだめ！",
             "romaji": "soRE O TAbete wa daME!",
             "translation": "You can't eat that!"
           },
           {
+            "subsection": "Using 「だめ」, 「いけない」, and 「ならない」 for things that must not be done",
             "sentence": "夜、遅くまで電話してはならない。",
             "romaji": "YOru, oSOKU MAde deNWA SHITE wa naRAnai.",
             "translation": "You must not make phone calls this late."
           },
           {
+            "subsection": "Expressing things that must be done",
             "sentence": "宿題をしなくてはいけなかった。",
             "romaji": "shuKUDAI O shiNAkute wa iKENAkatta.",
             "translation": "I had to do my homework."
           },
           {
+            "subsection": "Expressing things that must be done",
             "sentence": "毎日学校に行かないとだめです。",
             "romaji": "MAinichi gaKKOO NI iKANAi to daME desu.",
             "translation": "You have to go to school every day."
           },
           {
+            "subsection": "Expressing things that must be done",
             "sentence": "宿題をしなければだめだった。",
             "romaji": "shuKUDAI O SHINAkereba daME datta.",
             "translation": "I had to do my homework."
           },
           {
+            "subsection": "\"Must\" or \"Have to\" shortcuts",
             "sentence": "勉強しなくちゃ。",
             "romaji": "beNKYOO SHINAkucha.",
             "translation": "I have to study."
           },
           {
+            "subsection": "\"Must\" or \"Have to\" shortcuts",
             "sentence": "ご飯を食べなきゃ。",
             "romaji": "GOhan o taBENAkya.",
             "translation": "I have to eat."
           },
           {
+            "subsection": "\"Must\" or \"Have to\" shortcuts",
             "sentence": "学校に行かないと。",
             "romaji": "gaKKOO NI iKANAi to.",
             "translation": "I have to go to school."
           },
           {
+            "subsection": "\"Must\" or \"Have to\" shortcuts",
             "sentence": "ここに入っちゃだめだよ。",
             "romaji": "koKO NI HAiccha daME da yo.",
             "translation": "You cannot come in here."
           },
           {
+            "subsection": "Saying something is ok to do or not do",
             "sentence": "全部食べなくてもいいよ。",
             "romaji": "ZEnbu taBEnakute mo Ii yo.",
             "translation": "You don't have to eat everything."
           },
           {
+            "subsection": "Saying something is ok to do or not do",
             "sentence": "全部飲んでも大丈夫だよ。",
             "romaji": "ZEnbu NOnde mo daIJOobu da yo.",
             "translation": "It is okay if you drink everything."
           },
           {
+            "subsection": "Saying something is ok to do or not do",
             "sentence": "もう帰っていい？",
             "romaji": "MOo KAette Ii?",
             "translation": "Can I go home now?"
@@ -611,31 +743,37 @@
         "section": "Desire and Suggestions",
         "bank": [
           {
+            "subsection": "Verbs you want to do with 「たい」",
             "sentence": "ずっと一緒にいたい。",
             "romaji": "zuTTO ISSHO NI ITAi.",
             "translation": "I want to be with you always."
           },
           {
+            "subsection": "Verbs you want to do with 「たい」",
             "sentence": "犬と遊びたいですか。",
             "romaji": "iNU to aSOBITAi desu ka.",
             "translation": "Do you want to play with the dog?"
           },
           {
+            "subsection": "Indicating things you want or want done using 「欲しい」",
             "sentence": "部屋をきれいにしてほしいのよ。",
             "romaji": "heYA o KIree ni shiTE HOSHIi no yo.",
             "translation": "I want you to clean the room."
           },
           {
+            "subsection": "Making a motion to do something using the volitional form (casual)",
             "sentence": "明日は何を食べようか？",
             "romaji": "aSHITA wa NAni o taBEYOo ka?",
             "translation": "What should we eat tomorrow?"
           },
           {
-            "sentence": "カレーを食べましょう。",
-            "romaji": "kaREE O taBEMASHOo.",
-            "translation": "Let's eat curry."
+            "subsection": "Making a motion to do something using the volitional form (polite)",
+            "sentence": "カレーを食べましょう！",
+            "romaji": "kaREE O taBEMASHOo!",
+            "translation": "Let's eat curry!"
           },
           {
+            "subsection": "Making Suggestions using the 「ば」 or 「たら」 conditional",
             "sentence": "たまにご両親と話せばどう？",
             "romaji": "taMA NI goRYOoshin to haNAseba DOo?",
             "translation": "Why don't you talk to your parents once in a while?"
@@ -643,52 +781,43 @@
         ]
       },
       {
-        "section": "Acting on Subordinate Clauses",
+        "section": "Performing an Action on a Relative Clause",
         "bank": [
           {
+            "subsection": "The direct quote",
             "sentence": "「今日は授業がない」と先生から聞いたんだけど。",
             "romaji": "KYOo wa JUgyoo ga NAi to seNSEe kara kiITAn da kedo.",
             "translation": "I heard from the teacher that there are no classes today."
           },
           {
+            "subsection": "The direct quote",
             "sentence": "「寒い」とアリスが田中に言った。",
             "romaji": "saMUi to Arisu ga taNAKA NI itta.",
             "translation": "\"It is cold\", Alice said to Tanaka."
           },
           {
-            "sentence": "これは、日本語で何と言いますか。",
-            "romaji": "koRE WA, niHONGO DE NAn to iIMAsu ka.",
-            "translation": "What does this mean in Japanese?"
-          },
-          {
+            "subsection": "The interpreted quote",
             "sentence": "今、どこに行こうかと考えている。",
             "romaji": "Ima, DOko ni iKOo ka to kaNGAeteiru.",
-            "translation": "I am thinking about where to go."
+            "translation": "I am thinking about where to go from here."
           },
           {
+            "subsection": "The interpreted quote",
             "sentence": "彼は、これは何だと言いましたか。",
             "romaji": "KAre wa, koRE WA NAn da to iIMAshita ka.",
             "translation": "Did he say what this was?"
           },
           {
-            "sentence": "何と言いましたか。",
-            "romaji": "NAn to iIMAshita ka.",
-            "translation": "What did you say?"
-          },
-          {
+            "subsection": "Using 「って」 as a casual version of 「と」",
             "sentence": "今、時間がないって、本当？",
             "romaji": "Ima, jiKAN GA NAi tte, hoNTOO?",
             "translation": "Is that true that we don't have time right now?"
           },
           {
+            "subsection": "Using 「って」 as a casual version of 「と」",
             "sentence": "アリスって、すごくいい人でしょ？",
             "romaji": "Arisu tte, suGOKU Ii hiTO desho?",
             "translation": "Alice is a really nice person, isn't she?"
-          },
-          {
-            "sentence": "「友達」は、英語で「friend」という意味です。",
-            "romaji": "toMODACHI WA, eIGO DE friend TOIU Imi desu.",
-            "translation": "\"Tomodachi\" is \"friend\" in English."
           }
         ]
       },
@@ -696,53 +825,62 @@
         "section": "Defining and Describing",
         "bank": [
           {
+            "subsection": "Using 「いう」 to define",
+            "sentence": "「友達」は、英語で「friend」という意味です。",
+            "romaji": "toMODACHI WA, eEGO DE friend TOIU Imi desu.",
+            "translation": "\"Tomodachi\" is \"friend\" in English."
+          },
+          {
+            "subsection": "Using 「いう」 to describe anything",
             "sentence": "独身だというのは、嘘だったの？",
             "romaji": "doKUSHIN DA toiU no wa, Uso datta no?",
             "translation": "You being single was a lie, right?"
           },
           {
+            "subsection": "Using 「いう」 to describe anything",
             "sentence": "そういう人と一緒に仕事をするのは、嫌だよね。",
             "romaji": "sOOIU HITO to iSSHO NI shiGOTO O SURU no wa, iYA da yo ne.",
             "translation": "It's a drag to be working with people like that, isn't it?"
           },
           {
+            "subsection": "Rephrasing and making conclusions with 「という」",
             "sentence": "というか、もう帰らないとだめですけど。",
             "romaji": "TOIU ka, MOo kaERAnai to daME desu kedo.",
             "translation": "I should say, we have to be going home by now."
           },
           {
+            "subsection": "Using 「って」 or 「て」 for 「という」",
             "sentence": "来年留学するというのは、智子のこと？",
             "romaji": "raINEN ryuUGAKU SURU toiU no wa, TOmoko no koTO?",
             "translation": "Is it Tomoko who is going to study abroad next year?"
           },
           {
+            "subsection": "Using 「って」 or 「て」 for 「という」",
             "sentence": "来年留学するって智子のこと？",
             "romaji": "raINEN ryuUGAKU SURU tte TOmoko no koTO?",
             "translation": "Is it Tomoko who is going to study abroad next year?"
-          },
-          {
-            "sentence": "そうゆうことじゃないって！",
-            "romaji": "soUYUU KOTO ja NAi tte!",
-            "translation": "That's not what I meant!"
           }
         ]
       },
       {
-        "section": "Trying or Attempting Something",
+        "section": "Trying Something Out or Attempting to Do Something",
         "bank": [
           {
+            "subsection": "To try something out",
             "sentence": "広島のお好み焼きを食べてみたい！",
-            "romaji": "hiROSHIMA NO oKONOMIYAKI O TAbetemiTAi!",
+            "romaji": "hiROSHIMA NO oKONOMIYAKI O TAbetemitai!",
             "translation": "I want to try Hiroshima-style okonomiyaki!"
           },
           {
+            "subsection": "To attempt to do something",
             "sentence": "早く寝ようとしたけど、結局は徹夜した。",
-            "romaji": "HAyaku neYOO TO SHITA kedo, keKKYOKU wa teTSUYA SHIta",
+            "romaji": "HAyaku neYOO TO SHITA kedo, keKKYOKU wa teTSUYA SHITA",
             "translation": "I tried to go to bed early, but I ended up staying up all night."
           },
           {
+            "subsection": "To attempt to do something",
             "sentence": "毎日ジムに行こうと決めた。",
-            "romaji": "MAinichi JImu ni iKOo to kiMEta.",
+            "romaji": "MAinichi JImu ni iKOo to kimeta.",
             "translation": "I decided to go to the gym every day."
           }
         ]
@@ -751,66 +889,67 @@
         "section": "Giving and Receiving",
         "bank": [
           {
-            "sentence": "これは先生にあげる。",
-            "romaji": "koRE WA seNSEe ni aGEru.",
-            "translation": "I'm giving this to the teacher."
-          },
-          {
+            "subsection": "When to use 「あげる」",
             "sentence": "車を買ってあげるよ。",
             "romaji": "kuRUMA O kaTTE AGERU yo.",
             "translation": "I'm buying you a car."
           },
           {
+            "subsection": "When to use 「あげる」",
             "sentence": "学生がこれを先生にあげる。",
-            "romaji": "gaKUSEE GA koRE O seNSEe ni aGEru.",
+            "romaji": "gaKUSEE GA koRE O seNSEe ni ageru.",
             "translation": "The student is giving this to the teacher."
           },
           {
-            "sentence": "犬に餌をやった？",
-            "romaji": "iNU ni eSA o yaTTA?",
-            "translation": "Did you feed the dog?"
-          },
-          {
+            "subsection": "When to use 「くれる」",
             "sentence": "これは、先生がくれた。",
-            "romaji": "koRE WA, seNSEe ga kuREta.",
+            "romaji": "koRE WA, seNSEe ga kureta.",
             "translation": "The teacher gave this to me."
           },
           {
+            "subsection": "When to use 「くれる」",
             "sentence": "先生がこれを学生にくれる。",
-            "romaji": "seNSEe ga koRE O gaKUSEE NI kuREru.",
+            "romaji": "seNSEe ga koRE O gaKUSEE NI kureru.",
             "translation": "The teacher is giving this to the student."
           },
           {
+            "subsection": "When to use 「もらう」",
             "sentence": "私が友達にプレゼントをもらった。",
-            "romaji": "waTASHI GA toMODACHI NI puREzento o moRAtta.",
+            "romaji": "waTASHI GA toMODACHI NI puREzento o moratta.",
             "translation": "I got a present from my friend."
           },
           {
+            "subsection": "When to use 「もらう」",
             "sentence": "これは友達に買ってもらった。",
             "romaji": "koRE WA toMODACHI NI kaTTE MORAtta.",
             "translation": "I got this from my friend who bought it for me."
           },
           {
+            "subsection": "Asking favors with 「くれる」 or 「もらえる」",
             "sentence": "千円を貸してくれる？",
             "romaji": "SEn en o kaSHITE KUREru?",
             "translation": "Can you lend me 1000 yen?"
           },
           {
+            "subsection": "Asking favors with 「くれる」 or 「もらえる」",
             "sentence": "千円を貸してもらえる？",
             "romaji": "SEn en o kaSHITE moRAEru?",
             "translation": "Can you lend me 1000 yen?"
           },
           {
+            "subsection": "Asking favors with 「くれる」 or 「もらえる」",
             "sentence": "ちょっと静かにしてくれない？",
             "romaji": "CHOtto SHIzuka ni shiTE KURENAi?",
             "translation": "Could you be a little quieter?"
           },
           {
+            "subsection": "Asking favors with 「くれる」 or 「もらえる」",
             "sentence": "漢字で書いてもらえませんか。",
             "romaji": "kaNJI DE KAite moRAEMASEn ka.",
             "translation": "Could you write this in kanji?"
           },
           {
+            "subsection": "Asking favors with 「くれる」 or 「もらえる」",
             "sentence": "高い物を買わないでくれる？",
             "romaji": "taKAi moNO o kaWANAi de kuREru?",
             "translation": "Can you please not buy something that's too expensive?"
@@ -821,51 +960,55 @@
         "section": "Making Requests",
         "bank": [
           {
+            "subsection": "「〜ください」－ a special conjugation of 「くださる」",
             "sentence": "それをください。",
             "romaji": "soRE O kuDASAi.",
             "translation": "Please give me that."
           },
           {
+            "subsection": "「〜ください」－ a special conjugation of 「くださる」",
             "sentence": "漢字で書いてください。",
             "romaji": "kaNJI DE KAite kuDASAi.",
             "translation": "Please write this in kanji."
           },
           {
-            "sentence": "ここにこないでください。",
-            "romaji": "koKO NI KOnaide kuDASAi.",
-            "translation": "Please don't come here."
-          },
-          {
+            "subsection": "「〜ください」－ a special conjugation of 「くださる」",
             "sentence": "消しゴムを貸して。",
             "romaji": "keSHIGOmu o kaSHITE.",
-            "translation": "Please lend me your eraser."
+            "translation": "Please lend me your eraser (casual)."
           },
           {
+            "subsection": "「〜ください」－ a special conjugation of 「くださる」",
             "sentence": "遠い所に行かないでくれ。",
             "romaji": "toOI TOKORO ni iKANAi de kure.",
-            "translation": "Please don't go far."
+            "translation": "Please don't go far (commanding)."
           },
           {
+            "subsection": "Using 「〜ちょうだい」 as a casual request",
             "sentence": "ここに名前を書いてちょうだい。",
             "romaji": "koKO NI naMAE O KAite choODAI.",
             "translation": "Please write your name here."
           },
           {
+            "subsection": "Using 「〜なさい」 to make firm but polite requests",
             "sentence": "よく聞きなさい！",
             "romaji": "YOku kiKINASAi!",
             "translation": "Listen carefully!"
           },
           {
+            "subsection": "Using 「〜なさい」 to make firm but polite requests",
             "sentence": "それでいいと思うなら、そうしなよ。",
             "romaji": "soRE DE Ii to oMOo nara, soO SHINA yo.",
             "translation": "If it's okay with you, then by all means."
           },
           {
+            "subsection": "The Command Form",
             "sentence": "好きにしろ。",
             "romaji": "suKI ni shiro.",
             "translation": "Do as you please."
           },
           {
+            "subsection": "Negative Command",
             "sentence": "変なことを言うな！",
             "romaji": "HEn na koTO o iU na!",
             "translation": "Don't speak nonsense!"
@@ -876,44 +1019,93 @@
         "section": "Casual Patterns and Slang",
         "bank": [
           {
-            "sentence": "それは何？",
-            "romaji": "soRE WA NAni?",
-            "translation": "What is that?"
-          },
-          {
+            "subsection": "Sentence ordering and particles (or the lack thereof)",
             "sentence": "何それ？",
             "romaji": "NAni sore?",
             "translation": "What is that?"
           },
           {
+            "subsection": "Sentence ordering and particles (or the lack thereof)",
             "sentence": "もう食べた？昨日買ったアイス。",
             "romaji": "MOo TAbeta? kiNOO KATTA Aisu.",
             "translation": "Have you eaten the ice cream you bought yesterday?"
           },
           {
+            "subsection": "Using 「じゃん」 instead of 「じゃない」 to confirm",
             "sentence": "ほら、やっぱりレポートを書かないとだめじゃん。",
             "romaji": "HOra, yaPPAri rePOoto o kaKAnai to daME jan.",
             "translation": "Look, you have to write the report after all."
           },
           {
+            "subsection": "Using 「ってば」 and 「ったら」to show exasperation",
             "sentence": "もう行くってば！",
             "romaji": "MOo iKU tteba!",
             "translation": "I said I'm going already!"
           },
           {
+            "subsection": "Using 「ってば」 and 「ったら」to show exasperation",
             "sentence": "あなたったら、いつも忘れるんだから。",
             "romaji": "aNAta ttara, Itsumo waSURERUn da kara.",
             "translation": "Knowing you, you'll forget as always."
           },
           {
+            "subsection": "Using 「なんか」 just about everywhere",
             "sentence": "なんか食べる？",
-            "romaji": "NAn ka taBEru?",
-            "translation": "Want to eat something?"
+            "romaji": "NAnka taBEru?",
+            "translation": "Wanna eat something?"
           },
           {
+            "subsection": "Using 「なんか」 just about everywhere",
             "sentence": "今日は、なんか忙しいみたいよ。",
-            "romaji": "KYOo wa, NAn ka iSOGASHIi mitai yo.",
+            "romaji": "KYOo wa, NAnka iSOGASHIi mitai yo.",
             "translation": "You seem busy today."
+          },
+          {
+            "subsection": "Showing contempt for an action with 「〜やがる」",
+            "sentence": "あんなやつに負けやがって。じゃ、どうすんだよ？",
+            "romaji": "aNNA YAtsu ni maKE YAGAtte. JA, DOo sun da yo?",
+            "translation": "Losing to a guy like that. Well, what are you going to do?"
+          }
+        ]
+      },
+      {
+        "section": "More Sentence-Ending Particles",
+        "bank": [
+          {
+            "subsection": "「な」 and 「さ」 sentence-ending particles",
+            "sentence": "⽇本語は、たくさん勉強したけどな。まだ全然わからない。⼤丈夫よ。きっとわかるようになるからさ。",
+            "romaji": "niHONGO WA, taKUSAN BENKYOO SHITA kedo na. MAda zeNZEN WAKARANAi. daIJOobu yo. kiTTO WAKAru yoo ni NAru kara sa.",
+            "translation": "I studied Japanese a lot, right? But, I still don't get it at all. No problem. You'll become able to understand for sure, you know?"
+          },
+          {
+            "subsection": "「かい」 and 「だい」 sentence-ending particles",
+            "sentence": "おい、どこに⾏くんだい？",
+            "romaji": "Oi, DOko ni iKUn dai?",
+            "translation": "Hey, where are you going? (Masculine)"
+          },
+          {
+            "subsection": "「かい」 and 「だい」 sentence-ending particles",
+            "sentence": "さきちゃんって呼んでもいいかい？",
+            "romaji": "SAkichan tte yoNDE MO Ii kai?",
+            "translation": "Can I call you Saki-chan? (Masculine)"
+          },
+          {
+            "subsection": "Gender-specific sentence-ending particles",
+            "sentence": "もう時間がないわ。",
+            "romaji": "MOo jiKAN GA NAi wa.",
+            "translation": "We don't have much time. (Feminine)"
+          },
+          {
+            "subsection": "Gender-specific sentence-ending particles",
+            "sentence": "これで、もう終わりだぜ。",
+            "romaji": "koRE DE, MOo oWARI DA ze.",
+            "translation": "That's a wrap. (Masculine)"
+          },
+          {
+            "subsection": "Gender-specific sentence-ending particles",
+            "sentence": "いい⼤学に⼊れるかしら？",
+            "romaji": "Ii daIGAKU NI HAIREru kashira?",
+            "translation": "I wonder if I can enter a good college. (Feminine)"
           }
         ]
       }
@@ -926,29 +1118,28 @@
         "section": "Causative and Passive Verbs",
         "bank": [
           {
-            "sentence": "全部食べさせた。",
-            "romaji": "ZEnbu taBESAseta.",
-            "translation": "I made him eat everything."
-          },
-          {
+            "subsection": "Causative Verbs",
             "sentence": "先生が学生に宿題をたくさんさせた。",
-            "romaji": "seNSEe ga gaKUSEE NI shuKUDAI O taKUSAN saseta.",
+            "romaji": "seNSEe ga gaKUSEE NI shuKUDAI O taKUSAN saSETA.",
             "translation": "The teacher made the students do a lot of homework."
           },
           {
+            "subsection": "Passive Verbs",
             "sentence": "みんなに変だと言われます。",
             "romaji": "miNNA ni HEn da to iWAREMAsu.",
-            "translation": "I am told that it's strange."
+            "translation": "I get called weird by everyone."
           },
           {
+            "subsection": "Using passive form to show politeness",
             "sentence": "明日の会議に行かれるんですか？",
             "romaji": "aSHITA NO KAigi ni iKARERUn desu ka?",
-            "translation": "Are you able to attend tomorrow's meeting?"
+            "translation": "Are you going to tomorrow's meeting? (Polite)"
           },
           {
-            "sentence": "あいつに二時間も待たせられた。",
-            "romaji": "aITSU NI niJIkan mo maTASErareta.",
-            "translation": "I was made to wait for two hours by that guy."
+            "subsection": "Causative-Passive Forms",
+            "sentence": "あいつに二時間も待たされた。",
+            "romaji": "aITSU NI NIJIkan mo maTASAREta.",
+            "translation": "I was made to wait 2 hours by that guy."
           }
         ]
       },
@@ -956,81 +1147,78 @@
         "section": "Honorific and Humble Forms",
         "bank": [
           {
+            "subsection": "Set expressions",
             "sentence": "推薦状を書いてくださるんですか。",
             "romaji": "suISENJOO O KAite kuDASArun desu ka.",
-            "translation": "Would you be willing to write a letter of recommendation?"
+            "translation": "Will you be writing me a letter of recommendation?"
           },
           {
+            "subsection": "Set expressions",
             "sentence": "私が書いたレポートを見ていただけますか。",
             "romaji": "waTASHI GA KAita rePOoto o MIte iTADAKEMAsu ka.",
-            "translation": "Would you be willing to look at the report I wrote?"
+            "translation": "Would you mind looking at the report I wrote?"
           },
           {
+            "subsection": "More humble substitutions",
             "sentence": "こちらは、私の部屋でございます。",
-            "romaji": "koCHIRA WA, waTASHI NO HEYA de goZAIMAsu.",
+            "romaji": "koCHIRA WA, waTASHI NO heYA de goZAIMAsu.",
             "translation": "This is my room."
           },
           {
+            "subsection": "Honorific and humble conjugations",
             "sentence": "先生はお見えになりますか。",
-            "romaji": "seNSEe wa oMIE NI NARIMAsu ka?",
-            "translation": "Will the teacher be coming?"
+            "romaji": "seNSEe wa oMIE NI naRIMAsu ka?",
+            "translation": "Have you seen the teacher?"
           },
           {
+            "subsection": "Honorific and humble conjugations",
             "sentence": "もうお帰りですか。",
             "romaji": "MOo oKAERI DEsu ka.",
             "translation": "Are you going home already?"
           },
           {
+            "subsection": "Honorific and humble conjugations",
             "sentence": "店内でお召し上がりですか。",
             "romaji": "TEnnai de oMESHIAGARI DEsu ka.",
             "translation": "Will you be eating inside the restaurant?"
           },
           {
+            "subsection": "Honorific and humble conjugations",
             "sentence": "少々お待ちください。",
             "romaji": "SHOoshoo oMACHIKUDASAi.",
             "translation": "Please wait a moment."
           },
           {
+            "subsection": "Honorific and humble conjugations",
             "sentence": "こちらにご覧下さい。",
             "romaji": "koCHIRA NI goRAN KUDASAi.",
             "translation": "Please take a look here."
-          },
-          {
-            "sentence": "よろしくお願いします。",
-            "romaji": "yoROSHIKU oNEGAISHIMAsu.",
-            "translation": "I look forward to working with you."
-          },
-          {
-            "sentence": "すみません、お待たせしました。",
-            "romaji": "suMIMASEn, oMATASE SHIMAshita",
-            "translation": "Sorry to have kept you waiting."
-          },
-          {
-            "sentence": "いらっしゃいませ",
-            "romaji": "iRASSHAIMAse",
-            "translation": "Welcome."
           }
         ]
       },
       {
-        "section": "Unintended Actions",
+        "section": "Things that Happen Unintentionally",
         "bank": [
           {
+            "subsection": "Using 「しまう」 with other verbs",
             "sentence": "そのケーキを全部食べてしまった。",
             "romaji": "soNO KEeki o ZEnbu TAbete shimatta.",
             "translation": "I ended up eating all of that cake."
           },
           {
+            "subsection": "Using the casual version of 「〜てしまう」",
             "sentence": "もう帰っちゃっていい？",
             "romaji": "MOo KAecchatte ii?",
             "translation": "Can I go home now?"
           },
           {
+            "subsection": "Using the casual version of 「〜てしまう」",
             "sentence": "ごめん、ついお前を呼んじまった。",
             "romaji": "goMEN, TSUI oMAE O yoNJIMAtta.",
             "translation": "Sorry, I ended up calling you."
           },
           {
+            "subsection": "Alternate meaning of 「しまう」",
             "sentence": "宿題をやってしまいなさい。",
             "romaji": "shuKUDAI O yaTTE SHIMAINASAi.",
             "translation": "Make sure to finish your homework."
@@ -1041,49 +1229,57 @@
         "section": "Special Expressions with Generic Nouns",
         "bank": [
           {
+            "subsection": "Using 「こと」 to say whether something has happened",
             "sentence": "徹夜して、宿題することはある。",
             "romaji": "teTSUYA SHITE, shuKUDAI SURU KOTO wa Aru.",
             "translation": "There are times when I stay up all night to do homework."
           },
           {
+            "subsection": "Using 「こと」 to say whether something has happened",
             "sentence": "日本の映画を観たことないの？",
             "romaji": "niHON NO Eega o MIta koto NAi no?",
-            "translation": "You haven't seen a Japanese movie?"
+            "translation": "You've never seen a Japanese movie?"
           },
           {
+            "subsection": "Using 「ところ」 as an abstract place",
             "sentence": "今は授業が終ったところです。",
             "romaji": "Ima wa JUgyoo ga oWATTA TOKORO desu.",
-            "translation": "I just finished class."
+            "translation": "Class has ended just now."
           },
           {
+            "subsection": "Using 「もの」 as a casual feminine way to emphasize",
             "sentence": "どうしてこなかったの？授業があったもん。",
             "romaji": "DOoshite KOnakatta no? JUgyoo ga Atta mon.",
-            "translation": "Why didn't you come? There was class."
+            "translation": "Why didn't you come? I had class. (Feminine)"
           }
         ]
       },
       {
-        "section": "Various Degrees of Certainty",
+        "section": "Expressing Various Levels of Certainty",
         "bank": [
           {
+            "subsection": "Using 「かもしれない」 to express uncertainty",
             "sentence": "スミスさんは食堂に行ったかもしれません。",
             "romaji": "suMIsusan wa shoKUDOO NI iTTA kamoshiREMASEn.",
-            "translation": "Smith may have gone to the cafeteria."
+            "translation": "Smith-san may have gone to the cafeteria."
           },
           {
+            "subsection": "Using 「でしょう」 to express a fair amount of certainty (polite)",
             "sentence": "あなたは、学生さんでしょうか。",
             "romaji": "aNAta wa, gaKUSEESAN DESHOo ka.",
             "translation": "Are you a student?"
           },
           {
+            "subsection": "Using 「でしょう」 and 「だろう」 to express strong amount of certainty (casual)",
             "sentence": "あっ！遅刻しちゃう！だから、時間がないって言ったでしょう！",
             "romaji": "A! chiKOKU shiCHAU! DAkara, jiKAN GA NAi tte iTTA deshoo!",
-            "translation": "Ah! I'm going to be late! That's why I said we don't have time!"
+            "translation": "Ah! We're going to be late! That's why I told you there was no time!"
           },
           {
+            "subsection": "Using 「でしょう」 and 「だろう」 to express strong amount of certainty (casual)",
             "sentence": "もう家に帰るんだろう。そうよ。",
             "romaji": "MOo iE ni kaErun daroo. soO YO.",
-            "translation": "You're going home already, right? Yes."
+            "translation": "You're going home already, right? That's right."
           }
         ]
       },
@@ -1091,56 +1287,73 @@
         "section": "Expressing Amounts",
         "bank": [
           {
+            "subsection": "Indicating that's all there is using 「だけ」",
             "sentence": "それだけは、食べないでください。",
             "romaji": "soRE DAke wa, taBEnaide kuDASAi.",
-            "translation": "Please don't eat just that."
+            "translation": "Please don't eat that and only that."
           },
           {
+            "subsection": "Using 「のみ」 as a formal version of 「だけ」",
             "sentence": "この乗車券は発売当日のみ有効です。",
             "romaji": "koNO JOOSHAken wa haTSUBAI toOJITSU NOmi yuUKOO desu.",
-            "translation": "This ticket is only valid on the day of sale."
+            "translation": "This boarding ticket is only valid on the date on which it was purchased."
           },
           {
+            "subsection": "Indication that there's nothing else using 「しか」",
             "sentence": "今日は忙しくて、朝ご飯しか食べられなかった。",
             "romaji": "KYOo wa iSOGASHIkute, aSAGOhan shika taBERAREnakatta.",
-            "translation": "I was busy today, so I could only eat breakfast."
+            "translation": "I was busy today and ate nothing but breakfast."
           },
           {
+            "subsection": "Indication that there's nothing else using 「しか」",
             "sentence": "こうなったら、逃げるしかない。",
             "romaji": "koO NAttara, niGEru shika NAi.",
-            "translation": "If it comes to this, there's no choice but to run away."
+            "translation": "Since it's come to this, there's no choice but to run away."
           },
           {
+            "subsection": "Expressing the opposite of 「だけ」 with 「ばかり」",
             "sentence": "崇君は漫画ばっかり読んでてさ。かっこ悪い。",
             "romaji": "TAkashikun wa maNGA baKKAri YOndete sa. kaKKOWARUi.",
-            "translation": "Takashi is always reading manga. It's uncool."
+            "translation": "Takashi-kun is reading nothing but comic books... He's so uncool."
           },
           {
+            "subsection": "Expressing the opposite of 「だけ」 with 「ばかり」",
             "sentence": "直美ちゃんと遊ぶばっかりでしょう！",
-            "romaji": "naOMICHAN TO aSOBU baKKAri deshoo!",
-            "translation": "You are always playing with Naomi, aren't you?"
+            "romaji": "naOMICHAN TO aSOBU BAKKAri deshoo!",
+            "translation": "You're hanging out with Naomi-chan all the time, aren't you!"
           },
           {
+            "subsection": "Saying there's too much of something using 「すぎる」",
             "sentence": "佐藤さんは料理が上手で、また食べ過ぎました。",
             "romaji": "SAtoosan wa RYOori ga joOZU de, maTA taBESUGIMAshita.",
-            "translation": "Sato is good at cooking, and I ate too much again."
+            "translation": "Satou-san is good at cooking and I ate too much again."
           },
           {
+            "subsection": "Saying there's too much of something using 「すぎる」",
             "sentence": "時間が足りなさすぎて、何もできなかった。",
             "romaji": "jiKAN GA TARINASASUgite, naNI MO deKInakatta.",
             "translation": "I didn't have enough time, so I couldn't do anything."
           },
           {
+            "subsection": "Saying there's too much of something using 「すぎる」",
+            "sentence": "昨晩のこと、全然覚えてないな。それは飲みすぎだよ。",
+            "romaji": "saKUBAN NO KOTO, zeNZEN OBOETENAi na. soRE WA NOMISUGI da yo.",
+            "translation": "Man, I don't remember anything about last night. You've had one too many drinks."
+          },
+          {
+            "subsection": "Adding the 「も」 particle to express excessive amounts",
             "sentence": "昨日、電話三回もしたよ！",
             "romaji": "kiNOO, deNWA saNKAI mo shita yo!",
-            "translation": "I called you three times yesterday!"
+            "translation": "I called you like three times yesterday!"
           },
           {
+            "subsection": "Using 「ほど」 to express the extent of something",
             "sentence": "寝る時間がないほど忙しい。",
             "romaji": "neRU jiKAN GA NAi hodo iSOGASHIi.",
-            "translation": "I'm so busy that I don't have time to sleep."
+            "translation": "I am busy to the extent that there's no time to sleep."
           },
           {
+            "subsection": "Using 「〜さ」 with adjectives to indicate an amount",
             "sentence": "このビルの高さは何ですか？",
             "romaji": "koNO BIru no taKAsa wa NAn desu ka?",
             "translation": "What is the height of this building?"
@@ -1148,157 +1361,166 @@
         ]
       },
       {
-        "section": "Similarity or Hearsay",
+        "section": "Various Ways to Express Similarity and Hearsay",
         "bank": [
           {
+            "subsection": "Expressing similarity with よう (様)",
             "sentence": "ここには、誰もいないようだ。",
             "romaji": "koKO NI WA, daRE MO iNAI YOo da.",
-            "translation": "It seems that there is no one here."
+            "translation": "Looks like no one is here."
           },
           {
-            "sentence": "学生のようだ。",
-            "romaji": "gaKUSEE NO YOo da.",
-            "translation": "He seems to be a student."
-          },
-          {
+            "subsection": "Expressing similarity with よう (様)",
             "sentence": "ここは静かなようだ。",
             "romaji": "koKO WA SHIzuka na YOo da.",
-            "translation": "It seems that it is quiet here."
+            "translation": "Looks like it's quiet."
           },
           {
+            "subsection": "Expressing similarity with よう (様)",
             "sentence": "彼は学生のような雰囲気ですね。",
             "romaji": "KAre wa gaKUSEE NO YOo na fuNIki desu ne.",
-            "translation": "He has the atmosphere of a student, doesn't he?"
+            "translation": "He has a student-like atmosphere."
           },
           {
+            "subsection": "Expressing similarity with よう (様)",
             "sentence": "何も起こらなかったように言った。",
             "romaji": "naNI MO oKORAnakatta YOo ni iTTA.",
             "translation": "He said as if nothing had happened."
           },
           {
+            "subsection": "Using 「みたい」 to say something looks like something else",
             "sentence": "制服を着ている姿をみると、学生みたいです。",
             "romaji": "seEFUKU O kiTEIRU SUgata o MIru to, gaKUSEE MItai desu.",
-            "translation": "When I see you wearing a uniform, you look like a student."
+            "translation": "Looking at the school uniform-wearing figure, I can see the student resemblance."
           },
           {
+            "subsection": "Using 「みたい」 to say something looks like something else",
             "sentence": "このピザはお好み焼きみたいじゃない？",
-            "romaji": "koNO PIza wa oKONOMIYAKI MItai janai?",
+            "romaji": "koNO PIza wa oKONOMIYAKI MItai ja nai?",
             "translation": "Doesn't this pizza look like okonomiyaki?"
           },
           {
-            "sentence": "このピザはお好み焼きのように見える。",
-            "romaji": "koNO PIza wa oKONOMIYAKI NO YOo ni miEru.",
-            "translation": "This pizza looks like okonomiyaki."
-          },
-          {
+            "subsection": "Guessing at an outcome using 「〜そう」",
             "sentence": "この辺りにありそうだけどな。",
             "romaji": "koNO Atari ni aRISOo da kedo na.",
-            "translation": "It seems like it should be around here."
+            "translation": "It seems likely that it would be around here but..."
           },
           {
+            "subsection": "Guessing at an outcome using 「〜そう」",
             "sentence": "この漬物はおいしそう！",
-            "romaji": "koNO TSUKEMONO WA oISHISOo!",
-            "translation": "These pickles look delicious!"
+            "romaji": "koNO TSUKEMONO WA OISHISOo!",
+            "translation": "I bet this pickled vegetable is tasty!"
           },
           {
+            "subsection": "Guessing at an outcome using 「〜そう」",
             "sentence": "これはただの試合じゃなさそうだ。",
             "romaji": "koRE WA TAda no shiAI ja naSASOo da.",
-            "translation": "This doesn't seem like just a match."
+            "translation": "This isn't likely to be an ordinary match."
           },
           {
+            "subsection": "Expressing hearsay using 「〜そうだ」",
             "sentence": "毎日会いに行ったそうです。",
             "romaji": "MAinichi Ai ni iTTA SOo desu.",
-            "translation": "I heard that he went to see her every day."
+            "translation": "I heard he went to see them everyday."
           },
           {
+            "subsection": "Expressing hearsay using 「〜そうだ」",
             "sentence": "今日、田中さんはこないの？だそうです。",
             "romaji": "KYOo, taNAKASAN WA KOnai no? daSOo desu.",
-            "translation": "I heard that Tanaka isn't coming today."
+            "translation": "Is Tanaka-san not coming today? So I hear."
           },
           {
+            "subsection": "Expressing hearsay or behavior using 「〜らしい」",
             "sentence": "あの人は何なの？美由紀さんの友達らしいですよ。",
             "romaji": "aNO HITO wa NAn nano? miYUKISAN NO toMODACHI RASHIi desu yo.",
-            "translation": "What is that person? He seems to be a friend of MiYUKI-san."
+            "translation": "Who is that person over there? I heard they are Miyuki-san's friend."
           },
           {
+            "subsection": "Expressing hearsay or behavior using 「〜らしい」",
             "sentence": "あの子は子供らしくない。",
             "romaji": "aNO KO WA koDOMO RASHIkunai.",
-            "translation": "That child doesn't seem like a child."
+            "translation": "That child does not act like a child."
           },
           {
+            "subsection": "「っぽい」: Slang expression of similarity",
             "sentence": "みんなで、もう全部食べてしまったっぽいよ。",
             "romaji": "miNNA de, MOo ZEnbu TAbete shimatta PPOi yo.",
-            "translation": "It seems like everyone has already eaten everything."
+            "translation": "It appears that everybody ate everything already."
           }
         ]
       },
       {
-        "section": "Using 方 and よる",
+        "section": "Using ⽅ and よる for Comparisons and Other Functions",
         "bank": [
           {
+            "subsection": "Using 「⽅」 for comparisons",
             "sentence": "鈴木さんの方が若い。",
             "romaji": "suZUKISAN NO HOo ga waKAi.",
-            "translation": "Suzuki is younger."
+            "translation": "Suzuki-san is younger."
           },
           {
+            "subsection": "Using 「⽅」 for comparisons",
             "sentence": "赤ちゃんは、静かな方が好き。",
             "romaji": "Akachan wa, SHIzuka na HOo ga suKI.",
-            "translation": "Babies like quietness."
+            "translation": "I prefer quiet babies."
           },
           {
+            "subsection": "Using 「⽅」 for comparisons",
             "sentence": "ゆっくり食べた方が健康にいいよ。",
             "romaji": "yuKKUri TAbeta hoo ga keNKOO NI Ii yo.",
-            "translation": "Eating slowly is good for your health."
+            "translation": "It's better for your health to eat slowly."
           },
           {
-            "sentence": "マトリックス・レボリューションを見ない方がいいよ。",
-            "romaji": "maTORIkkusu reBORYUUshon o MInai hoo ga Ii yo.",
-            "translation": "You shouldn't watch The Matrix Revolutions."
+            "subsection": "Using 「⽅」 for comparisons",
+            "sentence": "怖い映画は観ない⽅がいいよ。",
+            "romaji": "koWAi Eega wa MInai hoo ga Ii yo.",
+            "translation": "It's better not to watch scary movies."
           },
           {
-            "sentence": "花より団子。",
-            "romaji": "haNA yori daNGO.",
-            "translation": "Dumplings over flowers."
-          },
-          {
+            "subsection": "Using 「より」 for comparisons",
             "sentence": "ご飯の方が、パンよりおいしい。",
             "romaji": "GOhan no HOo ga, PAn yori oISHIi.",
-            "translation": "Rice is more delicious than bread."
+            "translation": "Rice tastes better than bread."
           },
           {
+            "subsection": "Using 「より」 as a superlative",
             "sentence": "この仕事は誰よりも早くできます。",
             "romaji": "koNO SHIGOTO WA DAre yori mo HAyaku deKIMAsu.",
-            "translation": "I can do this job faster than anyone else."
+            "translation": "I can do this job more quickly than anyone else."
           },
           {
+            "subsection": "Using 「⽅」 to express a way to do something",
             "sentence": "漢字の書き方を教えてくれますか？",
             "romaji": "kaNJI NO kaKIKAta o oSHIETE KUREMAsu ka?",
-            "translation": "Can you teach me how to write kanji?"
+            "translation": "Can you teach me the way of writing kanji?"
           },
           {
+            "subsection": "Using 「によって」 to express dependency",
             "sentence": "人によって話が違う。",
             "romaji": "hiTO NI YOTTE haNASHI ga chiGAu.",
-            "translation": "The story differs depending on the person."
+            "translation": "The story is different depending on the person."
           },
           {
+            "subsection": "Using 「によって」 to express dependency",
             "sentence": "今日は飲みに行こうか？それは、裕子によるね。",
             "romaji": "KYOo wa NOmi ni iKOo ka? soRE WA, YUuko ni yoru ne.",
-            "translation": "Shall we go drinking today? That depends on Yuko."
+            "translation": "Shall we go drinking today? That depends on Yuuko."
           },
           {
+            "subsection": "Indicating a source of information using 「によると」",
             "sentence": "天気予報によると、今日は雨だそうだ。",
             "romaji": "teNKIYOhoo ni yoRU TO, KYOo wa Ame da SOo da.",
-            "translation": "According to the weather forecast, it seems that it will rain today."
+            "translation": "According to the weather forecast, I hear today is rain."
           }
         ]
       },
       {
-        "section": "Actions that are Easy or Hard",
+        "section": "Saying Something is Easy or Difficult to Do",
         "bank": [
           {
             "sentence": "この字は読みにくい",
             "romaji": "koNO JI wa yoMINIKUi",
-            "translation": "This character is hard to read."
+            "translation": "This hand-writing is hard to read."
           },
           {
             "sentence": "カクテルはビールより飲みやすい。",
@@ -1311,14 +1533,16 @@
             "translation": "The room was dark, so it was hard to see."
           },
           {
+            "subsection": "Variations of 「〜にくい」 with 「〜がたい」 and 「〜づらい」",
             "sentence": "とても信じがたい話だが、本当に起こったらしい。",
             "romaji": "toTEMO shiNJIGATAi haNASHI da ga, hoNTOO NI OKOtta raSHIi.",
-            "translation": "It's a story that's hard to believe, but it seems that it really happened."
+            "translation": "It's a very difficult to believe story but it seems from hearsay that it really happened."
           },
           {
+            "subsection": "Variations of 「〜にくい」 with 「〜がたい」 and 「〜づらい」",
             "sentence": "待ち合わせは、分かりづらい場所にしないでね。",
             "romaji": "maCHIAWASE WA, waKARIZURAi baSHO NI shiNAI de ne.",
-            "translation": "Don't make the meeting place hard to find."
+            "translation": "Please don't pick a difficult to understand location for the meeting arrangement."
           }
         ]
       },
@@ -1326,34 +1550,28 @@
         "section": "More Negative Verbs",
         "bank": [
           {
+            "subsection": "Doing something without doing something else",
             "sentence": "何も食べないで寝ました。",
             "romaji": "naNI MO taBEnai de neMAshita.",
-            "translation": "I went to bed without eating anything."
+            "translation": "I went to sleep without eating anything."
           },
           {
-            "sentence": "先生と相談しないで、この授業を取ることは出来ない。",
-            "romaji": "seNSEe to soUDAN SHINAI de, koNO JUgyoo o TOru koTO wa deKInai.",
-            "translation": "You can't take this class without consulting the teacher."
-          },
-          {
+            "subsection": "Doing something without doing something else",
             "sentence": "彼は何も言わず、帰ってしまった。",
             "romaji": "KAre wa naNI MO IWAzu, KAette shimatta.",
             "translation": "He went home without saying anything."
           },
           {
+            "subsection": "Doing something without doing something else",
             "sentence": "勉強せずに東大に入れると思わないな。",
             "romaji": "beNKYOO SEzu ni toODAI NI haIREru to oMOWAnai na.",
             "translation": "I don't think you can get into Tokyo University without studying."
           },
           {
+            "subsection": "A casual masculine type of negative that ends in 「ん」",
             "sentence": "そんなことはさせん！",
             "romaji": "soNNA KOTO wa saSEN!",
             "translation": "I won't let you do such a thing!"
-          },
-          {
-            "sentence": "皆、今日行くって、知らんかったよ。",
-            "romaji": "miNNA, KYOo ikU tte, shiRANKAtta yo.",
-            "translation": "I didn't know everyone was going today."
           }
         ]
       },
@@ -1361,96 +1579,95 @@
         "section": "Hypothesizing and Concluding",
         "bank": [
           {
+            "subsection": "Coming to a conclusion with 「わけ」",
             "sentence": "いくら英語を勉強しても、うまくならないの。つまり、語学には、能力がないという訳か。失礼ね。",
             "romaji": "Ikura eEGO O beNKYOO SHITE mo, Umaku naRAnai no. TSUmari, goGAKU NI wa, NOoryoku ga NAi to iU WAke ka. shiTSUree ne.",
-            "translation": "No matter how much I study English, I don't get better. In other words, it means that I don't have the ability for languages. How rude."
+            "translation": "No matter how much I study, I don't become better at English. So basically, it means that you don't have ability at language. How rude."
           },
           {
+            "subsection": "Coming to a conclusion with 「わけ」",
             "sentence": "広子の家に行ったことある？あるわけないでしょう。",
             "romaji": "HIroko no iE ni iTTA KOTO Aru? Aru wake NAi deshoo.",
-            "translation": "Have you ever been to Hiroko's house? There's no way I have."
+            "translation": "Have you ever gone to Hiroko's house? There's no way I would have ever gone to her house, right?"
           },
           {
-            "sentence": "ここの試験に合格するのはわけない。",
-            "romaji": "koKO NO shiKEn ni goOKAKU SURU no wa waKENAi.",
-            "translation": "Passing this exam is a piece of cake."
-          },
-          {
+            "subsection": "Coming to a conclusion with 「わけ」",
             "sentence": "ここまできて、あきらめるわけにはいかない。",
             "romaji": "koKO MAde kite, aKIRAMEru WAke ni wa iKANAi.",
-            "translation": "Having come this far, I can't give up."
+            "translation": "After coming this far, I must not give up."
           },
           {
+            "subsection": "Making hypotheses with 「とする」",
             "sentence": "今から行くとしたら、９時に着くと思います。",
             "romaji": "Ima kara iKU TO shiTAra, KUji ni TSUku to oMOIMAsu.",
-            "translation": "If we leave now, I think we'll arrive at 9 o'clock."
+            "translation": "If we suppose that we go from now, I think we will arrive at 9:00."
           },
           {
+            "subsection": "Making hypotheses with 「とする」",
             "sentence": "観客として参加させてもらった。",
             "romaji": "kaNKYAKU TO SHITE saNKA SASETE moRAtta.",
-            "translation": "I was allowed to participate as an audience member."
+            "translation": "I was allowed to participate as a spectator."
           },
           {
+            "subsection": "Making hypotheses with 「とする」",
             "sentence": "朝ご飯を食べたとしても、もう昼だからお腹が空いたでしょう。",
             "romaji": "aSAGOhan o TAbeta to shiTE mo, MOo hiRU dakara oNAKA GA suITA deshoo.",
-            "translation": "Even if you ate breakfast, it's already noon, so you must be hungry."
+            "translation": "Even assuming that you ate breakfast, because it's already noon, you're probably hungry, right?"
           }
         ]
       },
       {
-        "section": "Time-specific Actions",
+        "section": "Expressing Time-specific Actions",
         "bank": [
           {
+            "subsection": "Expressing what just happened with 「〜ばかり」",
             "sentence": "すみません、今食べたばかりなので、お腹がいっぱいです。",
             "romaji": "suMIMASEn, Ima TAbeta BAkari na node, oNAKA GA iPPAI DEsu.",
-            "translation": "Sorry, I just ate, so I'm full."
+            "translation": "Sorry, but I'm full having just eaten."
           },
           {
-            "sentence": "10キロを走ったばかりで、凄く疲れた。",
-            "romaji": "JUkkiro o haSHItta BAkari de, suGOku tsuKAreta.",
-            "translation": "I just ran 10 kilometers, and I'm really tired."
-          },
-          {
+            "subsection": "Express what occurred immediately after with 「とたん」",
             "sentence": "窓を開けたとたんに、猫が跳んでいった。",
             "romaji": "MAdo o aKETA toTAn ni, NEko ga toNDE Itta.",
-            "translation": "As soon as I opened the window, the cat jumped out."
+            "translation": "As soon as I opened window, cat jumped out."
           },
           {
+            "subsection": "Using 「ながら」 for two concurrent actions",
             "sentence": "テレビを観ながら、宿題をする。",
             "romaji": "TErebi o miNAgara, shuKUDAI O suru.",
-            "translation": "I do my homework while watching TV."
+            "translation": "I do homework while watching TV."
           },
           {
+            "subsection": "Using 「ながら」 with state-of-being",
             "sentence": "彼は、初心者ながらも、実力はプロと同じだ。",
             "romaji": "KAre wa, shoSHINSHA NAgara mo, jiTSURYOKU WA PUro to oNAJI DA.",
-            "translation": "Although he is a beginner, his ability is the same as a professional."
+            "translation": "Even while he is a beginner, his actual skills are the same as a pro."
           },
           {
+            "subsection": "To repeat something with reckless abandon using 「まくる」",
             "sentence": "アメリカにいた時はコーラを飲みまくっていた。",
             "romaji": "aMERIKA NI ITA TOki wa KOora o noMI MAKUtteita.",
-            "translation": "When I was in America, I drank a lot of cola."
+            "translation": "When I was in the US, I drank coke like all the time."
           }
         ]
       },
       {
-        "section": "Expressing a Lack of Change",
+        "section": "Leaving Something the Way It Is",
         "bank": [
           {
+            "subsection": "Using 「まま」 to express a lack of change",
             "sentence": "このままで宜しいですか？",
             "romaji": "koNO MAMA de yoROSHIi desu ka?",
-            "translation": "Is it okay to leave it like this?"
+            "translation": "Is it ok just like this?"
           },
           {
+            "subsection": "Using 「まま」 to express a lack of change",
             "sentence": "半分しか食べてないままで捨てちゃダメ！",
             "romaji": "haNBUN SHIka TAbetenai maMA de suTECHA daME!",
-            "translation": "Don't throw it away when you've only eaten half!"
+            "translation": "You can't throw it out leaving it in that half-eaten condition!"
           },
           {
-            "sentence": "テレビを付けっぱなしにしなければ眠れない人は、結構いる。",
-            "romaji": "TErebi o tsuKEPPANASHI NI shiNAkereba neMURENAI HITO wa, KEkkoo iRU.",
-            "translation": "There are quite a few people who can't sleep unless they leave the TV on."
-          },
-          {
+            "subsection": "Using 「っぱなし」 to leave something the way it is",
             "sentence": "窓が開けっ放しだったので、蚊がいっぱい入った。",
             "romaji": "MAdo ga aKEPPANASHI DAtta node, ka GA iPPAI HAitta.",
             "translation": "Since the window was left open, a lot of mosquitoes got in."
@@ -1460,7 +1677,98 @@
     ]
   },
   {
-    "category": "JLPT Grammar",
+    "category": "Advanced Topics",
+    "bank": [
+      {
+        "section": "Formal Expressions",
+        "bank": [
+          {
+            "subsection": "Negative of 「である」",
+            "sentence": "それは不公平ではないでしょうか。",
+            "romaji": "soRE WA FUKOohei de wa NAi deshou ka.",
+            "translation": "Wouldn't you consider that to be unfair?"
+          },
+          {
+            "subsection": "Sequential relative clauses in formal language",
+            "sentence": "写真が数枚入っており、",
+            "romaji": "shaSHIN GA suUMAi HAitteori,",
+            "translation": "With several photos inside,"
+          }
+        ]
+      },
+      {
+        "section": "Things that Should be a Certain Way",
+        "bank": [
+          {
+            "subsection": "Using 「はず」 to describe an expectation",
+            "sentence": "彼は漫画マニアだから、これらをもう全部読んだはずだよ。",
+            "romaji": "KAre wa maNGA MAnia dakara, koREra o MOo ZEnbu YOnda haZU DA yo.",
+            "translation": "He has a mania for comic books so I expect he read all these already."
+          },
+          {
+            "subsection": "Using 「べき」 to describe actions one should do",
+            "sentence": "何かを買う前に本当に必要かどうかをよく考えるべきだ。",
+            "romaji": "NAnika o kaU MAe ni hoNTOO NI hiTSUYOO KA DOo ka o YOku kaNGAEru BEki da.",
+            "translation": "Before buying something, one should think well on whether it's really necessary or not."
+          }
+        ]
+      },
+      {
+        "section": "Expressing the Minimum Expectation",
+        "bank": [
+          {
+            "subsection": "Using 「(で)さえ」 to describe the minimum requirement",
+            "sentence": "宿題が多すぎて、トイレに行く時間さえなかった。",
+            "romaji": "shuKUDAI GA oOSUgite, TOire ni iKU jiKAN SAE NAkatta.",
+            "translation": "There was so much homework, I didn't even have time to go to the bathroom."
+          },
+          {
+            "subsection": "Using 「(で)さえ」 to describe the minimum requirement",
+            "sentence": "ビタミンを食べさえすれば、健康が保証されますよ。",
+            "romaji": "biTAmin o TAbe sae suREba, keNKOO GA hoSHOO SAREMAsu yo.",
+            "translation": "Simply eating vitamins will guarantee your health."
+          },
+          {
+            "subsection": "「おろか」 - It's not even worth considering",
+            "sentence": "漢字はおろか、ひらがなさえ読めないよ！",
+            "romaji": "kaNJI WA Oroka, hiRAGAna sae yoMEnai yo!",
+            "translation": "Forget about Kanji, I can't even read Hiragana!"
+          }
+        ]
+      },
+      {
+        "section": "Showing Signs of Something",
+        "bank": [
+          {
+            "subsection": "Showing outward signs of an emotion using 「〜がる」",
+            "sentence": "うちの子供はプールに入るのを理由もなく怖がる。",
+            "romaji": "uCHI NO koDOMO WA PUuru ni HAiru no o riYUU MO NAku koWAGAru.",
+            "translation": "Our child acts afraid about entering a pool without any reason."
+          },
+          {
+            "subsection": "Showing outward signs of an emotion using 「〜がる」",
+            "sentence": "家に帰ったら、すぐパソコンを使いたがる。",
+            "romaji": "iE ni KAettara, SUgu paSOKON O tsuKAITAGAru.",
+            "translation": "He soon act like wanting to use computer as soon as he gets home."
+          },
+          {
+            "subsection": "Using 「ばかり」 to act as if one might do something",
+            "sentence": "「あんたと関係ない」と言わんばかりに彼女は彼を無視していた。",
+            "romaji": "Anta to kaNKEE NAi to iWAN BAkari ni KAnojo wa KAre o MUshi shiteita.",
+            "translation": "She ignored him as if to say, \"You have nothing to do with this.\""
+          },
+          {
+            "subsection": "Using 「めく」 to indicate an atmosphere of a state",
+            "sentence": "紅葉が始まり、すっかり秋めいた空気になってきた。",
+            "romaji": "MOmiji ga haJIMARI, suKKAri aKIMEita KUuki ni NAtte kita.",
+            "translation": "With the leaves starting to change color, the air came to become quite autumn like."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "category": "JLPT N3 Grammar",
     "bank": [
       {
         "section": "だらけ",
@@ -1797,7 +2105,7 @@
         "bank": [
           {
             "sentence": "かわま先生は日本語はもちろん、英語もできる。",
-            "romaji": "kaWAMA seNSEe wa niHONGO WA moCHIron, eIGO MO deKIru.",
+            "romaji": "kaWAMA seNSEe wa niHONGO WA moCHIron, eEGO MO deKIru.",
             "translation": "Kawama-sensei can speak not only Japanese but also English."
           }
         ]
@@ -1837,7 +2145,7 @@
         "bank": [
           {
             "sentence": "レポートは時間どおりに提出すること。",
-            "romaji": "rePOoto wa jiKAN DOori ni teISHUTSU suru koto.",
+            "romaji": "rePOoto wa jiKAN DOori ni teESHUTSU suru koto.",
             "translation": "Submit the report on time."
           }
         ]

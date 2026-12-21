@@ -19,12 +19,12 @@ intents.message_content = True
 bot = commands.Bot(command_prefix='!', intents=intents)
 
 SERVER_CONFIG = {
-    1580474477563740192: {
-        "notification_channel": 1581515891932139520
-    },
-    169986292715749376: {
-        "notification_channel": 443844557160054784
-    },
+    # 1580474477563740192: {
+    #     "notification_channel": 1581515891932139520
+    # },
+    1584436637495070763: {
+        "notification_channel": 1584436638417682474
+    }
 }
 
 jpn_data_collection = []
