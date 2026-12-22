@@ -212,13 +212,14 @@ async def send_grammar_tasks(channel, config):
 
 @bot.command()
 async def jpngrammarnow(ctx: commands.Context):
-    config = SERVER_CONFIG[ctx.guild.id]
+    config = SERVER_CONFIG.get(ctx.guild.id)
     if config is None:
         print(f"Unknown server: {ctx.guild.id}")
         return
-    channel = ctx.guild.get_channel(config['notification_channel'])
+    channel = ctx.guild.get_channel(config.get('notification_channel'))
     if channel is None:
-        print(f"Unable to locate channel: {config['notification_channel']}")
+        print(f"Unable to locate channel: {config.get('notification_channel')}")
+        return
 
     has_learner_role = False
     if ctx.author.get_role(config["roles"]["beginner"]) is not None:
@@ -306,13 +307,14 @@ async def my_vocab_task_helper(do_ping: bool, channel: discord.abc.GuildChannel,
 
 @bot.command()
 async def jpnvocabnow(ctx: commands.Context):
-    config = VOCAB_CONFIG[ctx.guild.id]
+    config = VOCAB_CONFIG.get(ctx.guild.id)
     if config is None:
         print(f"Unknown server: {ctx.guild.id}")
         return
-    channel = ctx.guild.get_channel(config['notification_channel'])
+    channel = ctx.guild.get_channel(config.get('notification_channel'))
     if channel is None:
         print(f"Unable to locate channel: {config['notification_channel']}")
+        return
     
     await my_vocab_task_helper(False, channel, None)
 
