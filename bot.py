@@ -29,18 +29,12 @@ SERVER_CONFIG = {
 }
 
 VOCAB_CONFIG = {
-    # 1580474477563740192: {
-    #     "notification_channel": 1581515891932139520,
-    #     "roles": {
-    #         "vocab": 1585007863313596617
-    #     }
-    # },
-    1584436637495070763: {
-        "notification_channel": 1584436638417682474,
+    1580474477563740192: {
+        "notification_channel": 1581515891932139520,
         "roles": {
-            "vocab": 1585014915108966571
+            "vocab": 1585007863313596617
         }
-    },
+    }
 }
 
 DIALOGUE_SERVER_CONFIG = {
