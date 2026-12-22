@@ -232,7 +232,7 @@ async def jpngrammarnow(ctx: commands.Context):
         await channel.send(f'{ctx.author.mention} You do not have a grammar learner role.')
 
 async def my_task_helper(do_ping: bool, channel: discord.abc.GuildChannel, level, role_id):
-    headerString = ''
+    headerString = None
     role = None
     if do_ping:
         if (role_id is None
@@ -266,9 +266,9 @@ def format_message(headerString, subsection, category_section, romaji, sentence,
         message_string += '# ' + category_section + '\n'
     message_string += '# ' + sentence + '\n'
     message_string += '```' + romaji + '\n'
-    message_string += translation + '```\n'
+    message_string += translation + '```'
     if subsection is not None:
-        message_string += "-# Found in: " + category_section
+        message_string += "\n-# Found in: " + category_section
 
     return message_string
 
@@ -283,7 +283,7 @@ async def send_vocab_task(channel, config):
     await my_vocab_task_helper(True, channel, config["roles"]["vocab"])
 
 async def my_vocab_task_helper(do_ping: bool, channel: discord.abc.GuildChannel, role_id):
-    headerString = ''
+    headerString = None
     role = None
     if do_ping:
         if (role_id is None
@@ -301,7 +301,7 @@ async def my_vocab_task_helper(do_ping: bool, channel: discord.abc.GuildChannel,
     message_string += '# ' + jpn_item.get('term') + '\n'
     message_string += jpn_item.get('definition') + '\n'
     message_string += '```' + jpn_item.get('exampleSentence') + '\n'
-    message_string += jpn_item.get('exampleSentenceTranslation') + '```\n'
+    message_string += jpn_item.get('exampleSentenceTranslation') + '```'
 
     await channel.send(message_string)
 

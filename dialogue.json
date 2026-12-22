@@ -58,5 +58,25 @@
                 "translation": "Compared to a shrine maiden who's rarely in her shrine, I think I'm getting plenty of work done."
             }
         ]
+    },
+    {
+        "characters": "博麗霊夢ｘ魂魄妖夢",
+        "dialogue": [
+            {
+                "sentence": "まぁいいや、共犯者、ってことで。犯人二人目ね。",
+                "romaji": "Maa Ii ya, kyoOHAnsha, tte koTO de. HAnnin fuTARIME NE.",
+                "translation": "Well, whatever, maybe you're a conspirator. That means there's two criminals."
+            },
+            {
+                "sentence": "犯人は霊夢じゃなかったの？",
+                "romaji": "HAnnin wa REemu jaNAkatta no?",
+                "translation": "But aren't you the criminal, Reimu?"
+            },
+            {
+                "sentence": "私ならうちの神社じゃなくて、あんたんちで宴会させるわよ！",
+                "romaji": "waTASHI NAra uCHI NO JInja jaNAkute, aNTAnchi de eNKAISASERU wa yo!",
+                "translation": "If I were the criminal, I'd have the feasts at your place, not the shrine!"
+            }
+        ]
     }
 ]
