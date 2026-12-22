@@ -1,0 +1,2758 @@
+[
+  {
+    "type": "verb",
+    "bank": [
+      {
+        "term": "ある",
+        "definition": "(Godan / u-verb; special case: negative is ない) to exist, to be (inanimate); to have",
+        "exampleSentence": "机の上に本があります。",
+        "exampleSentenceTranslation": "There is a book on the desk."
+      },
+      {
+        "term": "いる",
+        "definition": "(Ichidan / ru-verb) to exist, to be (animate)",
+        "exampleSentence": "公園に猫がいます。",
+        "exampleSentenceTranslation": "There is a cat in the park."
+      },
+      {
+        "term": "する",
+        "definition": "(Irregular verb / special case) to do, to make",
+        "exampleSentence": "毎日勉強します。",
+        "exampleSentenceTranslation": "I study every day."
+      },
+      {
+        "term": "くる",
+        "definition": "(Irregular verb / special case) to come",
+        "exampleSentence": "明日、友達がうちに来ます。",
+        "exampleSentenceTranslation": "My friend is coming to my house tomorrow."
+      },
+      {
+        "term": "行く (いく)",
+        "definition": "(Godan / u-verb; special case: te-form 行って / ta-form 行った) to go",
+        "exampleSentence": "来週、京都に行きます。",
+        "exampleSentenceTranslation": "I am going to Kyoto next week."
+      },
+      {
+        "term": "くれる",
+        "definition": "(Ichidan / ru-verb; special case: imperative is くれ) to give (to me/my in-group)",
+        "exampleSentence": "父が時計をくれました。",
+        "exampleSentenceTranslation": "My father gave me a watch."
+      },
+      {
+        "term": "帰る (かえる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to return, to go home",
+        "exampleSentence": "5時に家に帰ります。",
+        "exampleSentenceTranslation": "I return home at five o'clock."
+      },
+      {
+        "term": "入る (はいる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to enter, to go into",
+        "exampleSentence": "部屋に入ってください。",
+        "exampleSentenceTranslation": "Please enter the room."
+      },
+      {
+        "term": "走る (はしる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to run",
+        "exampleSentence": "毎朝、公園を走っています。",
+        "exampleSentenceTranslation": "I run in the park."
+      },
+      {
+        "term": "切る (きる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to cut",
+        "exampleSentence": "はさみで紙を切ります。",
+        "exampleSentenceTranslation": "I cut the paper with scissors."
+      },
+      {
+        "term": "知る (しる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan, negative is しらない) to know",
+        "exampleSentence": "あの人を知っていますか。",
+        "exampleSentenceTranslation": "Do you know that person?"
+      },
+      {
+        "term": "要る (いる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to need, to require",
+        "exampleSentence": "お金が要ります。",
+        "exampleSentenceTranslation": "I need money."
+      },
+      {
+        "term": "しゃべる",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to chat, to talk",
+        "exampleSentence": "友達と遅くまでしゃべりました。",
+        "exampleSentenceTranslation": "I chatted with my friend."
+      },
+      {
+        "term": "滑る (すべる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to slip, to slide",
+        "exampleSentence": "雪で道が滑りました。",
+        "exampleSentenceTranslation": "I slipped on the road."
+      },
+      {
+        "term": "限る (かぎる)",
+        "definition": "(Godan / u-verb; special case: looks like Ichidan but conjugates as Godan) to limit, to restrict",
+        "exampleSentence": "時間は限られています。",
+        "exampleSentenceTranslation": "Time is limited."
+      },
+      {
+        "term": "食べる (たべる)",
+        "definition": "(Ichidan / ru-verb) to eat",
+        "exampleSentence": "今朝はしっかり朝ご飯を食べました。",
+        "exampleSentenceTranslation": "I ate breakfast."
+      },
+      {
+        "term": "飲む (のむ)",
+        "definition": "(Godan / u-verb) to drink",
+        "exampleSentence": "冷たい水を飲みます。",
+        "exampleSentenceTranslation": "I drink cold water."
+      },
+      {
+        "term": "見る (みる)",
+        "definition": "(Ichidan / ru-verb) to see, to look at, to watch",
+        "exampleSentence": "夜、映画を見ました。",
+        "exampleSentenceTranslation": "I watched a movie at night."
+      },
+      {
+        "term": "聞く (きく)",
+        "definition": "(Godan / u-verb) to hear, to listen, to ask",
+        "exampleSentence": "毎朝、音楽を聞いています。",
+        "exampleSentenceTranslation": "I listen to music every morning."
+      },
+      {
+        "term": "読む (よむ)",
+        "definition": "(Godan / u-verb) to read",
+        "exampleSentence": "図書館で新聞を読みます。",
+        "exampleSentenceTranslation": "I read the newspaper at the library."
+      },
+      {
+        "term": "書く (かく)",
+        "definition": "(Godan / u-verb) to write",
+        "exampleSentence": "友達に手紙を書きました。",
+        "exampleSentenceTranslation": "I wrote a letter."
+      },
+      {
+        "term": "話す (はなす)",
+        "definition": "(Godan / u-verb) to speak, to talk",
+        "exampleSentence": "先生と日本語で話しています。",
+        "exampleSentenceTranslation": "I speak with the teacher in Japanese."
+      },
+      {
+        "term": "買う (かう)",
+        "definition": "(Godan / u-verb) to buy",
+        "exampleSentence": "スーパーでりんごを買いました。",
+        "exampleSentenceTranslation": "I bought apples at the supermarket."
+      },
+      {
+        "term": "会う (あう)",
+        "definition": "(Godan / u-verb) to meet",
+        "exampleSentence": "駅で友達に会いました。",
+        "exampleSentenceTranslation": "I met my friend at the station."
+      },
+      {
+        "term": "起きる (おきる)",
+        "definition": "(Ichidan / ru-verb) to wake up, to get up",
+        "exampleSentence": "毎朝7時に起きます。",
+        "exampleSentenceTranslation": "I wake up at seven every morning."
+      },
+      {
+        "term": "寝る (ねる)",
+        "definition": "(Ichidan / ru-verb) to sleep, to go to bed",
+        "exampleSentence": "昨日は早く寝ました。",
+        "exampleSentenceTranslation": "I went to bed early yesterday."
+      },
+      {
+        "term": "分かる (わかる)",
+        "definition": "(Godan / u-verb) to understand",
+        "exampleSentence": "この問題がやっと分かりました。",
+        "exampleSentenceTranslation": "I understood this problem."
+      },
+      {
+        "term": "なる",
+        "definition": "(Godan / u-verb) to become",
+        "exampleSentence": "すっかり春になりました。",
+        "exampleSentenceTranslation": "It has become spring."
+      },
+      {
+        "term": "あげる",
+        "definition": "(Ichidan / ru-verb) to give",
+        "exampleSentence": "友達にプレゼントをあげました。",
+        "exampleSentenceTranslation": "I gave a present to my friend."
+      },
+      {
+        "term": "もらう",
+        "definition": "(Godan / u-verb) to receive",
+        "exampleSentence": "姉に本をもらいました。",
+        "exampleSentenceTranslation": "I received a book from my older sister."
+      },
+      {
+        "term": "出る (でる)",
+        "definition": "(Ichidan / ru-verb) to leave, to go out",
+        "exampleSentence": "いつも8時に家を出ます。",
+        "exampleSentenceTranslation": "I leave the house at eight o'clock."
+      },
+      {
+        "term": "待つ (まつ)",
+        "definition": "(Godan / u-verb) to wait",
+        "exampleSentence": "ここでちょっと待ってください。",
+        "exampleSentenceTranslation": "Please wait here for a moment."
+      },
+      {
+        "term": "持つ (もつ)",
+        "definition": "(Godan / u-verb) to hold, to carry, to have",
+        "exampleSentence": "今日は傘を持っていますか。",
+        "exampleSentenceTranslation": "Do you have an umbrella?"
+      },
+      {
+        "term": "使う (つかう)",
+        "definition": "(Godan / u-verb) to use",
+        "exampleSentence": "このペン、使ってもいいですか。",
+        "exampleSentenceTranslation": "May I use this pen?"
+      },
+      {
+        "term": "作る (つくる)",
+        "definition": "(Godan / u-verb) to make, to create",
+        "exampleSentence": "今、晩ご飯を作っています。",
+        "exampleSentenceTranslation": "I am making dinner."
+      },
+      {
+        "term": "教える (おしえる)",
+        "definition": "(Ichidan / ru-verb) to teach, to tell",
+        "exampleSentence": "高校で英語を教えています。",
+        "exampleSentenceTranslation": "I teach English."
+      },
+      {
+        "term": "習う (ならう)",
+        "definition": "(Godan / u-verb) to learn",
+        "exampleSentence": "先生にピアノを習っています。",
+        "exampleSentenceTranslation": "I learn piano from a teacher."
+      },
+      {
+        "term": "覚える (おぼえる)",
+        "definition": "(Ichidan / ru-verb) to memorize, to remember",
+        "exampleSentence": "新しい言葉を覚えました。",
+        "exampleSentenceTranslation": "I memorized new words."
+      },
+      {
+        "term": "忘れる (わすれる)",
+        "definition": "(Ichidan / ru-verb) to forget",
+        "exampleSentence": "宿題を忘れてしまいました。",
+        "exampleSentenceTranslation": "I forgot my homework."
+      },
+      {
+        "term": "歩く (あるく)",
+        "definition": "(Godan / u-verb) to walk",
+        "exampleSentence": "天気もいいし、駅まで歩きましょう。",
+        "exampleSentenceTranslation": "Let's walk to the station."
+      },
+      {
+        "term": "泳ぐ (およぐ)",
+        "definition": "(Godan / u-verb) to swim",
+        "exampleSentence": "夏はよく海で泳ぎます。",
+        "exampleSentenceTranslation": "In summer, I swim in the ocean."
+      },
+      {
+        "term": "遊ぶ (あそぶ)",
+        "definition": "(Godan / u-verb) to play, to hang out",
+        "exampleSentence": "週末は友達と遊びます。",
+        "exampleSentenceTranslation": "I hang out with friends on the weekend."
+      },
+      {
+        "term": "働く (はたらく)",
+        "definition": "(Godan / u-verb) to work",
+        "exampleSentence": "駅前の銀行で働いています。",
+        "exampleSentenceTranslation": "I work at a bank."
+      },
+      {
+        "term": "休む (やすむ)",
+        "definition": "(Godan / u-verb) to rest, to take a break, to be absent",
+        "exampleSentence": "体調が悪くて、今日は会社を休みました。",
+        "exampleSentenceTranslation": "I took the day off from work today."
+      },
+      {
+        "term": "始める (はじめる)",
+        "definition": "(Ichidan / ru-verb) to start, to begin (transitive)",
+        "exampleSentence": "そろそろ授業を始めます。",
+        "exampleSentenceTranslation": "We will begin the class."
+      },
+      {
+        "term": "始まる (はじまる)",
+        "definition": "(Godan / u-verb) to begin, to start (intransitive)",
+        "exampleSentence": "やっと映画が始まりました。",
+        "exampleSentenceTranslation": "The movie started."
+      },
+      {
+        "term": "終わる (おわる)",
+        "definition": "(Godan / u-verb) to end, to finish (intransitive)",
+        "exampleSentence": "仕事はだいたい6時に終わります。",
+        "exampleSentenceTranslation": "Work finishes at six o'clock."
+      },
+      {
+        "term": "開ける (あける)",
+        "definition": "(Ichidan / ru-verb) to open (transitive)",
+        "exampleSentence": "暑いので窓を開けてください。",
+        "exampleSentenceTranslation": "Please open the window."
+      },
+      {
+        "term": "開く (あく)",
+        "definition": "(Godan / u-verb) to open (intransitive)",
+        "exampleSentence": "ドアがあきました。",
+        "exampleSentenceTranslation": "The door opened."
+      },
+      {
+        "term": "閉める (しめる)",
+        "definition": "(Ichidan / ru-verb) to close (transitive)",
+        "exampleSentence": "出る前にドアを閉めました。",
+        "exampleSentenceTranslation": "I closed the door."
+      },
+      {
+        "term": "閉まる (しまる)",
+        "definition": "(Godan / u-verb) to close (intransitive)",
+        "exampleSentence": "もう店が閉まりました。",
+        "exampleSentenceTranslation": "The shop closed."
+      },
+      {
+        "term": "着る (きる)",
+        "definition": "(Ichidan / ru-verb) to wear (on the upper body)",
+        "exampleSentence": "寒いのでコートを着ていきます。",
+        "exampleSentenceTranslation": "It is cold, so I will wear a coat."
+      },
+      {
+        "term": "履く (はく)",
+        "definition": "(Godan / u-verb) to wear (shoes, pants, skirt)",
+        "exampleSentence": "新しい靴を履いて出かけました。",
+        "exampleSentenceTranslation": "I put on new shoes."
+      },
+      {
+        "term": "被る (かぶる)",
+        "definition": "(Godan / u-verb) to put on (a hat)",
+        "exampleSentence": "日差しが強いので帽子をかぶります。",
+        "exampleSentenceTranslation": "I put on a hat."
+      },
+      {
+        "term": "脱ぐ (ぬぐ)",
+        "definition": "(Godan / u-verb) to take off (clothes, shoes)",
+        "exampleSentence": "ここで靴を脱いでください。",
+        "exampleSentenceTranslation": "Please take off your shoes."
+      },
+      {
+        "term": "思う (おもう)",
+        "definition": "(Godan / u-verb) to think",
+        "exampleSentence": "明日は晴れると思います。",
+        "exampleSentenceTranslation": "I think it will be sunny tomorrow."
+      },
+      {
+        "term": "言う (いう)",
+        "definition": "(Godan / u-verb) to say",
+        "exampleSentence": "すみません、もう一度言ってください。",
+        "exampleSentenceTranslation": "Please say it one more time."
+      },
+      {
+        "term": "集める (あつめる)",
+        "definition": "(Ichidan / ru-verb) to collect, to gather",
+        "exampleSentence": "趣味で切手を集めています。",
+        "exampleSentenceTranslation": "I am collecting stamps."
+      },
+      {
+        "term": "集まる (あつまる)",
+        "definition": "(Godan / u-verb) to gather, to assemble (intransitive)",
+        "exampleSentence": "会場にたくさんの人が集まりました。",
+        "exampleSentenceTranslation": "Many people gathered."
+      },
+      {
+        "term": "続ける (つづける)",
+        "definition": "(Ichidan / ru-verb) to continue (transitive)",
+        "exampleSentence": "これからも日本語の勉強を続けます。",
+        "exampleSentenceTranslation": "I will continue studying Japanese."
+      },
+      {
+        "term": "続く (つづく)",
+        "definition": "(Godan / u-verb) to continue (intransitive)",
+        "exampleSentence": "ここ数日、雨が続いています。",
+        "exampleSentenceTranslation": "The rain is continuing."
+      },
+      {
+        "term": "手伝う (てつだう)",
+        "definition": "(Godan / u-verb) to help",
+        "exampleSentence": "料理を手伝ってくれますか。",
+        "exampleSentenceTranslation": "Please help with the cooking."
+      },
+      {
+        "term": "売る (うる)",
+        "definition": "(Godan / u-verb) to sell",
+        "exampleSentence": "この店で新鮮な野菜を売っています。",
+        "exampleSentenceTranslation": "They sell vegetables here."
+      },
+      {
+        "term": "貸す (かす)",
+        "definition": "(Godan / u-verb) to lend",
+        "exampleSentence": "ちょっとペンを貸してもらえますか。",
+        "exampleSentenceTranslation": "Please lend me a pen."
+      },
+      {
+        "term": "借りる (かりる)",
+        "definition": "(Ichidan / ru-verb) to borrow",
+        "exampleSentence": "図書館で小説を借りました。",
+        "exampleSentenceTranslation": "I borrowed a book from the library."
+      },
+      {
+        "term": "返す (かえす)",
+        "definition": "(Godan / u-verb) to return (something)",
+        "exampleSentence": "借りていた本を返しました。",
+        "exampleSentenceTranslation": "I returned the book."
+      },
+      {
+        "term": "送る (おくる)",
+        "definition": "(Godan / u-verb) to send, to see off",
+        "exampleSentence": "さっきメールを送りました。",
+        "exampleSentenceTranslation": "I sent an email."
+      },
+      {
+        "term": "洗う (あらう)",
+        "definition": "(Godan / u-verb) to wash",
+        "exampleSentence": "帰ったら手を洗ってください。",
+        "exampleSentenceTranslation": "Please wash your hands."
+      },
+      {
+        "term": "磨く (みがく)",
+        "definition": "(Godan / u-verb) to brush (teeth), to polish",
+        "exampleSentence": "毎朝、食後に歯を磨きます。",
+        "exampleSentenceTranslation": "I brush my teeth every morning."
+      },
+      {
+        "term": "浴びる (あびる)",
+        "definition": "(Ichidan / ru-verb) to take (a shower), to bathe in",
+        "exampleSentence": "帰宅してすぐシャワーを浴びました。",
+        "exampleSentenceTranslation": "I took a shower."
+      },
+      {
+        "term": "立つ (たつ)",
+        "definition": "(Godan / u-verb) to stand up",
+        "exampleSentence": "名前を呼ばれたら席から立ってください。",
+        "exampleSentenceTranslation": "Please stand up from your seat."
+      },
+      {
+        "term": "座る (すわる)",
+        "definition": "(Godan / u-verb) to sit down",
+        "exampleSentence": "どうぞこちらの椅子に座ってください。",
+        "exampleSentenceTranslation": "Please sit down on the chair."
+      },
+      {
+        "term": "乗る (のる)",
+        "definition": "(Godan / u-verb) to ride, to get on",
+        "exampleSentence": "いつもの電車に乗ります。",
+        "exampleSentenceTranslation": "I get on the train."
+      },
+      {
+        "term": "降りる (おりる)",
+        "definition": "(Ichidan / ru-verb) to get off, to descend",
+        "exampleSentence": "次の駅で降ります。",
+        "exampleSentenceTranslation": "I will get off at the next station."
+      },
+      {
+        "term": "曲がる (まがる)",
+        "definition": "(Godan / u-verb) to turn, to bend",
+        "exampleSentence": "次の角を右に曲がってください。",
+        "exampleSentenceTranslation": "Please turn right."
+      },
+      {
+        "term": "渡る (わたる)",
+        "definition": "(Godan / u-verb) to cross over",
+        "exampleSentence": "この橋を渡るとすぐ駅です。",
+        "exampleSentenceTranslation": "I cross the bridge."
+      },
+      {
+        "term": "登る (のぼる)",
+        "definition": "(Godan / u-verb) to climb",
+        "exampleSentence": "いつか富士山に登ってみたいです。",
+        "exampleSentenceTranslation": "I want to climb a mountain."
+      },
+      {
+        "term": "止まる (とまる)",
+        "definition": "(Godan / u-verb) to stop (intransitive)",
+        "exampleSentence": "やっとバスが止まりました。",
+        "exampleSentenceTranslation": "The bus stopped."
+      },
+      {
+        "term": "止める (とめる)",
+        "definition": "(Ichidan / ru-verb) to stop, to park (transitive)",
+        "exampleSentence": "車はあそこの駐車場に止めてください。",
+        "exampleSentenceTranslation": "Please park the car here."
+      },
+      {
+        "term": "つける",
+        "definition": "(Ichidan / ru-verb) to turn on, to attach",
+        "exampleSentence": "暗いので電気をつけてください。",
+        "exampleSentenceTranslation": "Please turn on the light."
+      },
+      {
+        "term": "消す (けす)",
+        "definition": "(Godan / u-verb) to turn off, to erase",
+        "exampleSentence": "寝る前にテレビを消しました。",
+        "exampleSentenceTranslation": "I turned off the TV."
+      },
+      {
+        "term": "入れる (いれる)",
+        "definition": "(Ichidan / ru-verb) to put in",
+        "exampleSentence": "かばんに教科書を入れました。",
+        "exampleSentenceTranslation": "I put the book in the bag."
+      },
+      {
+        "term": "出す (だす)",
+        "definition": "(Godan / u-verb) to take out, to submit, to send",
+        "exampleSentence": "ポストに手紙を出してきました。",
+        "exampleSentenceTranslation": "I mailed a letter."
+      },
+      {
+        "term": "置く (おく)",
+        "definition": "(Godan / u-verb) to put, to place",
+        "exampleSentence": "荷物はそこに置いてください。",
+        "exampleSentenceTranslation": "Please put it here."
+      },
+      {
+        "term": "取る (とる)",
+        "definition": "(Godan / u-verb) to take, to pick up",
+        "exampleSentence": "旅行先でたくさん写真を撮りました。",
+        "exampleSentenceTranslation": "I took a photo."
+      },
+      {
+        "term": "かかる",
+        "definition": "(Godan / u-verb) to take (time/money)",
+        "exampleSentence": "ここまで電車で1時間かかります。",
+        "exampleSentenceTranslation": "It takes one hour."
+      },
+      {
+        "term": "かける",
+        "definition": "(Ichidan / ru-verb) to hang, to make (a phone call), to wear (glasses)",
+        "exampleSentence": "あとで電話をかけます。",
+        "exampleSentenceTranslation": "I made a phone call."
+      },
+      {
+        "term": "増える (ふえる)",
+        "definition": "(Ichidan / ru-verb) to increase",
+        "exampleSentence": "最近、この町は人が増えました。",
+        "exampleSentenceTranslation": "The number of people increased."
+      },
+      {
+        "term": "減る (へる)",
+        "definition": "(Godan / u-verb) to decrease",
+        "exampleSentence": "そろそろお腹が空きました。",
+        "exampleSentenceTranslation": "I got hungry."
+      },
+      {
+        "term": "変わる (かわる)",
+        "definition": "(Godan / u-verb) to change (intransitive)",
+        "exampleSentence": "急に天気が変わりました。",
+        "exampleSentenceTranslation": "The weather changed."
+      },
+      {
+        "term": "変える (かえる)",
+        "definition": "(Ichidan / ru-verb) to change (transitive)",
+        "exampleSentence": "急用が入って予定を変えました。",
+        "exampleSentenceTranslation": "I changed the schedule."
+      },
+      {
+        "term": "負ける (まける)",
+        "definition": "(Ichidan / ru-verb) to lose (a game)",
+        "exampleSentence": "惜しくも試合に負けました。",
+        "exampleSentenceTranslation": "We lost the match."
+      },
+      {
+        "term": "勝つ (かつ)",
+        "definition": "(Godan / u-verb) to win",
+        "exampleSentence": "昨日の試合、うちのチームが勝ちました。",
+        "exampleSentenceTranslation": "Our team won."
+      },
+      {
+        "term": "泣く (なく)",
+        "definition": "(Godan / u-verb) to cry",
+        "exampleSentence": "隣の部屋で赤ちゃんが泣いています。",
+        "exampleSentenceTranslation": "The baby is crying."
+      },
+      {
+        "term": "笑う (わらう)",
+        "definition": "(Godan / u-verb) to laugh, to smile",
+        "exampleSentence": "みんなでお腹を抱えて笑いました。",
+        "exampleSentenceTranslation": "Everyone laughed together."
+      },
+      {
+        "term": "怒る (おこる)",
+        "definition": "(Godan / u-verb) to get angry",
+        "exampleSentence": "さすがに先生も怒っていました。",
+        "exampleSentenceTranslation": "The teacher got angry."
+      },
+      {
+        "term": "喜ぶ (よろこぶ)",
+        "definition": "(Godan / u-verb) to be delighted, to rejoice",
+        "exampleSentence": "プレゼントをとても喜んでくれました。",
+        "exampleSentenceTranslation": "They were delighted with the present."
+      },
+      {
+        "term": "死ぬ (しぬ)",
+        "definition": "(Godan / u-verb) to die",
+        "exampleSentence": "手入れを忘れて花が枯れてしまいました。",
+        "exampleSentenceTranslation": "The flower withered and died."
+      },
+      {
+        "term": "生まれる (うまれる)",
+        "definition": "(Ichidan / ru-verb) to be born",
+        "exampleSentence": "東京で生まれ育ちました。",
+        "exampleSentenceTranslation": "I was born in Tokyo."
+      },
+      {
+        "term": "住む (すむ)",
+        "definition": "(Godan / u-verb) to live, to reside",
+        "exampleSentence": "今、東京に住んでいます。",
+        "exampleSentenceTranslation": "I live in Japan."
+      },
+      {
+        "term": "探す (さがす)",
+        "definition": "(Godan / u-verb) to search for, to look for",
+        "exampleSentence": "出かけたいのに鍵が見つからず探しています。",
+        "exampleSentenceTranslation": "I am looking for my key."
+      },
+      {
+        "term": "見つける (みつける)",
+        "definition": "(Ichidan / ru-verb) to find",
+        "exampleSentence": "ソファの下で財布を見つけました。",
+        "exampleSentenceTranslation": "I found my wallet."
+      },
+      {
+        "term": "見つかる (みつかる)",
+        "definition": "(Godan / u-verb) to be found",
+        "exampleSentence": "いなくなっていた猫が無事に見つかりました。",
+        "exampleSentenceTranslation": "The cat was found."
+      },
+      {
+        "term": "選ぶ (えらぶ)",
+        "definition": "(Godan / u-verb) to choose, to select",
+        "exampleSentence": "好きな色を選んでください。",
+        "exampleSentenceTranslation": "Please choose your favorite color."
+      },
+      {
+        "term": "決める (きめる)",
+        "definition": "(Ichidan / ru-verb) to decide",
+        "exampleSentence": "ようやく旅行の日程を決めました。",
+        "exampleSentenceTranslation": "I decided the day of the trip."
+      },
+      {
+        "term": "決まる (きまる)",
+        "definition": "(Godan / u-verb) to be decided",
+        "exampleSentence": "来週の予定が決まりました。",
+        "exampleSentenceTranslation": "The schedule has been decided."
+      },
+      {
+        "term": "動く (うごく)",
+        "definition": "(Godan / u-verb) to move (intransitive)",
+        "exampleSentence": "やっと電車が動き出しました。",
+        "exampleSentenceTranslation": "The train moved."
+      },
+      {
+        "term": "動かす (うごかす)",
+        "definition": "(Godan / u-verb) to move (transitive)",
+        "exampleSentence": "掃除のために机を動かしました。",
+        "exampleSentenceTranslation": "I moved the desk."
+      },
+      {
+        "term": "壊す (こわす)",
+        "definition": "(Godan / u-verb) to break (transitive)",
+        "exampleSentence": "うっかりコップを割ってしまいました。",
+        "exampleSentenceTranslation": "I broke the cup."
+      },
+      {
+        "term": "壊れる (こわれる)",
+        "definition": "(Ichidan / ru-verb) to break (intransitive)",
+        "exampleSentence": "落として時計が壊れてしまいました。",
+        "exampleSentenceTranslation": "The watch broke."
+      },
+      {
+        "term": "直す (なおす)",
+        "definition": "(Godan / u-verb) to fix, to repair, to correct",
+        "exampleSentence": "レポートの間違いを直しました。",
+        "exampleSentenceTranslation": "I corrected the mistake."
+      },
+      {
+        "term": "直る (なおる)",
+        "definition": "(Godan / u-verb) to get better, to be fixed",
+        "exampleSentence": "やっと風邪が治りました。",
+        "exampleSentenceTranslation": "My cold got better."
+      },
+      {
+        "term": "落とす (おとす)",
+        "definition": "(Godan / u-verb) to drop (transitive)",
+        "exampleSentence": "駅でスマホを落としてしまいました。",
+        "exampleSentenceTranslation": "I dropped my smartphone."
+      },
+      {
+        "term": "落ちる (おちる)",
+        "definition": "(Ichidan / ru-verb) to fall (intransitive)",
+        "exampleSentence": "秋になって葉っぱが落ちました。",
+        "exampleSentenceTranslation": "The leaves fell."
+      },
+      {
+        "term": "拾う (ひろう)",
+        "definition": "(Godan / u-verb) to pick up",
+        "exampleSentence": "道に落ちていたごみを拾いました。",
+        "exampleSentenceTranslation": "I picked up the trash."
+      },
+      {
+        "term": "捨てる (すてる)",
+        "definition": "(Ichidan / ru-verb) to throw away",
+        "exampleSentence": "燃えるごみはそこに捨ててください。",
+        "exampleSentenceTranslation": "Please throw away the trash."
+      },
+      {
+        "term": "使う (つかう)",
+        "definition": "(Godan / u-verb) to use",
+        "exampleSentence": "仕事で毎日パソコンを使います。",
+        "exampleSentenceTranslation": "I use a computer."
+      },
+      {
+        "term": "守る (まもる)",
+        "definition": "(Godan / u-verb) to protect, to obey (rules)",
+        "exampleSentence": "一度した約束は必ず守ります。",
+        "exampleSentenceTranslation": "I keep my promise."
+      },
+      {
+        "term": "乗る (のる)",
+        "definition": "(Godan / u-verb) to get on (a vehicle)",
+        "exampleSentence": "満員のバスに乗りました。",
+        "exampleSentenceTranslation": "I got on the bus."
+      },
+      {
+        "term": "乗せる (のせる)",
+        "definition": "(Ichidan / ru-verb) to give a ride, to place on top",
+        "exampleSentence": "駅まで車に乗せてもらえますか。",
+        "exampleSentenceTranslation": "Please give me a ride in the car."
+      },
+      {
+        "term": "連れて行く (つれていく)",
+        "definition": "(Godan / u-verb; special case: te-form つれていって) to take someone along",
+        "exampleSentence": "犬を公園に連れていきました。",
+        "exampleSentenceTranslation": "I took the dog to the park."
+      },
+      {
+        "term": "連れて来る (つれてくる)",
+        "definition": "(Irregular verb / special case) to bring someone along",
+        "exampleSentence": "今日は友達を連れてきました。",
+        "exampleSentenceTranslation": "I brought my friend along."
+      },
+      {
+        "term": "持って行く (もっていく)",
+        "definition": "(Godan / u-verb; special case: te-form もっていって) to take (something) along",
+        "exampleSentence": "明日はお弁当を持っていきます。",
+        "exampleSentenceTranslation": "I will take a boxed lunch."
+      },
+      {
+        "term": "持って来る (もってくる)",
+        "definition": "(Irregular verb / special case) to bring (something)",
+        "exampleSentence": "降りそうだったので傘を持ってきました。",
+        "exampleSentenceTranslation": "I brought an umbrella."
+      },
+      {
+        "term": "知らせる (しらせる)",
+        "definition": "(Ichidan / ru-verb) to inform, to notify",
+        "exampleSentence": "分かり次第、結果をお知らせします。",
+        "exampleSentenceTranslation": "I will inform you of the result."
+      },
+      {
+        "term": "調べる (しらべる)",
+        "definition": "(Ichidan / ru-verb) to investigate, to look up",
+        "exampleSentence": "分からない言葉は辞書で調べました。",
+        "exampleSentenceTranslation": "I looked it up in the dictionary."
+      },
+      {
+        "term": "比べる (くらべる)",
+        "definition": "(Ichidan / ru-verb) to compare",
+        "exampleSentence": "二つのプランを比較しました。",
+        "exampleSentenceTranslation": "I compare the two."
+      },
+      {
+        "term": "受ける (うける)",
+        "definition": "(Ichidan / ru-verb) to take (an exam), to receive",
+        "exampleSentence": "来月、資格試験を受けます。",
+        "exampleSentenceTranslation": "I will take the exam."
+      },
+      {
+        "term": "行う (おこなう)",
+        "definition": "(Godan / u-verb) to carry out, to hold (an event)",
+        "exampleSentence": "明日の午後、会議を行います。",
+        "exampleSentenceTranslation": "We will hold a meeting."
+      },
+      {
+        "term": "呼ぶ (よぶ)",
+        "definition": "(Godan / u-verb) to call, to invite",
+        "exampleSentence": "雨がひどいのでタクシーを呼びました。",
+        "exampleSentenceTranslation": "I called a taxi."
+      },
+      {
+        "term": "誘う (さそう)",
+        "definition": "(Godan / u-verb) to invite",
+        "exampleSentence": "映画を見に行こうと友達を誘いました。",
+        "exampleSentenceTranslation": "I invited my friend."
+      },
+      {
+        "term": "尋ねる (たずねる)",
+        "definition": "(Ichidan / ru-verb) to ask, to visit",
+        "exampleSentence": "近くの交番で道を尋ねました。",
+        "exampleSentenceTranslation": "I asked for directions."
+      },
+      {
+        "term": "答える (こたえる)",
+        "definition": "(Ichidan / ru-verb) to answer",
+        "exampleSentence": "質問に丁寧に答えました。",
+        "exampleSentenceTranslation": "I answered the question."
+      },
+      {
+        "term": "間に合う (まにあう)",
+        "definition": "(Godan / u-verb) to be in time for",
+        "exampleSentence": "走ってなんとか終電に間に合いました。",
+        "exampleSentenceTranslation": "I was in time for the train."
+      },
+      {
+        "term": "遅れる (おくれる)",
+        "definition": "(Ichidan / ru-verb) to be late",
+        "exampleSentence": "電車が遅れて授業に遅れました。",
+        "exampleSentenceTranslation": "I was late for class."
+      },
+      {
+        "term": "疲れる (つかれる)",
+        "definition": "(Ichidan / ru-verb) to get tired",
+        "exampleSentence": "今日は一日中歩き回って疲れました。",
+        "exampleSentenceTranslation": "I got very tired today."
+      },
+      {
+        "term": "眠る (ねむる)",
+        "definition": "(Godan / u-verb) to sleep",
+        "exampleSentence": "昨日は疲れてぐっすり眠りました。",
+        "exampleSentenceTranslation": "I slept soundly."
+      },
+      {
+        "term": "夢を見る (ゆめをみる)",
+        "definition": "(Ichidan / ru-verb) to dream",
+        "exampleSentence": "今朝、変な夢を見ました。",
+        "exampleSentenceTranslation": "I had an interesting dream."
+      },
+      {
+        "term": "慣れる (なれる)",
+        "definition": "(Ichidan / ru-verb) to get used to",
+        "exampleSentence": "ようやく日本の生活に慣れてきました。",
+        "exampleSentenceTranslation": "I got used to life in Japan."
+      },
+      {
+        "term": "驚く (おどろく)",
+        "definition": "(Godan / u-verb) to be surprised",
+        "exampleSentence": "そのニュースを聞いて本当に驚きました。",
+        "exampleSentenceTranslation": "I was surprised by that news."
+      },
+      {
+        "term": "信じる (しんじる)",
+        "definition": "(Ichidan / ru-verb) to believe",
+        "exampleSentence": "私は友達のことを信じています。",
+        "exampleSentenceTranslation": "I believe in my friend."
+      },
+      {
+        "term": "祈る (いのる)",
+        "definition": "(Godan / u-verb) to pray",
+        "exampleSentence": "家族の健康を祈っています。",
+        "exampleSentenceTranslation": "I pray for my family's health."
+      },
+      {
+        "term": "褒める (ほめる)",
+        "definition": "(Ichidan / ru-verb) to praise",
+        "exampleSentence": "珍しく先生に褒められました。",
+        "exampleSentenceTranslation": "I was praised by the teacher."
+      },
+      {
+        "term": "叱る (しかる)",
+        "definition": "(Godan / u-verb) to scold",
+        "exampleSentence": "弟は遅刻して叱られていました。",
+        "exampleSentenceTranslation": "My younger brother was scolded."
+      },
+      {
+        "term": "謝る (あやまる)",
+        "definition": "(Godan / u-verb) to apologize",
+        "exampleSentence": "ミスに気づいてすぐ謝りました。",
+        "exampleSentenceTranslation": "I apologized immediately."
+      },
+      {
+        "term": "許す (ゆるす)",
+        "definition": "(Godan / u-verb) to forgive, to permit",
+        "exampleSentence": "いろいろありましたが彼を許しました。",
+        "exampleSentenceTranslation": "I forgave him."
+      },
+      {
+        "term": "逃げる (にげる)",
+        "definition": "(Ichidan / ru-verb) to run away, to escape",
+        "exampleSentence": "ドアを開けたすきに猫が逃げました。",
+        "exampleSentenceTranslation": "The cat ran away."
+      },
+      {
+        "term": "追いかける (おいかける)",
+        "definition": "(Ichidan / ru-verb) to chase",
+        "exampleSentence": "犬が楽しそうにボールを追いかけている。",
+        "exampleSentenceTranslation": "The dog chases the ball."
+      },
+      {
+        "term": "触る (さわる)",
+        "definition": "(Godan / u-verb) to touch",
+        "exampleSentence": "熱いのでこれには触らないでください。",
+        "exampleSentenceTranslation": "Please do not touch this."
+      },
+      {
+        "term": "押す (おす)",
+        "definition": "(Godan / u-verb) to push, to press",
+        "exampleSentence": "エレベーターのボタンを押してください。",
+        "exampleSentenceTranslation": "Please press the button."
+      },
+      {
+        "term": "引く / 弾く (ひく)",
+        "definition": "(Godan / u-verb) to pull, to play (string instrument)",
+        "exampleSentence": "休日はよくギターを弾きます。",
+        "exampleSentenceTranslation": "I play the guitar."
+      },
+      {
+        "term": "投げる (なげる)",
+        "definition": "(Ichidan / ru-verb) to throw",
+        "exampleSentence": "遠くまでボールを投げました。",
+        "exampleSentenceTranslation": "I threw the ball."
+      },
+      {
+        "term": "受ける (うける)",
+        "definition": "(Ichidan / ru-verb) to catch, to receive",
+        "exampleSentence": "誕生日にお祝いを受けました。",
+        "exampleSentenceTranslation": "I received the present."
+      },
+      {
+        "term": "経つ (たつ)",
+        "definition": "(Godan / u-verb) to pass (time), to stand",
+        "exampleSentence": "日本に来てからもう1年が経ちました。",
+        "exampleSentenceTranslation": "One year has passed."
+      },
+      {
+        "term": "過ぎる (すぎる)",
+        "definition": "(Ichidan / ru-verb) to pass by, to exceed",
+        "exampleSentence": "寝過ごして降りる駅を過ぎてしまいました。",
+        "exampleSentenceTranslation": "We passed the station."
+      },
+      {
+        "term": "届く (とどく)",
+        "definition": "(Godan / u-verb) to arrive, to reach",
+        "exampleSentence": "昨日注文した荷物が届きました。",
+        "exampleSentenceTranslation": "The letter arrived."
+      },
+      {
+        "term": "届ける (とどける)",
+        "definition": "(Ichidan / ru-verb) to deliver",
+        "exampleSentence": "隣の家に荷物を届けました。",
+        "exampleSentenceTranslation": "I delivered the package."
+      },
+      {
+        "term": "片付ける (かたづける)",
+        "definition": "(Ichidan / ru-verb) to tidy up",
+        "exampleSentence": "来客の前に部屋を片付けました。",
+        "exampleSentenceTranslation": "I tidied up the room."
+      },
+      {
+        "term": "汚れる (よごれる)",
+        "definition": "(Ichidan / ru-verb) to get dirty",
+        "exampleSentence": "雨で靴も服も汚れてしまいました。",
+        "exampleSentenceTranslation": "My clothes got dirty."
+      },
+      {
+        "term": "乾く (かわく)",
+        "definition": "(Godan / u-verb) to dry, to get thirsty",
+        "exampleSentence": "暑くてすっかり喉が渇きました。",
+        "exampleSentenceTranslation": "I got thirsty."
+      },
+      {
+        "term": "濡れる (ぬれる)",
+        "definition": "(Ichidan / ru-verb) to get wet",
+        "exampleSentence": "傘を忘れて雨に濡れてしまいました。",
+        "exampleSentenceTranslation": "I got wet in the rain."
+      },
+      {
+        "term": "焼く (やく)",
+        "definition": "(Godan / u-verb) to bake, to grill",
+        "exampleSentence": "今朝は自分でパンを焼きました。",
+        "exampleSentenceTranslation": "I baked bread."
+      },
+      {
+        "term": "煮る (にる)",
+        "definition": "(Ichidan / ru-verb) to boil, to simmer",
+        "exampleSentence": "野菜を柔らかく煮ます。",
+        "exampleSentenceTranslation": "I simmer vegetables."
+      },
+      {
+        "term": "沸かす (わかす)",
+        "definition": "(Godan / u-verb) to boil (water)",
+        "exampleSentence": "コーヒーを飲むのでお湯を沸かします。",
+        "exampleSentenceTranslation": "I boil hot water."
+      },
+      {
+        "term": "沸く (わく)",
+        "definition": "(Godan / u-verb) to boil (intransitive)",
+        "exampleSentence": "そろそろお湯が沸きましたよ。",
+        "exampleSentenceTranslation": "The water boiled."
+      },
+      {
+        "term": "冷やす (ひやす)",
+        "definition": "(Godan / u-verb) to cool, to chill",
+        "exampleSentence": "冷蔵庫でジュースを冷やしておきました。",
+        "exampleSentenceTranslation": "I chill the juice."
+      },
+      {
+        "term": "冷える (ひえる)",
+        "definition": "(Ichidan / ru-verb) to grow cold, to cool down",
+        "exampleSentence": "エアコンが効きすぎて体が冷えました。",
+        "exampleSentenceTranslation": "My body got cold."
+      },
+      {
+        "term": "温まる (あたたまる)",
+        "definition": "(Godan / u-verb) to warm up (intransitive)",
+        "exampleSentence": "温かいスープで体が温まりました。",
+        "exampleSentenceTranslation": "I warmed up with soup."
+      },
+      {
+        "term": "温める (あたためる)",
+        "definition": "(Ichidan / ru-verb) to warm up (transitive)",
+        "exampleSentence": "レンジでご飯を温めます。",
+        "exampleSentenceTranslation": "I warm up the rice."
+      },
+      {
+        "term": "足す (たす)",
+        "definition": "(Godan / u-verb) to add",
+        "exampleSentence": "少し苦かったので砂糖を足しました。",
+        "exampleSentenceTranslation": "I added sugar."
+      },
+      {
+        "term": "引く (ひく)",
+        "definition": "(Godan / u-verb) to subtract, to draw",
+        "exampleSentence": "大事なところに線を引いてください。",
+        "exampleSentenceTranslation": "I draw a line."
+      },
+      {
+        "term": "数える (かぞえる)",
+        "definition": "(Ichidan / ru-verb) to count",
+        "exampleSentence": "人数を数えてみます。",
+        "exampleSentenceTranslation": "I count the numbers."
+      },
+      {
+        "term": "測る (はかる)",
+        "definition": "(Godan / u-verb) to measure, to weigh",
+        "exampleSentence": "空港で荷物の重さを測りました。",
+        "exampleSentenceTranslation": "I weighed it."
+      },
+      {
+        "term": "写す (うつす)",
+        "definition": "(Godan / u-verb) to copy, to photograph",
+        "exampleSentence": "休んだ日のノートを友達から写させてもらいました。",
+        "exampleSentenceTranslation": "I copied the notes."
+      },
+      {
+        "term": "移る (うつる)",
+        "definition": "(Godan / u-verb) to move (house), to be reflected",
+        "exampleSentence": "来月、新しい家に移ります。",
+        "exampleSentenceTranslation": "I moved to a new house."
+      },
+      {
+        "term": "引っ越す (ひっこす)",
+        "definition": "(Godan / u-verb) to move (residence)",
+        "exampleSentence": "来月、駅の近くに引っ越します。",
+        "exampleSentenceTranslation": "I am moving next month."
+      },
+      {
+        "term": "折れる (おれる)",
+        "definition": "(Ichidan / ru-verb) to break, to snap (intransitive)",
+        "exampleSentence": "強風で木の枝が折れました。",
+        "exampleSentenceTranslation": "The branch snapped."
+      },
+      {
+        "term": "折る (おる)",
+        "definition": "(Godan / u-verb) to fold, to break (transitive)",
+        "exampleSentence": "紙を半分に折ってください。",
+        "exampleSentenceTranslation": "I fold the paper."
+      },
+      {
+        "term": "貼る (はる)",
+        "definition": "(Godan / u-verb) to stick, to paste",
+        "exampleSentence": "封筒に切手を貼ります。",
+        "exampleSentenceTranslation": "I stick a stamp."
+      },
+      {
+        "term": "塗る (ぬる)",
+        "definition": "(Godan / u-verb) to paint, to spread",
+        "exampleSentence": "トーストにバターを塗ります。",
+        "exampleSentenceTranslation": "I spread butter."
+      },
+      {
+        "term": "飾る (かざる)",
+        "definition": "(Godan / u-verb) to decorate",
+        "exampleSentence": "リビングに季節の花を飾りました。",
+        "exampleSentenceTranslation": "I decorate with flowers."
+      },
+      {
+        "term": "植える (うえる)",
+        "definition": "(Ichidan / ru-verb) to plant",
+        "exampleSentence": "庭に小さな木を植えました。",
+        "exampleSentenceTranslation": "I planted a tree."
+      },
+      {
+        "term": "咲く (さく)",
+        "definition": "(Godan / u-verb) to bloom",
+        "exampleSentence": "近所の桜が満開になりました。",
+        "exampleSentenceTranslation": "The cherry blossoms bloomed."
+      },
+      {
+        "term": "吹く (ふく)",
+        "definition": "(Godan / u-verb) to blow (wind), to wipe",
+        "exampleSentence": "今日は気持ちのいい風が吹いています。",
+        "exampleSentenceTranslation": "The wind is blowing."
+      },
+      {
+        "term": "降る (ふる)",
+        "definition": "(Godan / u-verb) to fall (rain, snow)",
+        "exampleSentence": "夕方に強い雨が降りました。",
+        "exampleSentenceTranslation": "It rained."
+      },
+      {
+        "term": "止む (やむ)",
+        "definition": "(Godan / u-verb) to stop (rain, snow)",
+        "exampleSentence": "やっと雨が止みました。",
+        "exampleSentenceTranslation": "The rain stopped."
+      },
+      {
+        "term": "晴れる (はれる)",
+        "definition": "(Ichidan / ru-verb) to clear up (weather)",
+        "exampleSentence": "予報だと明日は晴れるそうです。",
+        "exampleSentenceTranslation": "Tomorrow will be sunny."
+      },
+      {
+        "term": "曇る (くもる)",
+        "definition": "(Godan / u-verb) to become cloudy",
+        "exampleSentence": "急に空が曇ってきました。",
+        "exampleSentenceTranslation": "The sky became cloudy."
+      },
+      {
+        "term": "光る (ひかる)",
+        "definition": "(Godan / u-verb) to shine, to glitter",
+        "exampleSentence": "今夜は星がきれいに光っています。",
+        "exampleSentenceTranslation": "The stars are shining."
+      }
+    ]
+  },
+  {
+    "type": "adjective",
+    "bank": [
+      {
+        "term": "いい",
+        "definition": "(Special i-adjective / irregular; conjugates from よい: よくない, よかった, よくなかった) good",
+        "exampleSentence": "今日はいい天気ですね。",
+        "exampleSentenceTranslation": "It's nice weather today, isn't it?"
+      },
+      {
+        "term": "きれい",
+        "definition": "(na-adjective; special case: ends in い but conjugates as a na-adjective) pretty, clean, beautiful",
+        "exampleSentence": "この部屋はいつもきれいに片付いています。",
+        "exampleSentenceTranslation": "This room is clean."
+      },
+      {
+        "term": "有名 (ゆうめい)",
+        "definition": "(na-adjective; special case: ends in い sound but conjugates as a na-adjective) famous",
+        "exampleSentence": "京都はお寺や神社で有名な街です。",
+        "exampleSentenceTranslation": "Kyoto is a famous city."
+      },
+      {
+        "term": "嫌い (きらい)",
+        "definition": "(na-adjective; special case: ends in い but conjugates as a na-adjective) disliked",
+        "exampleSentence": "実は納豆が少し嫌いなんです。",
+        "exampleSentenceTranslation": "I dislike natto."
+      },
+      {
+        "term": "丁寧 (ていねい)",
+        "definition": "(na-adjective; special case: ends in い sound but conjugates as a na-adjective) polite, careful",
+        "exampleSentence": "とても丁寧な説明で分かりやすかったです。",
+        "exampleSentenceTranslation": "It was a polite explanation."
+      },
+      {
+        "term": "得意 (とくい)",
+        "definition": "(na-adjective; special case: ends in い sound but conjugates as a na-adjective) good at, strong in",
+        "exampleSentence": "昔から英語がちょっと得意です。",
+        "exampleSentenceTranslation": "I am good at English."
+      },
+      {
+        "term": "大きい (おおきい)",
+        "definition": "(i-adjective) big, large",
+        "exampleSentence": "駅の向こうに大きな公園があります。",
+        "exampleSentenceTranslation": "This house is big."
+      },
+      {
+        "term": "小さい (ちいさい)",
+        "definition": "(i-adjective) small, little",
+        "exampleSentence": "旅行用に小さいかばんを買いました。",
+        "exampleSentenceTranslation": "I bought a small bag."
+      },
+      {
+        "term": "新しい (あたらしい)",
+        "definition": "(i-adjective) new",
+        "exampleSentence": "そろそろ新しい車が欲しいです。",
+        "exampleSentenceTranslation": "I want a new car."
+      },
+      {
+        "term": "古い (ふるい)",
+        "definition": "(i-adjective) old (for things, not people)",
+        "exampleSentence": "これは祖母から譲り受けた古い本です。",
+        "exampleSentenceTranslation": "This is an old book."
+      },
+      {
+        "term": "高い (たかい)",
+        "definition": "(i-adjective) high, tall, expensive",
+        "exampleSentence": "この時計はデザインも素敵ですが、とても高いです。",
+        "exampleSentenceTranslation": "This watch is very expensive."
+      },
+      {
+        "term": "安い (やすい)",
+        "definition": "(i-adjective) cheap, inexpensive",
+        "exampleSentence": "駅前のあのお店は野菜が安くて助かります。",
+        "exampleSentenceTranslation": "That shop is cheap."
+      },
+      {
+        "term": "低い (ひくい)",
+        "definition": "(i-adjective) low, short (height)",
+        "exampleSentence": "この机は私には少し低いです。",
+        "exampleSentenceTranslation": "This desk is low."
+      },
+      {
+        "term": "おいしい",
+        "definition": "(i-adjective) delicious, tasty",
+        "exampleSentence": "あの店のラーメンは本当においしいです。",
+        "exampleSentenceTranslation": "This ramen is delicious."
+      },
+      {
+        "term": "まずい",
+        "definition": "(i-adjective) bad-tasting",
+        "exampleSentence": "この薬は苦くてちょっとまずいです。",
+        "exampleSentenceTranslation": "This medicine tastes bad."
+      },
+      {
+        "term": "甘い (あまい)",
+        "definition": "(i-adjective) sweet",
+        "exampleSentence": "このケーキは甘すぎずちょうどいいです。",
+        "exampleSentenceTranslation": "This cake is sweet."
+      },
+      {
+        "term": "辛い (からい)",
+        "definition": "(i-adjective) spicy, hot",
+        "exampleSentence": "このカレー、思ったよりかなり辛いです。",
+        "exampleSentenceTranslation": "The curry is spicy."
+      },
+      {
+        "term": "苦い (にがい)",
+        "definition": "(i-adjective) bitter",
+        "exampleSentence": "ブラックコーヒーは少し苦いです。",
+        "exampleSentenceTranslation": "Coffee is bitter."
+      },
+      {
+        "term": "酸っぱい (すっぱい)",
+        "definition": "(i-adjective) sour",
+        "exampleSentence": "このレモンはすごく酸っぱいですね。",
+        "exampleSentenceTranslation": "Lemons are sour."
+      },
+      {
+        "term": "暑い / 熱い (あつい)",
+        "definition": "(i-adjective) hot (weather or touch)",
+        "exampleSentence": "今日は外に出たくないくらい暑いです。",
+        "exampleSentenceTranslation": "Today is very hot."
+      },
+      {
+        "term": "寒い (さむい)",
+        "definition": "(i-adjective) cold (weather)",
+        "exampleSentence": "今年の冬は例年より寒い気がします。",
+        "exampleSentenceTranslation": "Winter is cold."
+      },
+      {
+        "term": "冷たい (つめたい)",
+        "definition": "(i-adjective) cold (to the touch)",
+        "exampleSentence": "暑いので冷たいお茶を一杯ください。",
+        "exampleSentenceTranslation": "Please give me cold tea."
+      },
+      {
+        "term": "暖かい (あたたかい)",
+        "definition": "(i-adjective) warm",
+        "exampleSentence": "春になると急に暖かくなりますね。",
+        "exampleSentenceTranslation": "Spring is warm."
+      },
+      {
+        "term": "涼しい (すずしい)",
+        "definition": "(i-adjective) cool, refreshing",
+        "exampleSentence": "朝晩はすっかり涼しくなりました。",
+        "exampleSentenceTranslation": "Autumn is cool."
+      },
+      {
+        "term": "難しい (むずかしい)",
+        "definition": "(i-adjective) difficult",
+        "exampleSentence": "日本語の漢字は覚えるのが難しいです。",
+        "exampleSentenceTranslation": "Kanji is difficult."
+      },
+      {
+        "term": "優しい (やさしい)",
+        "definition": "(i-adjective) easy, kind, gentle",
+        "exampleSentence": "担任の先生はとても優しい方です。",
+        "exampleSentenceTranslation": "This teacher is kind."
+      },
+      {
+        "term": "楽しい (たのしい)",
+        "definition": "(i-adjective) fun, enjoyable",
+        "exampleSentence": "友達との旅行は本当に楽しかったです。",
+        "exampleSentenceTranslation": "The trip was fun."
+      },
+      {
+        "term": "面白い (おもしろい)",
+        "definition": "(i-adjective) interesting, funny",
+        "exampleSentence": "昨日見た映画が思った以上に面白かったです。",
+        "exampleSentenceTranslation": "The movie I saw yesterday was interesting."
+      },
+      {
+        "term": "つまらない",
+        "definition": "(i-adjective) boring, dull",
+        "exampleSentence": "その本は途中でつまらなくなって読むのをやめました。",
+        "exampleSentenceTranslation": "That book was boring."
+      },
+      {
+        "term": "忙しい (いそがしい)",
+        "definition": "(i-adjective) busy",
+        "exampleSentence": "今週は仕事が詰まっていて忙しいです。",
+        "exampleSentenceTranslation": "I am busy this week."
+      },
+      {
+        "term": "かわいい",
+        "definition": "(i-adjective) cute, adorable",
+        "exampleSentence": "散歩していた犬がとてもかわいかったです。",
+        "exampleSentenceTranslation": "That's a cute dog."
+      },
+      {
+        "term": "美しい (うつくしい)",
+        "definition": "(i-adjective) beautiful",
+        "exampleSentence": "山頂から見た景色は本当に美しかったです。",
+        "exampleSentenceTranslation": "It is a beautiful scenery."
+      },
+      {
+        "term": "早い (はやい)",
+        "definition": "(i-adjective) early, fast",
+        "exampleSentence": "明日は朝早いので、もう寝ます。",
+        "exampleSentenceTranslation": "Tomorrow is early."
+      },
+      {
+        "term": "遅い (おそい)",
+        "definition": "(i-adjective) late, slow",
+        "exampleSentence": "電車が遅れたせいで到着が遅くなりました。",
+        "exampleSentenceTranslation": "The train was late."
+      },
+      {
+        "term": "長い (ながい)",
+        "definition": "(i-adjective) long",
+        "exampleSentence": "今年は長い休みを取って旅行したいです。",
+        "exampleSentenceTranslation": "I want a long vacation."
+      },
+      {
+        "term": "短い (みじかい)",
+        "definition": "(i-adjective) short (length)",
+        "exampleSentence": "冬になると昼の時間が短いですね。",
+        "exampleSentenceTranslation": "In winter, the daytime is short."
+      },
+      {
+        "term": "広い (ひろい)",
+        "definition": "(i-adjective) wide, spacious",
+        "exampleSentence": "この公園は広くてのんびりできます。",
+        "exampleSentenceTranslation": "This park is spacious."
+      },
+      {
+        "term": "狭い (せまい)",
+        "definition": "(i-adjective) narrow, cramped",
+        "exampleSentence": "前の部屋はちょっと狭くて大変でした。",
+        "exampleSentenceTranslation": "The room is a little cramped."
+      },
+      {
+        "term": "明るい (あかるい)",
+        "definition": "(i-adjective) bright, cheerful",
+        "exampleSentence": "南向きなので、この部屋はとても明るいです。",
+        "exampleSentenceTranslation": "This room is bright."
+      },
+      {
+        "term": "暗い (くらい)",
+        "definition": "(i-adjective) dark",
+        "exampleSentence": "冬は夕方になるのが早く、外はもう暗いです。",
+        "exampleSentenceTranslation": "It is already dark outside."
+      },
+      {
+        "term": "重い (おもい)",
+        "definition": "(i-adjective) heavy",
+        "exampleSentence": "お土産を詰めすぎて荷物が重いです。",
+        "exampleSentenceTranslation": "This luggage is heavy."
+      },
+      {
+        "term": "軽い (かるい)",
+        "definition": "(i-adjective) light (weight)",
+        "exampleSentence": "このかばんは軽くて持ちやすいです。",
+        "exampleSentenceTranslation": "This bag is light."
+      },
+      {
+        "term": "太い (ふとい)",
+        "definition": "(i-adjective) thick, fat",
+        "exampleSentence": "庭に幹の太い木が一本あります。",
+        "exampleSentenceTranslation": "There is a thick tree."
+      },
+      {
+        "term": "細い (ほそい)",
+        "definition": "(i-adjective) thin, slender",
+        "exampleSentence": "この先の細い道を通ると近道です。",
+        "exampleSentenceTranslation": "I walk down a narrow path."
+      },
+      {
+        "term": "厚い (あつい)",
+        "definition": "(i-adjective) thick (book/paper)",
+        "exampleSentence": "棚にとても厚い辞書が置いてあります。",
+        "exampleSentenceTranslation": "It is a thick dictionary."
+      },
+      {
+        "term": "薄い (うすい)",
+        "definition": "(i-adjective) thin (book/paper), weak (flavor)",
+        "exampleSentence": "持ち歩くにはこのくらい薄い本が便利です。",
+        "exampleSentenceTranslation": "It is a thin book."
+      },
+      {
+        "term": "強い (つよい)",
+        "definition": "(i-adjective) strong",
+        "exampleSentence": "今日は風が強くて歩きにくいです。",
+        "exampleSentenceTranslation": "The wind is strong."
+      },
+      {
+        "term": "弱い (よわい)",
+        "definition": "(i-adjective) weak",
+        "exampleSentence": "昔から体が弱く、すぐ風邪をひきます。",
+        "exampleSentenceTranslation": "My body is weak."
+      },
+      {
+        "term": "若い (わかい)",
+        "definition": "(i-adjective) young",
+        "exampleSentence": "この街は学生など若い人が多いです。",
+        "exampleSentenceTranslation": "There are many young people."
+      },
+      {
+        "term": "多い (おおい)",
+        "definition": "(i-adjective) many, much",
+        "exampleSentence": "休日になると駅前は人が多くなります。",
+        "exampleSentenceTranslation": "There are many people."
+      },
+      {
+        "term": "少ない (すくない)",
+        "definition": "(i-adjective) few, little",
+        "exampleSentence": "締切まで時間が少ないので急ぎます。",
+        "exampleSentenceTranslation": "There is little time."
+      },
+      {
+        "term": "近い (ちかい)",
+        "definition": "(i-adjective) near, close",
+        "exampleSentence": "家から駅までは歩いて5分ほどで近いです。",
+        "exampleSentenceTranslation": "The station is close."
+      },
+      {
+        "term": "遠い (とおい)",
+        "definition": "(i-adjective) far, distant",
+        "exampleSentence": "今の住まいから学校まで少し遠いです。",
+        "exampleSentenceTranslation": "School is far."
+      },
+      {
+        "term": "悪い (わるい)",
+        "definition": "(i-adjective) bad",
+        "exampleSentence": "朝から少し気分が悪いので休んでいます。",
+        "exampleSentenceTranslation": "I feel sick."
+      },
+      {
+        "term": "欲しい (ほしい)",
+        "definition": "(i-adjective) wanted, desired",
+        "exampleSentence": "そろそろ新しいノートパソコンが欲しいです。",
+        "exampleSentenceTranslation": "I want a new car."
+      },
+      {
+        "term": "うれしい",
+        "definition": "(i-adjective) happy, glad",
+        "exampleSentence": "お祝いのメッセージをもらってとても嬉しいです。",
+        "exampleSentenceTranslation": "I am very happy."
+      },
+      {
+        "term": "悲しい (かなしい)",
+        "definition": "(i-adjective) sad",
+        "exampleSentence": "昨日見た映画はとても悲しい話でした。",
+        "exampleSentenceTranslation": "It was a sad movie."
+      },
+      {
+        "term": "寂しい (さびしい)",
+        "definition": "(i-adjective) lonely",
+        "exampleSentence": "一人暮らしを始めたばかりで少し寂しいです。",
+        "exampleSentenceTranslation": "I am lonely by myself."
+      },
+      {
+        "term": "怖い (こわい)",
+        "definition": "(i-adjective) scary, frightening",
+        "exampleSentence": "ホラー映画やお化けは昔から怖いです。",
+        "exampleSentenceTranslation": "Ghosts are scary."
+      },
+      {
+        "term": "痛い (いたい)",
+        "definition": "(i-adjective) painful, sore",
+        "exampleSentence": "寝不足のせいか少し頭が痛いです。",
+        "exampleSentenceTranslation": "I have a headache."
+      },
+      {
+        "term": "眠い (ねむい)",
+        "definition": "(i-adjective) sleepy",
+        "exampleSentence": "昨日は遅くまで起きていたので眠いです。",
+        "exampleSentenceTranslation": "I am sleepy because I didn't sleep yesterday."
+      },
+      {
+        "term": "うるさい",
+        "definition": "(i-adjective) noisy, loud",
+        "exampleSentence": "窓を開けると外の工事の音がうるさいです。",
+        "exampleSentenceTranslation": "It is noisy outside."
+      },
+      {
+        "term": "汚い (きたない)",
+        "definition": "(i-adjective) dirty",
+        "exampleSentence": "雨上がりの道を歩いて靴が汚くなりました。",
+        "exampleSentenceTranslation": "My shoes are dirty."
+      },
+      {
+        "term": "危ない (あぶない)",
+        "definition": "(i-adjective) dangerous",
+        "exampleSentence": "ここは見通しが悪くて危ないです。",
+        "exampleSentenceTranslation": "It is dangerous here."
+      },
+      {
+        "term": "珍しい (めずらしい)",
+        "definition": "(i-adjective) rare, unusual",
+        "exampleSentence": "旅行先で珍しい鳥を見かけました。",
+        "exampleSentenceTranslation": "I saw a rare bird."
+      },
+      {
+        "term": "素晴らしい (すばらしい)",
+        "definition": "(i-adjective) wonderful, splendid",
+        "exampleSentence": "それは本当に素晴らしいアイデアですね。",
+        "exampleSentenceTranslation": "It is a wonderful idea."
+      },
+      {
+        "term": "正しい (ただしい)",
+        "definition": "(i-adjective) correct, right",
+        "exampleSentence": "確認したら、あなたの答えが正しかったです。",
+        "exampleSentenceTranslation": "It is the correct answer."
+      },
+      {
+        "term": "厳しい (きびしい)",
+        "definition": "(i-adjective) strict, severe",
+        "exampleSentence": "指導は厳しいですが、とてもいい先生です。",
+        "exampleSentenceTranslation": "They are a strict teacher."
+      },
+      {
+        "term": "うまい",
+        "definition": "(i-adjective) skillful, delicious",
+        "exampleSentence": "お料理が本当にお上手でうまいですね。",
+        "exampleSentenceTranslation": "You are good at cooking."
+      },
+      {
+        "term": "すごい",
+        "definition": "(i-adjective) amazing, great",
+        "exampleSentence": "この景色、写真で見るよりすごいですね。",
+        "exampleSentenceTranslation": "That is amazing."
+      },
+      {
+        "term": "青い (あおい)",
+        "definition": "(i-adjective) blue",
+        "exampleSentence": "今日は雲一つなく空が真っ青です。",
+        "exampleSentenceTranslation": "The sky is blue."
+      },
+      {
+        "term": "赤い (あかい)",
+        "definition": "(i-adjective) red",
+        "exampleSentence": "スーパーでおいしそうな赤いりんごを買いました。",
+        "exampleSentenceTranslation": "I bought a red apple."
+      },
+      {
+        "term": "白い (しろい)",
+        "definition": "(i-adjective) white",
+        "exampleSentence": "朝起きたら外に白い雪が積もっていました。",
+        "exampleSentenceTranslation": "White snow is falling."
+      },
+      {
+        "term": "黒い (くろい)",
+        "definition": "(i-adjective) black",
+        "exampleSentence": "近所に人懐っこい黒い猫がいます。",
+        "exampleSentenceTranslation": "There is a black cat."
+      },
+      {
+        "term": "黄色い (きいろい)",
+        "definition": "(i-adjective) yellow",
+        "exampleSentence": "春になって庭に黄色い花が咲きました。",
+        "exampleSentenceTranslation": "Yellow flowers bloomed."
+      },
+      {
+        "term": "静か (しずか)",
+        "definition": "(na-adjective) quiet",
+        "exampleSentence": "この図書館はいつも静かで集中できます。",
+        "exampleSentenceTranslation": "The library is quiet."
+      },
+      {
+        "term": "賑やか (にぎやか)",
+        "definition": "(na-adjective) lively, bustling",
+        "exampleSentence": "東京はいつ行っても賑やかな街ですね。",
+        "exampleSentenceTranslation": "Tokyo is a lively city."
+      },
+      {
+        "term": "便利 (べんり)",
+        "definition": "(na-adjective) convenient",
+        "exampleSentence": "地下鉄は時間が正確で本当に便利です。",
+        "exampleSentenceTranslation": "The subway is convenient."
+      },
+      {
+        "term": "不便 (ふべん)",
+        "definition": "(na-adjective) inconvenient",
+        "exampleSentence": "バスが通っていないので少し不便です。",
+        "exampleSentenceTranslation": "It is inconvenient because there is no bus."
+      },
+      {
+        "term": "好き (すき)",
+        "definition": "(na-adjective) liked, favorite",
+        "exampleSentence": "食べ物の中ではお寿司が一番好きです。",
+        "exampleSentenceTranslation": "I like sushi."
+      },
+      {
+        "term": "大好き (だいすき)",
+        "definition": "(na-adjective) loved, very favorite",
+        "exampleSentence": "日本のアニメと日本語が大好きです。",
+        "exampleSentenceTranslation": "I love Japanese."
+      },
+      {
+        "term": "上手 (じょうず)",
+        "definition": "(na-adjective) skillful, good at",
+        "exampleSentence": "お話しするのがとても上手ですね。",
+        "exampleSentenceTranslation": "You are good at Japanese."
+      },
+      {
+        "term": "下手 (へた)",
+        "definition": "(na-adjective) unskillful, bad at",
+        "exampleSentence": "昔から歌うのがちょっと下手なんです。",
+        "exampleSentenceTranslation": "I am bad at singing."
+      },
+      {
+        "term": "元気 (げんき)",
+        "definition": "(na-adjective) healthy, energetic",
+        "exampleSentence": "祖母は80歳を過ぎてもとても元気です。",
+        "exampleSentenceTranslation": "My grandmother is healthy."
+      },
+      {
+        "term": "暇 (ひま)",
+        "definition": "(na-adjective) free (not busy)",
+        "exampleSentence": "今週の日曜日は特に予定がなく暇です。",
+        "exampleSentenceTranslation": "I am free on Sunday."
+      },
+      {
+        "term": "大切 (たいせつ)",
+        "definition": "(na-adjective) important, precious",
+        "exampleSentence": "限られた時間は大切にしたいですね。",
+        "exampleSentenceTranslation": "Time is important."
+      },
+      {
+        "term": "大事 (だいじ)",
+        "definition": "(na-adjective) important, serious",
+        "exampleSentence": "何をするにもまずは体調が大事です。",
+        "exampleSentenceTranslation": "Physical condition is important."
+      },
+      {
+        "term": "簡単 (かんたん)",
+        "definition": "(na-adjective) easy, simple",
+        "exampleSentence": "思っていたよりずっと簡単なテストでした。",
+        "exampleSentenceTranslation": "This test is easy."
+      },
+      {
+        "term": "安全 (あんぜん)",
+        "definition": "(na-adjective) safe",
+        "exampleSentence": "街灯が多いのでこの道は夜でも安全です。",
+        "exampleSentenceTranslation": "This road is safe."
+      },
+      {
+        "term": "危険 (きけん)",
+        "definition": "(na-adjective) dangerous",
+        "exampleSentence": "暗い夜道を一人で歩くのは危険です。",
+        "exampleSentenceTranslation": "The road at night is dangerous."
+      },
+      {
+        "term": "必要 (ひつよう)",
+        "definition": "(na-adjective) necessary",
+        "exampleSentence": "海外旅行にはパスポートが必要です。",
+        "exampleSentenceTranslation": "A passport is necessary."
+      },
+      {
+        "term": "親切 (しんせつ)",
+        "definition": "(na-adjective) kind, gentle",
+        "exampleSentence": "道に迷っていたら親切な人が教えてくれました。",
+        "exampleSentenceTranslation": "I met a kind person."
+      },
+      {
+        "term": "真面目 (まじめ)",
+        "definition": "(na-adjective) serious, earnest",
+        "exampleSentence": "彼はとても真面目な性格で信頼できます。",
+        "exampleSentenceTranslation": "He is a serious student."
+      },
+      {
+        "term": "自由 (じゆう)",
+        "definition": "(na-adjective) free, unrestricted",
+        "exampleSentence": "午後は自由な時間がたっぷりあります。",
+        "exampleSentenceTranslation": "It is free time."
+      },
+      {
+        "term": "特別 (とくべつ)",
+        "definition": "(na-adjective) special",
+        "exampleSentence": "今日は私たちにとって特別な日です。",
+        "exampleSentenceTranslation": "Today is a special day."
+      },
+      {
+        "term": "複雑 (ふくざつ)",
+        "definition": "(na-adjective) complicated, complex",
+        "exampleSentence": "説明を聞いてもまだ少し複雑な問題です。",
+        "exampleSentenceTranslation": "It is a complicated problem."
+      },
+      {
+        "term": "大変 (たいへん)",
+        "definition": "(na-adjective) hard, tough, terrible",
+        "exampleSentence": "年末にかけて仕事がとても大変でした。",
+        "exampleSentenceTranslation": "Work was tough."
+      },
+      {
+        "term": "変 (へん)",
+        "definition": "(na-adjective) strange, weird",
+        "exampleSentence": "さっきから隣の部屋で変な音がします。",
+        "exampleSentenceTranslation": "I hear a strange sound."
+      },
+      {
+        "term": "無理 (むり)",
+        "definition": "(na-adjective) impossible, unreasonable",
+        "exampleSentence": "さすがに今日中に終わらせるのは無理です。",
+        "exampleSentenceTranslation": "Finishing today is impossible."
+      },
+      {
+        "term": "十分 (じゅうぶん)",
+        "definition": "(na-adjective) enough, sufficient",
+        "exampleSentence": "待ち合わせまで時間は十分あります。",
+        "exampleSentenceTranslation": "There is enough time."
+      },
+      {
+        "term": "不思議 (ふしぎ)",
+        "definition": "(na-adjective) mysterious, wonderful",
+        "exampleSentence": "何度聞いても不思議な話ですね。",
+        "exampleSentenceTranslation": "That's a mysterious story."
+      },
+      {
+        "term": "残念 (ざんねん)",
+        "definition": "(na-adjective) regrettable, unfortunate",
+        "exampleSentence": "残念ですが、今回は予定が合わず行けません。",
+        "exampleSentenceTranslation": "Unfortunately, I cannot go."
+      },
+      {
+        "term": "安心 (あんしん)",
+        "definition": "(na-adjective) relieved, peace of mind",
+        "exampleSentence": "無事を聞いてほっと安心しました。",
+        "exampleSentenceTranslation": "I was relieved to hear that."
+      },
+      {
+        "term": "熱心 (ねっしん)",
+        "definition": "(na-adjective) enthusiastic, eager",
+        "exampleSentence": "毎日欠かさず熱心に勉強しています。",
+        "exampleSentenceTranslation": "I study enthusiastically."
+      },
+      {
+        "term": "だめ",
+        "definition": "(na-adjective) no good, prohibited",
+        "exampleSentence": "ここは駐輪禁止なので停めてはだめです。",
+        "exampleSentenceTranslation": "It is not allowed here."
+      }
+    ]
+  },
+  {
+    "type": "noun",
+    "bank": [
+      {
+        "term": "人 (ひと)",
+        "definition": "person, people",
+        "exampleSentence": "あそこに立っている人は、私の先生です。",
+        "exampleSentenceTranslation": "That person is a teacher."
+      },
+      {
+        "term": "学生 (がくせい)",
+        "definition": "student",
+        "exampleSentence": "今は大学で経済を学ぶ学生です。",
+        "exampleSentenceTranslation": "I am a university student."
+      },
+      {
+        "term": "先生 (せんせい)",
+        "definition": "teacher, instructor",
+        "exampleSentence": "分からないところを先生に質問しました。",
+        "exampleSentenceTranslation": "I asked the teacher a question."
+      },
+      {
+        "term": "友達 (ともだち)",
+        "definition": "friend",
+        "exampleSentence": "週末に友達と映画を見に行きました。",
+        "exampleSentenceTranslation": "I watched a movie with a friend."
+      },
+      {
+        "term": "家族 (かぞく)",
+        "definition": "family",
+        "exampleSentence": "私の家族は両親と弟の4人です。",
+        "exampleSentenceTranslation": "My family has four people."
+      },
+      {
+        "term": "父 (ちち)",
+        "definition": "father (humble/own)",
+        "exampleSentence": "父は平日は毎日会社に出勤しています。",
+        "exampleSentenceTranslation": "My father is an office worker."
+      },
+      {
+        "term": "母 (はは)",
+        "definition": "mother (humble/own)",
+        "exampleSentence": "母は昔から料理がとても上手です。",
+        "exampleSentenceTranslation": "My mother is good at cooking."
+      },
+      {
+        "term": "兄 (あに)",
+        "definition": "older brother (own)",
+        "exampleSentence": "兄は今、仕事の都合で東京に住んでいます。",
+        "exampleSentenceTranslation": "My older brother lives in Tokyo."
+      },
+      {
+        "term": "姉 (あね)",
+        "definition": "older sister (own)",
+        "exampleSentence": "姉は駅前の銀行で働いています。",
+        "exampleSentenceTranslation": "My older sister is a bank clerk."
+      },
+      {
+        "term": "弟 (おとうと)",
+        "definition": "younger brother",
+        "exampleSentence": "弟は今年から高校生になりました。",
+        "exampleSentenceTranslation": "My younger brother is a high school student."
+      },
+      {
+        "term": "妹 (いもうと)",
+        "definition": "younger sister",
+        "exampleSentence": "妹はよく部屋で音楽を聴いています。",
+        "exampleSentenceTranslation": "My younger sister likes music."
+      },
+      {
+        "term": "祖父 (そふ)",
+        "definition": "grandfather (own)",
+        "exampleSentence": "祖父は毎日散歩していてとても元気です。",
+        "exampleSentenceTranslation": "My grandfather is healthy."
+      },
+      {
+        "term": "祖母 (そぼ)",
+        "definition": "grandmother (own)",
+        "exampleSentence": "週末に祖母へ近況の手紙を書きました。",
+        "exampleSentenceTranslation": "I wrote a letter to my grandmother."
+      },
+      {
+        "term": "時間 (じかん)",
+        "definition": "time, hour",
+        "exampleSentence": "今日は予定が詰まっていて時間がありません。",
+        "exampleSentenceTranslation": "I don't have time."
+      },
+      {
+        "term": "今日 (きょう)",
+        "definition": "today",
+        "exampleSentence": "今日は月曜日なので会議があります。",
+        "exampleSentenceTranslation": "Today is Monday."
+      },
+      {
+        "term": "明日 (あした)",
+        "definition": "tomorrow",
+        "exampleSentence": "また明日、駅で会いましょう。",
+        "exampleSentenceTranslation": "Let's meet tomorrow."
+      },
+      {
+        "term": "昨日 (きのう)",
+        "definition": "yesterday",
+        "exampleSentence": "昨日は一日中あいにくの雨でした。",
+        "exampleSentenceTranslation": "It rained yesterday."
+      },
+      {
+        "term": "朝 (あさ)",
+        "definition": "morning",
+        "exampleSentence": "平日はいつも朝7時に起きます。",
+        "exampleSentenceTranslation": "I wake up at seven in the morning."
+      },
+      {
+        "term": "昼 (ひる)",
+        "definition": "noon, daytime",
+        "exampleSentence": "さっき同僚と昼ご飯を食べました。",
+        "exampleSentenceTranslation": "I ate lunch."
+      },
+      {
+        "term": "夜 (よる)",
+        "definition": "night, evening",
+        "exampleSentence": "夜は寝る前に本を読むのが習慣です。",
+        "exampleSentenceTranslation": "I read books at night."
+      },
+      {
+        "term": "毎日 (まいにち)",
+        "definition": "every day",
+        "exampleSentence": "毎日少しずつ日本語を勉強しています。",
+        "exampleSentenceTranslation": "I study Japanese every day."
+      },
+      {
+        "term": "毎週 (まいしゅう)",
+        "definition": "every week",
+        "exampleSentence": "毎週土曜日に友達とテニスをしています。",
+        "exampleSentenceTranslation": "I play tennis every week."
+      },
+      {
+        "term": "毎月 (まいげつ)",
+        "definition": "every month",
+        "exampleSentence": "毎月1冊は気になる本を買っています。",
+        "exampleSentenceTranslation": "I buy a book every month."
+      },
+      {
+        "term": "毎年 (まいとし)",
+        "definition": "every year",
+        "exampleSentence": "毎年夏休みには家族で旅行しています。",
+        "exampleSentenceTranslation": "I travel every year."
+      },
+      {
+        "term": "家 (いえ)",
+        "definition": "house, home",
+        "exampleSentence": "仕事が終わったので、これから家に帰ります。",
+        "exampleSentenceTranslation": "I am going back home."
+      },
+      {
+        "term": "部屋 (へや)",
+        "definition": "room",
+        "exampleSentence": "私の部屋は日当たりが良くて明るいです。",
+        "exampleSentenceTranslation": "My room is bright."
+      },
+      {
+        "term": "学校 (がっこう)",
+        "definition": "school",
+        "exampleSentence": "朝8時に家を出て学校へ行きます。",
+        "exampleSentenceTranslation": "I go to school."
+      },
+      {
+        "term": "大学 (だいがく)",
+        "definition": "university",
+        "exampleSentence": "大学では情報科学を勉強しています。",
+        "exampleSentenceTranslation": "I am studying at university."
+      },
+      {
+        "term": "駅 (えき)",
+        "definition": "train station",
+        "exampleSentence": "今、駅の改札前で友達を待っています。",
+        "exampleSentenceTranslation": "I am waiting at the station."
+      },
+      {
+        "term": "会社 (かいしゃ)",
+        "definition": "company, office",
+        "exampleSentence": "天気がいい日は会社まで歩いて行きます。",
+        "exampleSentenceTranslation": "I walk to the office."
+      },
+      {
+        "term": "店 (みせ)",
+        "definition": "shop, store",
+        "exampleSentence": "駅前にあるあのお店でパンを買いました。",
+        "exampleSentenceTranslation": "I bought bread at that shop."
+      },
+      {
+        "term": "銀行 (ぎんこう)",
+        "definition": "bank",
+        "exampleSentence": "お昼休みにちょっと銀行へ行ってきます。",
+        "exampleSentenceTranslation": "I go to the bank."
+      },
+      {
+        "term": "図書館 (としょかん)",
+        "definition": "library",
+        "exampleSentence": "休日は静かな図書館で勉強しています。",
+        "exampleSentenceTranslation": "I study at the library."
+      },
+      {
+        "term": "公園 (こうえん)",
+        "definition": "park",
+        "exampleSentence": "夕方になると近所の公園を散歩します。",
+        "exampleSentenceTranslation": "I take a walk in the park."
+      },
+      {
+        "term": "空港 (くうこう)",
+        "definition": "airport",
+        "exampleSentence": "空港まではリムジンバスで行く予定です。",
+        "exampleSentenceTranslation": "I go to the airport by bus."
+      },
+      {
+        "term": "病院 (びょういん)",
+        "definition": "hospital",
+        "exampleSentence": "風邪をひいたみたいなので病院へ行きます。",
+        "exampleSentenceTranslation": "I caught a cold, so I am going to the hospital."
+      },
+      {
+        "term": "郵便局 (ゆうびんきょく)",
+        "definition": "post office",
+        "exampleSentence": "郵便局で切手を何枚か買いました。",
+        "exampleSentenceTranslation": "I bought stamps at the post office."
+      },
+      {
+        "term": "本 (ほん)",
+        "definition": "book",
+        "exampleSentence": "昨日借りた本がすごく面白かったです。",
+        "exampleSentenceTranslation": "I read an interesting book."
+      },
+      {
+        "term": "辞書 (じしょ)",
+        "definition": "dictionary",
+        "exampleSentence": "分からない言葉は辞書で調べています。",
+        "exampleSentenceTranslation": "I look it up in the dictionary."
+      },
+      {
+        "term": "新聞 (しんぶん)",
+        "definition": "newspaper",
+        "exampleSentence": "毎朝コーヒーを飲みながら新聞を読みます。",
+        "exampleSentenceTranslation": "I read the newspaper every morning."
+      },
+      {
+        "term": "雑誌 (ざっし)",
+        "definition": "magazine",
+        "exampleSentence": "本屋で気になっていた雑誌を買いました。",
+        "exampleSentenceTranslation": "I bought a magazine."
+      },
+      {
+        "term": "手紙 (てがみ)",
+        "definition": "letter",
+        "exampleSentence": "遠くに住む友達に手紙を書きました。",
+        "exampleSentenceTranslation": "I wrote a letter to my friend."
+      },
+      {
+        "term": "電車 (でんしゃ)",
+        "definition": "train",
+        "exampleSentence": "いつもより一本早い電車で行きます。",
+        "exampleSentenceTranslation": "I go by train."
+      },
+      {
+        "term": "地下鉄 (ちかてつ)",
+        "definition": "subway",
+        "exampleSentence": "雨の日でも地下鉄は濡れずに便利です。",
+        "exampleSentenceTranslation": "The subway is convenient."
+      },
+      {
+        "term": "車 (くるま)",
+        "definition": "car",
+        "exampleSentence": "先日、ついに新しい車を買いました。",
+        "exampleSentenceTranslation": "I bought a new car."
+      },
+      {
+        "term": "自転車 (じてんしゃ)",
+        "definition": "bicycle",
+        "exampleSentence": "晴れの日は自転車で学校に通っています。",
+        "exampleSentenceTranslation": "I go to school by bicycle."
+      },
+      {
+        "term": "飛行機 (ひこうき)",
+        "definition": "airplane",
+        "exampleSentence": "来月、飛行機で日本へ行く予定です。",
+        "exampleSentenceTranslation": "I go to Japan by airplane."
+      },
+      {
+        "term": "水 (みず)",
+        "definition": "water",
+        "exampleSentence": "すみません、お水を1杯いただけますか。",
+        "exampleSentenceTranslation": "Please give me water."
+      },
+      {
+        "term": "お茶 (おちゃ)",
+        "definition": "green tea, tea",
+        "exampleSentence": "寒い日は温かいお茶を飲みたくなります。",
+        "exampleSentenceTranslation": "I drink hot tea."
+      },
+      {
+        "term": "ご飯 (ごはん)",
+        "definition": "cooked rice, meal",
+        "exampleSentence": "今日は少し早めに晩ご飯を食べました。",
+        "exampleSentenceTranslation": "I ate dinner."
+      },
+      {
+        "term": "野菜 (やさい)",
+        "definition": "vegetable",
+        "exampleSentence": "健康のために毎日野菜を食べています。",
+        "exampleSentenceTranslation": "I eat vegetables every day."
+      },
+      {
+        "term": "果物 (くだもの)",
+        "definition": "fruit",
+        "exampleSentence": "朝食にはいつも季節の果物を食べます。",
+        "exampleSentenceTranslation": "I like fruit."
+      },
+      {
+        "term": "肉 (にく)",
+        "definition": "meat",
+        "exampleSentence": "普段はお肉もお魚もバランスよく食べます。",
+        "exampleSentenceTranslation": "I eat meat and fish."
+      },
+      {
+        "term": "魚 (さかな)",
+        "definition": "fish",
+        "exampleSentence": "ここの焼き魚は本当においしいです。",
+        "exampleSentenceTranslation": "The fish is delicious."
+      },
+      {
+        "term": "卵 (たまご)",
+        "definition": "egg",
+        "exampleSentence": "朝ご飯はいつも目玉焼きなど卵を食べます。",
+        "exampleSentenceTranslation": "I eat eggs for breakfast."
+      },
+      {
+        "term": "お金 (おかね)",
+        "definition": "money",
+        "exampleSentence": "今月は使いすぎてお金がありません。",
+        "exampleSentenceTranslation": "I have no money."
+      },
+      {
+        "term": "財布 (さいふ)",
+        "definition": "wallet",
+        "exampleSentence": "急いで出てきたので財布を忘れました。",
+        "exampleSentenceTranslation": "I forgot my wallet."
+      },
+      {
+        "term": "鍵 (かぎ)",
+        "definition": "key",
+        "exampleSentence": "出かけたいのに部屋の鍵が見つかりません。",
+        "exampleSentenceTranslation": "I can't find my key."
+      },
+      {
+        "term": "傘 (かさ)",
+        "definition": "umbrella",
+        "exampleSentence": "降りそうなので一応傘を持っていきます。",
+        "exampleSentenceTranslation": "It's raining, so I'll carry an umbrella."
+      },
+      {
+        "term": "時計 (とけい)",
+        "definition": "clock, watch",
+        "exampleSentence": "気づいたらもう遅くて、慌てて時計を見ました。",
+        "exampleSentenceTranslation": "I looked at the clock."
+      },
+      {
+        "term": "天気 (てんき)",
+        "definition": "weather",
+        "exampleSentence": "今日は風も穏やかでいい天気ですね。",
+        "exampleSentenceTranslation": "The weather is nice today."
+      },
+      {
+        "term": "雨 (あめ)",
+        "definition": "rain",
+        "exampleSentence": "予報通り、朝から雨が降っています。",
+        "exampleSentenceTranslation": "It is raining."
+      },
+      {
+        "term": "雪 (ゆき)",
+        "definition": "snow",
+        "exampleSentence": "この辺りでは冬になるとよく雪が降ります。",
+        "exampleSentenceTranslation": "It snows in winter."
+      },
+      {
+        "term": "風 (かぜ)",
+        "definition": "wind",
+        "exampleSentence": "今日は昨日より風が強いですね。",
+        "exampleSentenceTranslation": "The wind is strong today."
+      },
+      {
+        "term": "山 (やま)",
+        "definition": "mountain",
+        "exampleSentence": "いつか富士山に登ってみたいです。",
+        "exampleSentenceTranslation": "I want to climb a mountain."
+      },
+      {
+        "term": "川 (かわ)",
+        "definition": "river",
+        "exampleSentence": "休日はよく川のそばを散歩します。",
+        "exampleSentenceTranslation": "I walk by the river."
+      },
+      {
+        "term": "海 (うみ)",
+        "definition": "sea, ocean",
+        "exampleSentence": "夏休みに友達と海で泳ぎました。",
+        "exampleSentenceTranslation": "I swam in the ocean."
+      },
+      {
+        "term": "空 (そら)",
+        "definition": "sky",
+        "exampleSentence": "今日はよく晴れて空がとても青いです。",
+        "exampleSentenceTranslation": "The sky is blue."
+      },
+      {
+        "term": "花 (はな)",
+        "definition": "flower",
+        "exampleSentence": "リビングに季節の花を飾りました。",
+        "exampleSentenceTranslation": "I decorated with flowers."
+      },
+      {
+        "term": "木 (き)",
+        "definition": "tree, wood",
+        "exampleSentence": "公園の真ん中にとても大きな木があります。",
+        "exampleSentenceTranslation": "There is a big tree."
+      },
+      {
+        "term": "言葉 (ことば)",
+        "definition": "word, language",
+        "exampleSentence": "毎日少しずつ新しい言葉を覚えています。",
+        "exampleSentenceTranslation": "I memorize new words."
+      },
+      {
+        "term": "仕事 (しごと)",
+        "definition": "work, job",
+        "exampleSentence": "今日の仕事はようやく終わりました。",
+        "exampleSentenceTranslation": "My work is finished."
+      },
+      {
+        "term": "旅行 (りょこう)",
+        "definition": "travel, trip",
+        "exampleSentence": "来年こそ日本へ旅行したいと思っています。",
+        "exampleSentenceTranslation": "I will travel to Japan next year."
+      },
+      {
+        "term": "結婚 (けっこん)",
+        "definition": "marriage",
+        "exampleSentence": "先月、姉が結婚して引っ越しました。",
+        "exampleSentenceTranslation": "My older sister got married."
+      },
+      {
+        "term": "世界 (せかい)",
+        "definition": "world",
+        "exampleSentence": "いつか世界中を旅行してみたいです。",
+        "exampleSentenceTranslation": "I want to travel around the world."
+      },
+      {
+        "term": "薬 (くすり)",
+        "definition": "medicine",
+        "exampleSentence": "食後に処方された薬を飲みました。",
+        "exampleSentenceTranslation": "I took the medicine."
+      },
+      {
+        "term": "風邪 (かぜ)",
+        "definition": "cold (illness)",
+        "exampleSentence": "少し無理をしたのか風邪をひきました。",
+        "exampleSentenceTranslation": "I caught a cold."
+      },
+      {
+        "term": "熱 (ねつ)",
+        "definition": "fever",
+        "exampleSentence": "測ってみたら少し熱がありました。",
+        "exampleSentenceTranslation": "I have a fever."
+      },
+      {
+        "term": "経験 (けいけん)",
+        "definition": "experience",
+        "exampleSentence": "大変でしたが、とてもいい経験になりました。",
+        "exampleSentenceTranslation": "It was a good experience."
+      },
+      {
+        "term": "生活 (せいかつ)",
+        "definition": "life, daily living",
+        "exampleSentence": "ようやく日本の生活にも慣れてきました。",
+        "exampleSentenceTranslation": "I got used to life in Japan."
+      },
+      {
+        "term": "文化 (ぶんか)",
+        "definition": "culture",
+        "exampleSentence": "昔から日本の文化や歴史が好きです。",
+        "exampleSentenceTranslation": "I like Japanese culture."
+      },
+      {
+        "term": "歴史 (れきし)",
+        "definition": "history",
+        "exampleSentence": "最近は日本の戦国時代の歴史を勉強しています。",
+        "exampleSentenceTranslation": "I am studying history."
+      },
+      {
+        "term": "経済 (けいざい)",
+        "definition": "economy",
+        "exampleSentence": "朝の通勤時間に経済のニュースを読んでいます。",
+        "exampleSentenceTranslation": "I read economic news."
+      },
+      {
+        "term": "社会 (しゃかい)",
+        "definition": "society",
+        "exampleSentence": "これから先の社会についてよく考えます。",
+        "exampleSentenceTranslation": "I think about society."
+      },
+      {
+        "term": "自然 (しぜん)",
+        "definition": "nature",
+        "exampleSentence": "田舎に行くと自然が豊かで癒やされます。",
+        "exampleSentenceTranslation": "Nature is beautiful."
+      },
+      {
+        "term": "季節 (きせつ)",
+        "definition": "season",
+        "exampleSentence": "私が一番好きな季節は春です。",
+        "exampleSentenceTranslation": "My favorite season is spring."
+      },
+      {
+        "term": "春 (はる)",
+        "definition": "spring",
+        "exampleSentence": "春になると近所の桜が一斉に咲きます。",
+        "exampleSentenceTranslation": "Cherry blossoms bloom in spring."
+      },
+      {
+        "term": "夏 (なつ)",
+        "definition": "summer",
+        "exampleSentence": "日本の夏は湿度が高くてとても暑いです。",
+        "exampleSentenceTranslation": "Summer is hot."
+      },
+      {
+        "term": "秋 (あき)",
+        "definition": "autumn",
+        "exampleSentence": "秋は涼しくて読書や散歩にぴったりです。",
+        "exampleSentenceTranslation": "Autumn is cool."
+      },
+      {
+        "term": "冬 (ふゆ)",
+        "definition": "winter",
+        "exampleSentence": "冬は毎年友達とスキーに行きます。",
+        "exampleSentenceTranslation": "I ski in winter."
+      },
+      {
+        "term": "問題 (もんだい)",
+        "definition": "problem, question",
+        "exampleSentence": "この問題は思ったよりずっと難しいです。",
+        "exampleSentenceTranslation": "This problem is difficult."
+      },
+      {
+        "term": "答え (こたえ)",
+        "definition": "answer",
+        "exampleSentence": "自分なりに考えて答えを書きました。",
+        "exampleSentenceTranslation": "I wrote the answer."
+      },
+      {
+        "term": "理由 (りゆう)",
+        "definition": "reason",
+        "exampleSentence": "もしよければ理由を教えてもらえますか。",
+        "exampleSentenceTranslation": "Please tell me the reason."
+      },
+      {
+        "term": "意味 (いみ)",
+        "definition": "meaning",
+        "exampleSentence": "この言葉はどういう意味なんですか。",
+        "exampleSentenceTranslation": "What is the meaning of this word?"
+      },
+      {
+        "term": "約束 (やくそく)",
+        "definition": "promise, appointment",
+        "exampleSentence": "一度した約束は必ず守るようにしています。",
+        "exampleSentenceTranslation": "I keep my promise."
+      },
+      {
+        "term": "予定 (よてい)",
+        "definition": "plan, schedule",
+        "exampleSentence": "すみません、明日はちょっと予定があります。",
+        "exampleSentenceTranslation": "I have plans for tomorrow."
+      },
+      {
+        "term": "準備 (じゅんび)",
+        "definition": "preparation",
+        "exampleSentence": "そろそろ週末の旅行の準備を始めます。",
+        "exampleSentenceTranslation": "I prepare for the trip."
+      },
+      {
+        "term": "案内 (あんない)",
+        "definition": "guidance, information",
+        "exampleSentence": "遊びに来てくれたので、街を案内します。",
+        "exampleSentenceTranslation": "I will show you around the town."
+      },
+      {
+        "term": "説明 (せつめい)",
+        "definition": "explanation",
+        "exampleSentence": "担当の方から丁寧な説明を聞きました。",
+        "exampleSentenceTranslation": "I listened to the explanation."
+      },
+      {
+        "term": "練習 (れんしゅう)",
+        "definition": "practice",
+        "exampleSentence": "上達するために毎日欠かさず練習しています。",
+        "exampleSentenceTranslation": "I practice every day."
+      },
+      {
+        "term": "試験 (しけん)",
+        "definition": "exam, test",
+        "exampleSentence": "来週、大事な資格試験があるんです。",
+        "exampleSentenceTranslation": "There is an exam next week."
+      },
+      {
+        "term": "卒業 (そつぎょう)",
+        "definition": "graduation",
+        "exampleSentence": "この春、無事に大学を卒業しました。",
+        "exampleSentenceTranslation": "I graduated from university."
+      }
+    ]
+  },
+  {
+    "type": "adverb",
+    "bank": [
+      {
+        "term": "いつも",
+        "definition": "always",
+        "exampleSentence": "平日はいつも6時に起きています。",
+        "exampleSentenceTranslation": "I always wake up at six o'clock."
+      },
+      {
+        "term": "よく",
+        "definition": "often, well",
+        "exampleSentence": "健康のためによく公園で走っています。",
+        "exampleSentenceTranslation": "I often run in the park."
+      },
+      {
+        "term": "ときどき",
+        "definition": "sometimes",
+        "exampleSentence": "休日はときどき映画を見に行きます。",
+        "exampleSentenceTranslation": "I sometimes watch movies."
+      },
+      {
+        "term": "たまに",
+        "definition": "occasionally, once in a while",
+        "exampleSentence": "週末はたまに外食してレストランへ行きます。",
+        "exampleSentenceTranslation": "I occasionally go to restaurants."
+      },
+      {
+        "term": "あまり",
+        "definition": "(used with negative) not very, not much",
+        "exampleSentence": "最近はあまりテレビを見ていません。",
+        "exampleSentenceTranslation": "I don't watch TV very much."
+      },
+      {
+        "term": "ぜんぜん",
+        "definition": "(used with negative) not at all",
+        "exampleSentence": "説明を聞いても全然分かりませんでした。",
+        "exampleSentenceTranslation": "I don't understand at all."
+      },
+      {
+        "term": "とても",
+        "definition": "very",
+        "exampleSentence": "昨日借りた本はとても面白かったです。",
+        "exampleSentenceTranslation": "This book is very interesting."
+      },
+      {
+        "term": "すごく",
+        "definition": "extremely, amazingly (casual)",
+        "exampleSentence": "今日は昨日よりすごく寒いですね。",
+        "exampleSentenceTranslation": "Today is extremely cold."
+      },
+      {
+        "term": "すこし",
+        "definition": "a little",
+        "exampleSentence": "勉強のおかげで日本語が少し分かります。",
+        "exampleSentenceTranslation": "I understand a little Japanese."
+      },
+      {
+        "term": "ちょっと",
+        "definition": "a little, a bit (casual)",
+        "exampleSentence": "すみません、ちょっと待っていただけますか。",
+        "exampleSentenceTranslation": "Please wait a moment."
+      },
+      {
+        "term": "たくさん",
+        "definition": "a lot, many",
+        "exampleSentence": "スーパーでおいしそうなりんごをたくさん買いました。",
+        "exampleSentenceTranslation": "I bought a lot of apples."
+      },
+      {
+        "term": "もう",
+        "definition": "already, anymore",
+        "exampleSentence": "さっきもう昼ご飯を食べました。",
+        "exampleSentenceTranslation": "I already ate lunch."
+      },
+      {
+        "term": "まだ",
+        "definition": "not yet, still",
+        "exampleSentence": "週末の宿題はまだ終わっていません。",
+        "exampleSentenceTranslation": "I haven't finished my homework yet."
+      },
+      {
+        "term": "すぐ",
+        "definition": "immediately, soon",
+        "exampleSentence": "準備ができたらすぐ向かいます。",
+        "exampleSentenceTranslation": "I will go right away."
+      },
+      {
+        "term": "ゆっくり",
+        "definition": "slowly, leisurely",
+        "exampleSentence": "聞き取れなかったので、もう少しゆっくり話してください。",
+        "exampleSentenceTranslation": "Please speak more slowly."
+      },
+      {
+        "term": "全部 (ぜんぶ)",
+        "definition": "all, everything",
+        "exampleSentence": "お腹が空いていたので全部食べました。",
+        "exampleSentenceTranslation": "I ate all the food."
+      },
+      {
+        "term": "みんな",
+        "definition": "everyone, all",
+        "exampleSentence": "休日に友達みんなで遊びました。",
+        "exampleSentenceTranslation": "We all played together."
+      },
+      {
+        "term": "一緒に (いっしょに)",
+        "definition": "together",
+        "exampleSentence": "今度、一緒に映画を見に行きませんか。",
+        "exampleSentenceTranslation": "Won't you watch a movie together?"
+      },
+      {
+        "term": "だいたい",
+        "definition": "mostly, roughly, about",
+        "exampleSentence": "説明を聞いてだいたい分かりました。",
+        "exampleSentenceTranslation": "I mostly understood."
+      },
+      {
+        "term": "たぶん",
+        "definition": "probably, maybe",
+        "exampleSentence": "空が曇っているので、明日はたぶん雨です。",
+        "exampleSentenceTranslation": "It will probably rain tomorrow."
+      },
+      {
+        "term": "ぜひ",
+        "definition": "by all means, definitely",
+        "exampleSentence": "機会があればぜひ遊びに来てください。",
+        "exampleSentenceTranslation": "Please definitely come visit."
+      },
+      {
+        "term": "きっと",
+        "definition": "surely, certainly",
+        "exampleSentence": "しっかり勉強したので、テストはきっと大丈夫です。",
+        "exampleSentenceTranslation": "The test will surely be fine."
+      },
+      {
+        "term": "ちょうど",
+        "definition": "just, exactly",
+        "exampleSentence": "時計を見たらちょうど5時でした。",
+        "exampleSentenceTranslation": "It is exactly five o'clock."
+      },
+      {
+        "term": "だんだん",
+        "definition": "gradually",
+        "exampleSentence": "春が近づいてだんだん暖かくなりました。",
+        "exampleSentenceTranslation": "It gradually became warmer."
+      },
+      {
+        "term": "どんどん",
+        "definition": "steadily, rapidly",
+        "exampleSentence": "練習のおかげで日本語がどんどん上達しています。",
+        "exampleSentenceTranslation": "Your Japanese is steadily improving."
+      },
+      {
+        "term": "やっと",
+        "definition": "finally, at last",
+        "exampleSentence": "遅くまでかかってやっと仕事が終わりました。",
+        "exampleSentenceTranslation": "Work is finally finished."
+      },
+      {
+        "term": "とうとう",
+        "definition": "at last, in the end",
+        "exampleSentence": "予報通り、とうとう雨が降り出しました。",
+        "exampleSentenceTranslation": "It finally rained."
+      },
+      {
+        "term": "ますます",
+        "definition": "increasingly, more and more",
+        "exampleSentence": "これから冬に向けてますます寒くなりますね。",
+        "exampleSentenceTranslation": "It will get colder and colder."
+      },
+      {
+        "term": "やはり / やっぱり",
+        "definition": "as expected, after all",
+        "exampleSentence": "噂通り、やっぱりここの料理はおいしいです。",
+        "exampleSentenceTranslation": "It is delicious as expected."
+      },
+      {
+        "term": "実は (じつは)",
+        "definition": "actually, to tell the truth",
+        "exampleSentence": "実は昨日、体調が悪くて行けませんでした。",
+        "exampleSentenceTranslation": "Actually, I couldn't go yesterday."
+      },
+      {
+        "term": "特に (とくに)",
+        "definition": "especially",
+        "exampleSentence": "和食の中でも特にお寿司が好きです。",
+        "exampleSentenceTranslation": "I especially like sushi."
+      },
+      {
+        "term": "必ず (かならず)",
+        "definition": "certainly, without fail",
+        "exampleSentence": "分かり次第、必ず連絡します。",
+        "exampleSentenceTranslation": "I will definitely contact you."
+      },
+      {
+        "term": "絶対に (ぜったいに)",
+        "definition": "absolutely, definitely",
+        "exampleSentence": "今日のことは絶対に忘れません。",
+        "exampleSentenceTranslation": "I will never forget."
+      },
+      {
+        "term": "ずっと",
+        "definition": "all the time, much (more)",
+        "exampleSentence": "駅から出るのをずっと待っていました。",
+        "exampleSentenceTranslation": "I have been waiting the whole time."
+      },
+      {
+        "term": "すぐ",
+        "definition": "right away",
+        "exampleSentence": "準備ができたらすぐ向かいます。",
+        "exampleSentenceTranslation": "I will return it right away."
+      },
+      {
+        "term": "さっき",
+        "definition": "a little while ago",
+        "exampleSentence": "さっきちょうど食べ終わったところです。",
+        "exampleSentenceTranslation": "I ate a little while ago."
+      },
+      {
+        "term": "もっと",
+        "definition": "more",
+        "exampleSentence": "すみません、もっとゆっくり話していただけますか。",
+        "exampleSentenceTranslation": "Please speak more slowly."
+      },
+      {
+        "term": "一番 (いちばん)",
+        "definition": "the most, number one",
+        "exampleSentence": "いろいろ試しましたが、これが一番好きです。",
+        "exampleSentenceTranslation": "I like this the most."
+      },
+      {
+        "term": "ほとんど",
+        "definition": "almost, mostly",
+        "exampleSentence": "今日の作業はほとんど終わりました。",
+        "exampleSentenceTranslation": "It is almost finished."
+      },
+      {
+        "term": "ちっとも",
+        "definition": "(used with negative) not at all",
+        "exampleSentence": "最初は心配でしたが、ちっとも難しくなかったです。",
+        "exampleSentenceTranslation": "It is not difficult at all."
+      },
+      {
+        "term": "めったに",
+        "definition": "(used with negative) rarely, seldom",
+        "exampleSentence": "遠いのであそこにはめったに行きません。",
+        "exampleSentenceTranslation": "I rarely go."
+      },
+      {
+        "term": "なかなか",
+        "definition": "(with negative) not easily; quite",
+        "exampleSentence": "何度やってもなかなかうまくできません。",
+        "exampleSentenceTranslation": "I can't do it easily."
+      },
+      {
+        "term": "もし",
+        "definition": "if, in case",
+        "exampleSentence": "もし明日雨なら、予定は中止にします。",
+        "exampleSentenceTranslation": "If it rains, we'll cancel."
+      },
+      {
+        "term": "いくら",
+        "definition": "how much; no matter how",
+        "exampleSentence": "ずっと欲しかったので、いくら高くても買います。",
+        "exampleSentenceTranslation": "No matter how expensive, I'll buy it."
+      },
+      {
+        "term": "どう",
+        "definition": "how",
+        "exampleSentence": "昨日見に行った映画はどうでしたか。",
+        "exampleSentenceTranslation": "How was yesterday's movie?"
+      },
+      {
+        "term": "どうして",
+        "definition": "why",
+        "exampleSentence": "何かあったんですか、どうして来なかったんですか。",
+        "exampleSentenceTranslation": "Why didn't you come?"
+      },
+      {
+        "term": "とても",
+        "definition": "very",
+        "exampleSentence": "昨日借りた本はとても面白かったです。",
+        "exampleSentenceTranslation": "It is very convenient."
+      },
+      {
+        "term": "わりに",
+        "definition": "comparatively, relatively",
+        "exampleSentence": "駅から近いわりに家賃が安いです。",
+        "exampleSentenceTranslation": "It is comparatively cheap."
+      },
+      {
+        "term": "けっこう",
+        "definition": "fairly, quite",
+        "exampleSentence": "平日のわりに結構人がいますね。",
+        "exampleSentenceTranslation": "There are quite a lot."
+      },
+      {
+        "term": "きちんと",
+        "definition": "properly, neatly",
+        "exampleSentence": "来客の前にきちんと部屋を片付けました。",
+        "exampleSentenceTranslation": "I tidied it up neatly."
+      },
+      {
+        "term": "しっかり",
+        "definition": "firmly, properly",
+        "exampleSentence": "次の試験に向けてしっかり勉強します。",
+        "exampleSentenceTranslation": "I will study properly."
+      },
+      {
+        "term": "はっきりと",
+        "definition": "clearly",
+        "exampleSentence": "聞こえにくいので、もう少しはっきりと言ってください。",
+        "exampleSentenceTranslation": "Please say it clearly."
+      },
+      {
+        "term": "ぐっすり",
+        "definition": "soundly (sleeping)",
+        "exampleSentence": "昨日は疲れていたのかぐっすり眠れました。",
+        "exampleSentenceTranslation": "I slept soundly."
+      },
+      {
+        "term": "ぴったり",
+        "definition": "exactly, tightly",
+        "exampleSentence": "試着してみたらサイズがぴったりでした。",
+        "exampleSentenceTranslation": "The size fits perfectly."
+      },
+      {
+        "term": "すっかり",
+        "definition": "completely",
+        "exampleSentence": "忙しくてそのことをすっかり忘れていました。",
+        "exampleSentenceTranslation": "I completely forgot."
+      },
+      {
+        "term": "たっぷり",
+        "definition": "plenty of, fully",
+        "exampleSentence": "今日は休日なので時間がたっぷりあります。",
+        "exampleSentenceTranslation": "There is plenty of time."
+      },
+      {
+        "term": "急に (きゅうに)",
+        "definition": "suddenly",
+        "exampleSentence": "さっきまで晴れていたのに急に雨が降り出しました。",
+        "exampleSentenceTranslation": "It suddenly started to rain."
+      },
+      {
+        "term": "別に (べつに)",
+        "definition": "(used with negative) not particularly",
+        "exampleSentence": "少し驚いただけなので、別に大丈夫ですよ。",
+        "exampleSentenceTranslation": "It's nothing in particular; I'm fine."
+      },
+      {
+        "term": "まず",
+        "definition": "first of all",
+        "exampleSentence": "帰ってきたら、まず手を洗います。",
+        "exampleSentenceTranslation": "First of all, I wash my hands."
+      },
+      {
+        "term": "次に (つぎに)",
+        "definition": "next",
+        "exampleSentence": "この交差点をまっすぐ行って、次に右へ曲がります。",
+        "exampleSentenceTranslation": "Next, turn right."
+      }
+    ]
+  }
+]

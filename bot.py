@@ -28,6 +28,21 @@ SERVER_CONFIG = {
     }
 }
 
+VOCAB_CONFIG = {
+    # 1580474477563740192: {
+    #     "notification_channel": 1581515891932139520,
+    #     "roles": {
+    #         "vocab": 1585007863313596617
+    #     }
+    # },
+    1584436637495070763: {
+        "notification_channel": 1584436638417682474,
+        "roles": {
+            "vocab": 1585014915108966571
+        }
+    },
+}
+
 DIALOGUE_SERVER_CONFIG = {
     1584436637495070763: {
         "notification_channel": 1584436638417682474,
@@ -43,6 +58,9 @@ beginner_jpn_data_collection = []
 # Other Categories
 standard_jpn_data_collection = []
 
+# World of the Day
+jpn_wod_collection = []
+
 # Touhou dialogue
 dialogue_collection = []
 
@@ -52,8 +70,11 @@ eastern_standard_time = timezone(timedelta(hours=-5), name='EST')
 async def on_ready():
     read_jpn_grammar()
     read_jpn_dialogue()
+    read_jpn_vocab()
     if not my_task.is_running():
         my_task.start()
+    if not my_vocab_task.is_running():
+        my_vocab_task.start()
     if not my_dialogue_task.is_running():
         my_dialogue_task.start()
     print(f'{bot.user.name} ready.')
@@ -85,6 +106,20 @@ def read_jpn_grammar():
                     basic_grammar_section_bank.append(grammar_point)
                 else:
                     standard_category_bank.append(grammar_point)
+
+def read_jpn_vocab():
+    jpn_data = read_jpn_json('jlpt_n5_n4_vocabulary.json')
+    adj_adv_collection = []
+    jpn_wod_collection.append(adj_adv_collection)
+    for jpn_data_item in jpn_data:
+        if jpn_data_item.get('type') == 'verb':
+            jpn_wod_collection.append(jpn_data_item.get('bank'))
+        elif jpn_data_item.get('type') == 'adjective' or jpn_data_item.get('type') == 'adverb':
+            for adj_adv_item in jpn_data_item.get('bank'):
+                adj_adv_collection.append(adj_adv_item)
+        elif jpn_data_item.get('type') == 'noun':
+            jpn_wod_collection.append(jpn_data_item.get('bank'))
+
 
 def read_jpn_dialogue():
     jpn_data = read_jpn_json('dialogue.json')
@@ -156,14 +191,9 @@ def read_jpn_json(filename):
 #     await poll_message.add_reaction('👍')
 #     await poll_message.add_reaction('👎')
 
-@tasks.loop(time=[
-    time(hour=0, minute=0, tzinfo=eastern_standard_time),
-    time(hour=12, minute=0, tzinfo=eastern_standard_time),
-])
-# @tasks.loop(seconds=5)
-async def my_task():
-    for guild_id in SERVER_CONFIG:
-        config = SERVER_CONFIG.get(guild_id)
+async def run_configured_tasks(server_configs, task_handler):
+    for guild_id in server_configs:
+        config = server_configs.get(guild_id)
         if config is None:
             print(f"No configuration found for server: {guild_id}")
             continue
@@ -172,30 +202,39 @@ async def my_task():
         if channel is None:
             print(f"Channel {channel_id} not found in server {guild_id}.")
             continue
-        await my_task_helper(True, channel, BEGINNER, config["roles"]["beginner"])
-        await my_task_helper(True, channel, STANDARD, config["roles"]["standard"])
+        await task_handler(channel, config)
+
+@tasks.loop(time=[
+    time(hour=0, minute=0, tzinfo=eastern_standard_time),
+    time(hour=12, minute=0, tzinfo=eastern_standard_time),
+])
+# @tasks.loop(seconds=5)
+async def my_task():
+    await run_configured_tasks(SERVER_CONFIG, send_grammar_tasks)
+
+async def send_grammar_tasks(channel, config):
+    await my_task_helper(True, channel, BEGINNER, config["roles"]["beginner"])
+    await my_task_helper(True, channel, STANDARD, config["roles"]["standard"])
 
 @bot.command()
 async def jpngrammarnow(ctx: commands.Context):
-    guild_id = ctx.guild.id
-    config = SERVER_CONFIG.get(guild_id)
+    config = SERVER_CONFIG[ctx.guild.id]
     if config is None:
-        print(f"No configuration found for server: {guild_id}")
+        print(f"Unknown server: {ctx.guild.id}")
         return
-    channel_id = config["notification_channel"]
-    channel = bot.get_channel(channel_id)
+    channel = ctx.guild.get_channel(config['notification_channel'])
     if channel is None:
-        print(f"Channel {channel_id} not found in server {guild_id}.")
+        print(f"Unable to locate channel: {config['notification_channel']}")
 
     has_learner_role = False
     if ctx.author.get_role(config["roles"]["beginner"]) is not None:
-        await my_task_helper(False, channel, BEGINNER, config["roles"]["beginner"])
+        await my_task_helper(False, channel, BEGINNER, None)
         has_learner_role = True
     if ctx.author.get_role(config["roles"]["standard"]) is not None:
-        await my_task_helper(False, channel, STANDARD, config["roles"]["standard"])
+        await my_task_helper(False, channel, STANDARD, None)
         has_learner_role = True
     if not has_learner_role:
-        await channel.send(f'{ctx.author.mention} You do not have a learner role.')
+        await channel.send(f'{ctx.author.mention} You do not have a grammar learner role.')
 
 async def my_task_helper(do_ping: bool, channel: discord.abc.GuildChannel, level, role_id):
     headerString = ''
@@ -239,25 +278,60 @@ def format_message(headerString, subsection, category_section, romaji, sentence,
     return message_string
 
 @tasks.loop(time=[
+    time(hour=12, minute=0, tzinfo=eastern_standard_time)
+])
+# @tasks.loop(seconds=5)
+async def my_vocab_task():
+    await run_configured_tasks(VOCAB_CONFIG, send_vocab_task)
+
+async def send_vocab_task(channel, config):
+    await my_vocab_task_helper(True, channel, config["roles"]["vocab"])
+
+async def my_vocab_task_helper(do_ping: bool, channel: discord.abc.GuildChannel, role_id):
+    headerString = ''
+    role = None
+    if do_ping:
+        if (role_id is None
+            or (role := channel.guild.get_role(role_id)) is None):
+            print("Role not found.")
+        else:
+            headerString = role.mention
+
+    jpn_item = random.choice(random.choice(jpn_wod_collection))
+
+    message_string = ''
+
+    if headerString is not None:
+        message_string += headerString + '\n'
+    message_string += '# ' + jpn_item.get('term') + '\n'
+    message_string += jpn_item.get('definition') + '\n'
+    message_string += '```' + jpn_item.get('exampleSentence') + '\n'
+    message_string += jpn_item.get('exampleSentenceTranslation') + '```\n'
+
+    await channel.send(message_string)
+
+@bot.command()
+async def jpnvocabnow(ctx: commands.Context):
+    config = VOCAB_CONFIG[ctx.guild.id]
+    if config is None:
+        print(f"Unknown server: {ctx.guild.id}")
+        return
+    channel = ctx.guild.get_channel(config['notification_channel'])
+    if channel is None:
+        print(f"Unable to locate channel: {config['notification_channel']}")
+    
+    await my_vocab_task_helper(False, channel, None)
+
+@tasks.loop(time=[
     time(hour=18, minute=0, tzinfo=eastern_standard_time)
 ])
 # @tasks.loop(seconds=20)
 async def my_dialogue_task():
-    for guild_id in DIALOGUE_SERVER_CONFIG:
-        config = DIALOGUE_SERVER_CONFIG.get(guild_id)
-        if config is None:
-            print(f"No configuration found for server: {guild_id}")
-            continue
-        channel_id = config["notification_channel"]
-        channel = bot.get_channel(channel_id)
-        if channel is None:
-            print(f"Channel {channel_id} not found in server {guild_id}.")
-            continue
-        await my_dialogue_task_helper(channel)
+    await run_configured_tasks(DIALOGUE_SERVER_CONFIG, send_dialogue_task)
 
-async def my_dialogue_task_helper(channel: discord.abc.GuildChannel):
+async def send_dialogue_task(channel, config):
     dialogue_item = random.choice(dialogue_collection)
-
+    
     message_string = '# ' + dialogue_item.get('characters') + '\n'
     do_italic = False
     for speech in dialogue_item.get('dialogue'):
