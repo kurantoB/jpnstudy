@@ -78,5 +78,25 @@
                 "translation": "If I were the criminal, I'd have the feasts at your place, not the shrine!"
             }
         ]
+    },
+    {
+        "characters": "魂魄妖夢ｘ西行寺幽々子",
+        "dialogue": [
+            {
+                "sentence": "死なない人間は面白いですね。力一杯闘ってもいいという安心感があって。",
+                "romaji": "shiNANAI NINGEN WA oMOSHIROi desu ne. chiKARAIppai taTAKATTE mo Ii to iu aNSHInkan ga Atte.",
+                "translation": "A human that can't die sure is interesting. I can use my full power without any hesitation."
+            },
+            {
+                "sentence": "あら、貴方いつも手を抜いているのかしら？",
+                "romaji": "Ara, aNAta Itsumo TE o nuITEIRU no kashira?",
+                "translation": "My, were you holding back the whole time?"
+            },
+            {
+                "sentence": "いえ、滅相も無いです。",
+                "romaji": "iE, meSSOo mo nai desu",
+                "translation": "Good heavens, no."
+            }
+        ]
     }
 ]
