@@ -98,5 +98,105 @@
                 "translation": "Good heavens, no."
             }
         ]
+    },
+    {
+        "characters": "射命丸文ｘチルノ",
+        "dialogue": [
+            {
+                "sentence": "では今日は何でここに来たのですか？",
+                "romaji": "DEwa KYOo wa NAnde koKO NI KIta no desu ka?",
+                "translation": "So why exactly did you come here?"
+            },
+            {
+                "sentence": "何となくね。ここは静かだし、少し幽霊が飛んでいるだけで他には何もないし。",
+                "romaji": "naNTONAku ne. koKO WA SHIzuka da shi, suKOshi YUuree ga toNDEIRU DAKE de hoKA NI wa naNI MO NAi shi.",
+                "translation": "Somehow, this place seems quiet. There aren't any other places where there are only a few ghosts flying around."
+            },
+            {
+                "sentence": "感傷的になったとでも言うのでしょうか？妖精のくせに。",
+                "romaji": "kaNSHOOTEKI NI NAtta to demo iU no deshoo ka? yoOSEE NO kuSE ni.",
+                "translation": "Are you telling me you've gotten sentimental or something? You're just a fairy."
+            }
+        ]
+    },
+    {
+        "characters": "東風谷早苗ｘ霧雨魔理沙",
+        "dialogue": [
+            {
+                "sentence": "私はただ、山の神様である八坂様にこの山を御神体にして頂きたかっただけ。それが、この地に棲む妖怪や人間にとって幸せな事になると......",
+                "romaji": "waTASHI WA TAda, yAMA NO KAmisama deAru yaSAKAsama ni koNO YAMA o goSHINTAI NI SHITE ITADAKITAkatta dake. soRE GA, koNO CHI ni SUmu yoOKAI YA niNGEN NI TOtte shiAWASE NA KOTO ni NAru to...",
+                "translation": "All I wanted was for people to revere this mountain in the name of Lady Yasaka, the goddess of mountains. I thought that the humans and youkai that lived here would like that..."
+            },
+            {
+                "sentence": "そんなこと無いから、さ、最後の親玉に会わせるんだな。",
+                "romaji": "soNNA KOto NAi kara, SA, SAigo no oYADAMA NI aWASErun da na.",
+                "translation": "They don't, so go on, take me to the last boss."
+            },
+            {
+                "sentence": "え！？もしかして八坂様にも会われるつもりなの？",
+                "romaji": "e!? MOshikashite yaSAKAsama ni mo aWAREru tsuMORI NA no?",
+                "translation": "What!? Do you mean to meet with Lady Yasaka?"
+            }
+        ]
+    },
+    {
+        "characters": "河城にとりｘ霧雨魔理沙",
+        "dialogue": [
+            {
+                "sentence": "さあ、もうすぐ旧都だあね",
+                "romaji": "SAa, moOSUgu KYUuto daa ne.",
+                "translation": "Okay, we're almost to the Former Capital!"
+            },
+            {
+                "sentence": "旧都にはどんな妖怪が棲んでいるんだ？",
+                "romaji": "KYUuto ni wa DOnna yoOKAI GA SUndeirun da?",
+                "translation": "What kind of youkai live in the Former Capital?"
+            },
+            {
+                "sentence": "忌み嫌われて封印された奴、その身を厭い自ら土の下に封じた奴。人付き合いが苦手で籠もっている奴。それから……",
+                "romaji": "iMIKIRAWARETE fuUINSARETA YAtsu, soNO MI O iTOi MIzukara tsuCHI NO SHITA ni fuUJITA YAtsu. hiTOZUkiai ga niGATE DE koMOtteiru yatsu. soREKARA...",
+                "translation": "Youkai that were sealed away out of revulsion, youkai that exiled themselves underground of their own accord... There's some loud, anti-social types, and..."
+            }
+        ]
+    },
+    {
+        "characters": "東風谷早苗ｘ封獣ぬえ",
+        "dialogue": [
+            {
+                "sentence": "鵺の正体みたりエイリアンって事でいいかしら。",
+                "romaji": "NUe no SHOotai MItari Eerian tte koTO de Ii kashira.",
+                "translation": "I wonder if I should just think of you as an alien?"
+            },
+            {
+                "sentence": "ふむ、エイリアンの方が通りが良いのなら、それでいいわ。",
+                "romaji": "fumu, Eerian no HOo ga toORI ga Ii no nara, soRE DE Ii wa.",
+                "translation": "Hm, well, if it's easier that way I suppose it's not a problem."
+            },
+            {
+                "sentence": "やった！エイリアンに会ったって自慢が出来る。",
+                "romaji": "yaTTA! Eerian ni Atta tte jiMAN GA deKIru.",
+                "translation": "Yes! Now I can tell people I met an alien."
+            }
+        ]
+    },
+    {
+        "characters": "霧雨魔理沙ｘチルノ",
+        "dialogue": [
+            {
+                "sentence": "まあいい、退屈していたところだ。遊んでやっても良いぜ。",
+                "romaji": "MAa Ii, taIKUTSUSHITEITA toKORO da. aSONDE yaTTE MO Ii ze.",
+                "translation": "Oh well, I was gettin' pretty bored anyway. Suppose it's fine to play around a bit."
+            },
+            {
+                "sentence": "その余裕も今だけさ。あたいには弾幕を凍らす力がある。",
+                "romaji": "soNO yoYUU MO Ima daKE sa. aTAI NI wa daNMAKU O koORASU CHIKARA ga Aru.",
+                "translation": "That attitude won't last long. I've got the power to freeze bullets."
+            },
+            {
+                "sentence": "ほう、面白いね。",
+                "romaji": "hoo, oMOSHIROi ne.",
+                "translation": "Ya don't say! Very interestin'."
+            }
+        ]
     }
 ]
